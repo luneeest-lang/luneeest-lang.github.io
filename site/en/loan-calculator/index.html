@@ -4,11 +4,10 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <meta name="naver-site-verification" content="039452e4a2ed6ef92166e9a02eaa07735279ac95" />
-  <link rel="preconnect" href="https://fonts.googleapis.com">
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link rel="preload" as="style" href="https://fonts.googleapis.com/css2?family=Gowun+Batang&family=Gowun+Dodum&display=swap">
-  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Gowun+Batang&family=Gowun+Dodum&display=swap" media="print" onload="this.media='all'">
-  <noscript><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Gowun+Batang&family=Gowun+Dodum&display=swap"></noscript>
+  <link rel="preconnect" href="https://cdn.jsdelivr.net" crossorigin>
+  <link rel="preload" as="style" href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/variable/pretendardvariable-dynamic-subset.min.css">
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/variable/pretendardvariable-dynamic-subset.min.css" media="print" onload="this.media='all'">
+  <noscript><link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/variable/pretendardvariable-dynamic-subset.min.css"></noscript>
   <title>Loan Calculator | Amortization Schedule, 3 Repayment Methods</title>
   <meta name="description" content="Enter a loan amount, rate, and term to compare equal payments, equal principal, and interest-only repayment, with a monthly schedule.">
   <link rel="canonical" href="https://moatool.com/en/loan-calculator/">
@@ -26,10 +25,10 @@
   <meta property="og:locale" content="en_US">
   <meta name="twitter:card" content="summary_large_image">
   <script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"WebApplication","name":"Loan interest calculator","description":"Enter a loan amount, rate, and term to compare equal payments, equal principal, and interest-only repayment, with a monthly schedule.","url":"https://moatool.com/en/loan-calculator/","inLanguage":"en","applicationCategory":"UtilitiesApplication","operatingSystem":"Any","browserRequirements":"Requires JavaScript","isAccessibleForFree":true,"offers":{"@type":"Offer","price":"0","priceCurrency":"KRW"},"dateModified":"2026-10-29","publisher":{"@id":"https://moatool.com/#organization"}},{"@type":"Organization","@id":"https://moatool.com/#organization","name":"moatool","alternateName":"모아툴","url":"https://moatool.com/","logo":"https://moatool.com/assets/apple-touch-icon.png"},{"@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Home","item":"https://moatool.com/en/"},{"@type":"ListItem","position":2,"name":"Loan interest calculator","item":"https://moatool.com/en/loan-calculator/"}]}]}</script>
-  <link rel="stylesheet" href="/assets/style.css?v=c488f2a3">
-  <link rel="icon" href="/assets/favicon.svg?v=c488f2a3" type="image/svg+xml">
+  <link rel="stylesheet" href="/assets/style.css?v=db8854d7">
+  <link rel="icon" href="/assets/favicon.svg?v=db8854d7" type="image/svg+xml">
   <link rel="icon" href="/favicon.ico" sizes="48x48">
-  <link rel="apple-touch-icon" href="/assets/apple-touch-icon.png?v=c488f2a3">
+  <link rel="apple-touch-icon" href="/assets/apple-touch-icon.png?v=db8854d7">
   <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-4375672351563367" crossorigin="anonymous"></script>
 </head>
 <body>
@@ -41,6 +40,7 @@
 <main class="tool" data-category="calc">
   <h1>Loan interest calculator</h1>
   <form class="tool-form" id="tool-form">
+    <div class="input-card">
     <p class="example-hint">Example values are filled in. Replace them with your own and the result updates right away.</p>
     <div class="field">
   <label for="principal">Loan amount</label>
@@ -68,6 +68,7 @@
   <select id="method" name="method"><option value="equalPayment">Equal payments (amortized)</option><option value="equalPrincipal">Equal principal</option><option value="bullet">Interest-only, principal at maturity</option></select>
 </div>
     
+    </div>
     <div class="results" aria-live="polite">
       <div class="output output-primary">
   <span class="output-label">First payment</span>
@@ -85,6 +86,7 @@
   <span class="output-label">Total repayment</span>
   <output id="totalPayment"></output>
 </div>
+      
     </div>
     <p class="error" data-error="errorInvalid" role="alert" hidden>Enter valid numbers for amount, rate, and term.</p>
   </form>
@@ -131,14 +133,17 @@
   <section class="related-tools">
     <h2>Related tools</h2>
     <div class="grid"><a class="tool-card" data-category="calc" href="/en/brokerage-fee/">
+  <span class="tool-card-icon"><svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M5 12l-2 0l9 -9l9 9l-2 0"/><path d="M5 12v7a2 2 0 0 0 2 2h10a2 2 0 0 0 2 -2v-7"/><path d="M9 21v-6a2 2 0 0 1 2 -2h2a2 2 0 0 1 2 2v6"/></svg></span>
   <span class="tool-card-title">Real Estate Agent Fee Calculator (Korea)</span>
   <span class="tool-card-desc">Find the legal maximum real estate agent fee in Korea for a home sale, jeonse or monthly rent from the official rate table, with officetel rates and 10% VAT.</span>
 </a>
 <a class="tool-card" data-category="calc" href="/en/percent/">
+  <span class="tool-card-icon"><svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M17 17m-1 0a1 1 0 1 0 2 0a1 1 0 1 0 -2 0"/><path d="M7 7m-1 0a1 1 0 1 0 2 0a1 1 0 1 0 -2 0"/><path d="M6 18l12 -12"/></svg></span>
   <span class="tool-card-title">Percentage calculator</span>
   <span class="tool-card-desc">Four percentage calculations in one place: B% of A, what percent A is of B, percent change from A to B, and A increased or decreased by B%.</span>
 </a>
 <a class="tool-card" data-category="calc" href="/en/severance/">
+  <span class="tool-card-icon"><svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M5 21v-16a2 2 0 0 1 2 -2h10a2 2 0 0 1 2 2v16l-3 -2l-2 2l-2 -2l-2 2l-2 -2l-3 2m4 -14h6m-6 4h6m-2 4h2"/></svg></span>
   <span class="tool-card-title">Severance pay calculator</span>
   <span class="tool-card-desc">Estimate Korean severance pay (toejikgeum): average daily wage × 30 days for each year worked. Enter your dates and last three months of wages.</span>
 </a></div>
@@ -160,8 +165,8 @@
   <p><a href="/en/guides/">Guides</a> · <a href="/en/about/">About this site</a> · <a href="/en/contact/">Contact</a> · <a href="/en/privacy/">Privacy policy</a></p>
 </footer>
 <script type="application/json" id="tool-labels">{"principalLabel":"Loan amount","rateLabel":"Annual interest rate","monthsLabel":"Repayment term","unitWon":"","unitPercent":"%","unitMonths":"months","paymentLabel":"First payment","totalInterestLabel":"Total interest","totalPaymentLabel":"Total repayment","errorInvalid":"Enter valid numbers for amount, rate, and term.","lastPaymentLabel":"Last payment","methodLabel":"Repayment method","methodEqualPayment":"Equal payments (amortized)","methodEqualPrincipal":"Equal principal","methodBullet":"Interest-only, principal at maturity","scheduleLabel":"Show the monthly schedule","colMonth":"Month","colPayment":"Payment","colPrincipal":"Principal","colInterest":"Interest","colBalance":"Balance"}</script>
-<script src="/assets/logic/finance.js?v=c488f2a3"></script>
-<script src="/assets/common.js?v=c488f2a3"></script>
-<script src="/assets/tools/loan-calculator.js?v=c488f2a3" defer></script>
+<script src="/assets/logic/finance.js?v=db8854d7"></script>
+<script src="/assets/common.js?v=db8854d7"></script>
+<script src="/assets/tools/loan-calculator.js?v=db8854d7" defer></script>
 </body>
 </html>

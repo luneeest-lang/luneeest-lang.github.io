@@ -25,6 +25,8 @@
     }
   ],
   "labels": {
+    "barNetFormat": "Take-home {p}%",
+    "barDeductionFormat": "Tax and insurance {p}%",
     "annualSalaryLabel": "Annual salary (pre-tax)",
     "nonTaxableLabel": "Monthly non-taxable pay (meals, etc.)",
     "familyLabel": "Family members for deductions (incl. you)",

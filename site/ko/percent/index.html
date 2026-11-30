@@ -4,11 +4,10 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <meta name="naver-site-verification" content="039452e4a2ed6ef92166e9a02eaa07735279ac95" />
-  <link rel="preconnect" href="https://fonts.googleapis.com">
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link rel="preload" as="style" href="https://fonts.googleapis.com/css2?family=Gowun+Batang&family=Gowun+Dodum&display=swap">
-  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Gowun+Batang&family=Gowun+Dodum&display=swap" media="print" onload="this.media='all'">
-  <noscript><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Gowun+Batang&family=Gowun+Dodum&display=swap"></noscript>
+  <link rel="preconnect" href="https://cdn.jsdelivr.net" crossorigin>
+  <link rel="preload" as="style" href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/variable/pretendardvariable-dynamic-subset.min.css">
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/variable/pretendardvariable-dynamic-subset.min.css" media="print" onload="this.media='all'">
+  <noscript><link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/variable/pretendardvariable-dynamic-subset.min.css"></noscript>
   <title>퍼센트 계산기 | 비율, 증감률, 할인율 계산</title>
   <meta name="description" content="A의 B%, A는 B의 몇 %, A에서 B로 몇 % 증감했는지, A에서 B% 늘리거나 줄인 값을 바로 계산합니다. 할인율, 상승률 계산에 쓰세요.">
   <link rel="canonical" href="https://moatool.com/ko/percent/">
@@ -26,10 +25,10 @@
   <meta property="og:locale" content="ko_KR">
   <meta name="twitter:card" content="summary_large_image">
   <script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"WebApplication","name":"퍼센트 계산기","description":"A의 B%, A는 B의 몇 %, A에서 B로 몇 % 증감했는지, A에서 B% 늘리거나 줄인 값을 바로 계산합니다. 할인율, 상승률 계산에 쓰세요.","url":"https://moatool.com/ko/percent/","inLanguage":"ko","applicationCategory":"UtilitiesApplication","operatingSystem":"Any","browserRequirements":"Requires JavaScript","isAccessibleForFree":true,"offers":{"@type":"Offer","price":"0","priceCurrency":"KRW"},"dateModified":"2026-10-29","publisher":{"@id":"https://moatool.com/#organization"}},{"@type":"Organization","@id":"https://moatool.com/#organization","name":"moatool","alternateName":"모아툴","url":"https://moatool.com/","logo":"https://moatool.com/assets/apple-touch-icon.png"},{"@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"홈","item":"https://moatool.com/ko/"},{"@type":"ListItem","position":2,"name":"퍼센트 계산기","item":"https://moatool.com/ko/percent/"}]}]}</script>
-  <link rel="stylesheet" href="/assets/style.css?v=c488f2a3">
-  <link rel="icon" href="/assets/favicon.svg?v=c488f2a3" type="image/svg+xml">
+  <link rel="stylesheet" href="/assets/style.css?v=db8854d7">
+  <link rel="icon" href="/assets/favicon.svg?v=db8854d7" type="image/svg+xml">
   <link rel="icon" href="/favicon.ico" sizes="48x48">
-  <link rel="apple-touch-icon" href="/assets/apple-touch-icon.png?v=c488f2a3">
+  <link rel="apple-touch-icon" href="/assets/apple-touch-icon.png?v=db8854d7">
   <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-4375672351563367" crossorigin="anonymous"></script>
 </head>
 <body>
@@ -41,6 +40,7 @@
 <main class="tool" data-category="calc">
   <h1>퍼센트 계산기</h1>
   <form class="tool-form" id="tool-form">
+    <div class="input-card">
     <p class="example-hint">예시 값이 미리 들어 있습니다. 내 값으로 바꾸면 결과가 바로 다시 계산됩니다.</p>
     <div class="field">
   <label for="mode">계산 종류</label>
@@ -61,11 +61,13 @@
   </div>
 </div>
     
+    </div>
     <div class="results" aria-live="polite">
       <div class="output output-primary">
   <span class="output-label">결과</span>
   <output id="result"></output>
 </div>
+      
     </div>
     <p class="error" data-error="errorInvalid" role="alert" hidden>숫자를 입력해 주세요.</p>
 <p class="error" data-error="errorDivideByZero" role="alert" hidden>0으로 나눌 수 없습니다. 기준이 되는 값을 0이 아닌 수로 입력해 주세요.</p>
@@ -104,14 +106,17 @@
   <section class="related-tools">
     <h2>함께 쓰면 좋은 도구</h2>
     <div class="grid"><a class="tool-card" data-category="calc" href="/ko/loan-calculator/">
+  <span class="tool-card-icon"><svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M3 21l18 0"/><path d="M3 10l18 0"/><path d="M5 6l7 -3l7 3"/><path d="M4 10l0 11"/><path d="M20 10l0 11"/><path d="M8 14l0 3"/><path d="M12 14l0 3"/><path d="M16 14l0 3"/></svg></span>
   <span class="tool-card-title">대출 이자 계산기</span>
   <span class="tool-card-desc">대출 원금, 금리, 기간을 넣으면 원리금균등, 원금균등, 만기일시 상환 방식별 월 상환액과 총 이자, 월별 상환표를 계산합니다.</span>
 </a>
 <a class="tool-card" data-category="calc" href="/ko/hourly-wage/">
+  <span class="tool-card-icon"><svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M20.866 10.45a9 9 0 1 0 -7.815 10.488"/><path d="M12 7v5l1.5 1.5"/><path d="M21 15h-2.5a1.5 1.5 0 0 0 0 3h1a1.5 1.5 0 0 1 0 3h-2.5"/><path d="M19 21v1m0 -8v1"/></svg></span>
   <span class="tool-card-title">시급 월급 계산기</span>
   <span class="tool-card-desc">시급을 월급으로, 월급을 시급으로 바꿉니다. 주 근무시간에 따라 주휴수당과 월 환산 시간(주 40시간이면 209시간)을 자동으로 계산합니다.</span>
 </a>
 <a class="tool-card" data-category="calc" href="/ko/pyeong/">
+  <span class="tool-card-icon"><svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M17 3l4 4l-14 14l-4 -4z"/><path d="M16 7l-1.5 -1.5"/><path d="M13 10l-1.5 -1.5"/><path d="M10 13l-1.5 -1.5"/><path d="M7 16l-1.5 -1.5"/></svg></span>
   <span class="tool-card-title">평수 계산기</span>
   <span class="tool-card-desc">평을 제곱미터로, 제곱미터를 평으로 바꿉니다. 1평은 약 3.3058㎡입니다. 아파트 전용면적 84㎡가 몇 평인지 바로 확인하세요.</span>
 </a></div>
@@ -129,8 +134,8 @@
   <p><a href="/ko/guides/">가이드</a> · <a href="/ko/about/">사이트 소개</a> · <a href="/ko/contact/">문의</a> · <a href="/ko/privacy/">개인정보처리방침</a></p>
 </footer>
 <script type="application/json" id="tool-labels">{"modeLabel":"계산 종류","modePercentOf":"A의 B%는? (예: 200의 15%)","modeWhatPercent":"A는 B의 몇 %? (예: 30은 200의 몇 %)","modeChange":"A에서 B로 변하면 몇 % 증감? (증감률)","modeApplyChange":"A에서 B% 늘리면(줄이면)? (줄일 때는 B에 음수)","aLabel":"값 A","bLabel":"값 B","resultLabel":"결과","errorInvalid":"숫자를 입력해 주세요.","errorDivideByZero":"0으로 나눌 수 없습니다. 기준이 되는 값을 0이 아닌 수로 입력해 주세요."}</script>
-<script src="/assets/logic/units.js?v=c488f2a3"></script>
-<script src="/assets/common.js?v=c488f2a3"></script>
-<script src="/assets/tools/percent.js?v=c488f2a3" defer></script>
+<script src="/assets/logic/units.js?v=db8854d7"></script>
+<script src="/assets/common.js?v=db8854d7"></script>
+<script src="/assets/tools/percent.js?v=db8854d7" defer></script>
 </body>
 </html>

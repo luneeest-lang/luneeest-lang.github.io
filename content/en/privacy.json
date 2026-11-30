@@ -20,7 +20,7 @@
       ],
       "items": [
         "Hosting: GitHub Pages (GitHub). It may process access logs while serving the site.",
-        "Fonts: Google Fonts (Google). Your browser connects to Google servers to download fonts when a page loads.",
+        "Fonts: the Pretendard font is served by jsDelivr, an open-source file delivery network. Your browser connects to jsDelivr servers to download it when a page loads.",
         "Advertising: Google AdSense (Google). Used when ads are shown on the site."
       ],
       "links": [

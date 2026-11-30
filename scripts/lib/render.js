@@ -1,4 +1,5 @@
-const { TOOL_FORMS, CALC_SLUGS, TEXT_SLUGS } = require('./forms');
+const { TOOL_FORMS, CALC_SLUGS, TEXT_SLUGS, HOME_GROUPS, POPULAR } = require('./forms');
+const { TOOL_ICONS, icon } = require('./icons');
 const { takeHomePay } = require('../../src/logic/salary');
 const { dischargeDate, koreanAge } = require('../../src/logic/date');
 const { severancePeriod, severancePay, unemploymentBenefit, weeklyHolidayPay, parentalLeavePay } = require('../../src/logic/finance');
@@ -48,13 +49,12 @@ function setSiteConfig(config) {
   };
 }
 
-// Web fonts load without blocking the first paint: the stylesheet starts as a print
-// stylesheet and switches to all media once loaded. Only the 400 weight is used.
-const FONT_CSS = 'https://fonts.googleapis.com/css2?family=Gowun+Batang&family=Gowun+Dodum&display=swap';
+// Pretendard (OFL) from jsDelivr. The dynamic subset downloads only the glyphs a page
+// uses, and the stylesheet loads without blocking the first paint.
+const FONT_CSS = 'https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/variable/pretendardvariable-dynamic-subset.min.css';
 
 function fontTags() {
-  return `  <link rel="preconnect" href="https://fonts.googleapis.com">
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  return `  <link rel="preconnect" href="https://cdn.jsdelivr.net" crossorigin>
   <link rel="preload" as="style" href="${FONT_CSS}">
   <link rel="stylesheet" href="${FONT_CSS}" media="print" onload="this.media='all'">
   <noscript><link rel="stylesheet" href="${FONT_CSS}"></noscript>`;
@@ -347,8 +347,14 @@ function renderRelatedGuide(relatedGuide, ui, lang) {
   </section>`;
 }
 
-function toolCard(tool, lang) {
-  return `<a class="tool-card" data-category="${categoryOf(tool.slug)}" href="/${lang}/${tool.slug}/">
+function searchText(...parts) {
+  return escapeHtml(parts.join(' ').toLowerCase().replace(/\s+/g, ' '));
+}
+
+function toolCard(tool, lang, group) {
+  const data = group ? ` data-group="${group}" data-search="${searchText(tool.h1, tool.title, tool.slug)}"` : '';
+  return `<a class="tool-card" data-category="${categoryOf(tool.slug)}"${data} href="/${lang}/${tool.slug}/">
+  <span class="tool-card-icon">${icon(TOOL_ICONS[tool.slug])}</span>
   <span class="tool-card-title">${escapeHtml(tool.h1)}</span>
   <span class="tool-card-desc">${escapeHtml(tool.description)}</span>
 </a>`;
@@ -435,11 +441,14 @@ ${header({ lang, ui, alternates: alternates.paths })}
 <main class="tool" data-category="${categoryOf(tool.slug)}">
   <h1>${escapeHtml(tool.h1)}</h1>
   <form class="tool-form" id="tool-form">
+    <div class="input-card">
     ${exampleHint}
     ${inputs}
     ${form.presets ? renderPresets(form.presets, labels) : ''}
+    </div>
     <div class="results" aria-live="polite">
       ${outputs}
+      ${form.deductionBars ? '<div class="deduction-bars" id="deduction-bars" hidden></div>' : ''}
     </div>
     ${renderErrors(form.errorKeys, labels)}
   </form>
@@ -475,7 +484,8 @@ ${footer(ui, lang)}
 function guideCards(guides, lang) {
   return guides
     .map(
-      (guide) => `<a class="tool-card" href="/${lang}/guides/${escapeHtml(guide.slug)}/">
+      (guide) => `<a class="tool-card" data-group="guide" data-search="${searchText(guide.h1, guide.title)}" href="/${lang}/guides/${escapeHtml(guide.slug)}/">
+  <span class="tool-card-icon">${icon('book')}</span>
   <span class="tool-card-title">${escapeHtml(guide.h1)}</span>
   <span class="tool-card-desc">${escapeHtml(guide.description)}</span>
 </a>`
@@ -485,17 +495,15 @@ function guideCards(guides, lang) {
 
 function renderHome({ lang, ui, tools, alternates, origin, guides = [] }) {
   const bySlug = new Map(tools.map((tool) => [tool.slug, tool]));
-  const card = (slug) => {
-    const tool = bySlug.get(slug);
-    return `<a class="tool-card" href="${alternates.paths[lang]}${slug}/">
-  <span class="tool-card-title">${escapeHtml(tool.h1)}</span>
-  <span class="tool-card-desc">${escapeHtml(tool.description)}</span>
-</a>`;
-  };
-  const section = (heading, slugs, category) => `<section class="category category-${category}" data-category="${category}">
-  <h2>${escapeHtml(heading)}</h2>
-  <div class="grid">${slugs.map(card).join('\n')}</div>
-</section>`;
+  const groupOf = new Map(HOME_GROUPS.flatMap(([group, , , slugs]) => slugs.map((slug) => [slug, group])));
+  const cards = (slugs, withData) => slugs.map((slug) => toolCard(bySlug.get(slug), lang, withData ? groupOf.get(slug) : null)).join('\n');
+  const filters = [['all', ui.filterAll], ...HOME_GROUPS.map(([group, labelKey]) => [group, ui[labelKey]])]
+    .map(([group, label], i) => `<button type="button" class="filter" data-filter="${group}" aria-pressed="${i === 0}">${escapeHtml(label)}</button>`)
+    .join('');
+  const groups = HOME_GROUPS.map(([group, labelKey, iconName, slugs]) => `<section class="category" data-group="${group}">
+  <h2>${icon(iconName)}${escapeHtml(ui[labelKey])}</h2>
+  <div class="grid">${cards(slugs, true)}</div>
+</section>`).join('\n  ');
   const title = ui.homeTitle;
   const description = ui.homeDescription;
   const jsonLd = graph([
@@ -514,20 +522,33 @@ function renderHome({ lang, ui, tools, alternates, origin, guides = [] }) {
 <body>
 ${header({ lang, ui, alternates: alternates.paths })}
 <main class="home">
-  <h1>${escapeHtml(ui.heroTitle)}</h1>
-  <p class="lead">${escapeHtml(ui.heroLead)}</p>
-  ${section(ui.categoryCalc, CALC_SLUGS, 'calc')}
-  ${section(ui.categoryText, TEXT_SLUGS, 'text')}
+  <section class="hero">
+    <h1>${escapeHtml(ui.heroTitle)}</h1>
+    <p class="lead">${escapeHtml(ui.heroLead)}</p>
+    <div class="search" role="search">
+      ${icon('search')}
+      <label class="visually-hidden" for="tool-search">${escapeHtml(ui.searchLabel)}</label>
+      <input id="tool-search" type="search" placeholder="${escapeHtml(ui.searchPlaceholder)}" autocomplete="off">
+    </div>
+    <div class="filters" role="group" aria-label="${escapeHtml(ui.filterLabel)}">${filters}</div>
+  </section>
+  <section class="popular">
+    <h2>${escapeHtml(ui.popularHeading)}</h2>
+    <div class="grid">${cards(POPULAR, false)}</div>
+  </section>
+  <p id="search-empty" class="search-empty" hidden>${escapeHtml(ui.searchEmpty)}</p>
+  ${groups}
   ${
     guides.length
       ? `<section class="category category-guide" data-category="guide">
-  <h2>${escapeHtml(ui.guidesHeading)}</h2>
+  <h2>${icon('book')}${escapeHtml(ui.guidesHeading)}</h2>
   <div class="grid">${guideCards(guides, lang)}</div>
 </section>`
       : ''
   }
 </main>
 ${footer(ui, lang)}
+<script src="${asset('/assets/home.js')}" defer></script>
 </body>
 </html>
 `;

@@ -20,7 +20,7 @@
       ],
       "items": [
         "호스팅: GitHub Pages(GitHub). 사이트를 제공하는 과정에서 접속 기록을 처리할 수 있습니다.",
-        "글꼴: Google Fonts(Google). 페이지를 열 때 글꼴을 내려받기 위해 Google 서버에 접속합니다.",
+        "글꼴: Pretendard 글꼴을 jsDelivr(오픈소스 파일 배포 서비스)에서 불러옵니다. 페이지를 열 때 글꼴을 내려받기 위해 jsDelivr 서버에 접속합니다.",
         "광고: Google AdSense(Google). 광고를 게재하는 경우에 사용합니다."
       ],
       "links": [

@@ -4,11 +4,10 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <meta name="naver-site-verification" content="039452e4a2ed6ef92166e9a02eaa07735279ac95" />
-  <link rel="preconnect" href="https://fonts.googleapis.com">
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link rel="preload" as="style" href="https://fonts.googleapis.com/css2?family=Gowun+Batang&family=Gowun+Dodum&display=swap">
-  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Gowun+Batang&family=Gowun+Dodum&display=swap" media="print" onload="this.media='all'">
-  <noscript><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Gowun+Batang&family=Gowun+Dodum&display=swap"></noscript>
+  <link rel="preconnect" href="https://cdn.jsdelivr.net" crossorigin>
+  <link rel="preload" as="style" href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/variable/pretendardvariable-dynamic-subset.min.css">
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/variable/pretendardvariable-dynamic-subset.min.css" media="print" onload="this.media='all'">
+  <noscript><link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/variable/pretendardvariable-dynamic-subset.min.css"></noscript>
   <title>Korea Car Tax Calculator 2027: Engine Size, Age, January</title>
   <meta name="description" content="Korean car tax from engine size and first registration date: June and December bills, local education tax, age discounts and the January lump-sum discount.">
   <link rel="canonical" href="https://moatool.com/en/car-tax/">
@@ -26,10 +25,10 @@
   <meta property="og:locale" content="en_US">
   <meta name="twitter:card" content="summary_large_image">
   <script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"WebApplication","name":"Car Tax Calculator (Korea)","description":"Korean car tax from engine size and first registration date: June and December bills, local education tax, age discounts and the January lump-sum discount.","url":"https://moatool.com/en/car-tax/","inLanguage":"en","applicationCategory":"UtilitiesApplication","operatingSystem":"Any","browserRequirements":"Requires JavaScript","isAccessibleForFree":true,"offers":{"@type":"Offer","price":"0","priceCurrency":"KRW"},"dateModified":"2026-11-30","publisher":{"@id":"https://moatool.com/#organization"}},{"@type":"Organization","@id":"https://moatool.com/#organization","name":"moatool","alternateName":"모아툴","url":"https://moatool.com/","logo":"https://moatool.com/assets/apple-touch-icon.png"},{"@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Home","item":"https://moatool.com/en/"},{"@type":"ListItem","position":2,"name":"Car Tax Calculator (Korea)","item":"https://moatool.com/en/car-tax/"}]}]}</script>
-  <link rel="stylesheet" href="/assets/style.css?v=c488f2a3">
-  <link rel="icon" href="/assets/favicon.svg?v=c488f2a3" type="image/svg+xml">
+  <link rel="stylesheet" href="/assets/style.css?v=db8854d7">
+  <link rel="icon" href="/assets/favicon.svg?v=db8854d7" type="image/svg+xml">
   <link rel="icon" href="/favicon.ico" sizes="48x48">
-  <link rel="apple-touch-icon" href="/assets/apple-touch-icon.png?v=c488f2a3">
+  <link rel="apple-touch-icon" href="/assets/apple-touch-icon.png?v=db8854d7">
   <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-4375672351563367" crossorigin="anonymous"></script>
 </head>
 <body>
@@ -41,6 +40,7 @@
 <main class="tool" data-category="calc">
   <h1>Car Tax Calculator (Korea)</h1>
   <form class="tool-form" id="tool-form">
+    <div class="input-card">
     <p class="example-hint">Example values are filled in. Replace them with your own and the result updates right away.</p>
     <div class="field">
   <label for="fuel">Fuel</label>
@@ -65,6 +65,7 @@
   <select id="year" name="year"><option value="2027">2027</option><option value="2026">2026</option></select>
 </div>
     
+    </div>
     <div class="results" aria-live="polite">
       <div class="output output-primary">
   <span class="output-label">Yearly car tax (incl. education tax)</span>
@@ -90,6 +91,7 @@
   <span class="output-label">Yearly total by tax</span>
   <output id="breakdown"></output>
 </div>
+      
     </div>
     <p class="error" data-error="errorInvalidCc" role="alert" hidden>Enter an engine size in cc greater than 0.</p>
 <p class="error" data-error="errorInvalidDate" role="alert" hidden>Enter a first registration date in or before the tax year.</p>
@@ -139,14 +141,17 @@
   <section class="related-tools">
     <h2>Related tools</h2>
     <div class="grid"><a class="tool-card" data-category="calc" href="/en/loan-calculator/">
+  <span class="tool-card-icon"><svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M3 21l18 0"/><path d="M3 10l18 0"/><path d="M5 6l7 -3l7 3"/><path d="M4 10l0 11"/><path d="M20 10l0 11"/><path d="M8 14l0 3"/><path d="M12 14l0 3"/><path d="M16 14l0 3"/></svg></span>
   <span class="tool-card-title">Loan interest calculator</span>
   <span class="tool-card-desc">Enter a loan amount, rate, and term to compare equal payments, equal principal, and interest-only repayment, with a monthly schedule.</span>
 </a>
 <a class="tool-card" data-category="calc" href="/en/percent/">
+  <span class="tool-card-icon"><svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M17 17m-1 0a1 1 0 1 0 2 0a1 1 0 1 0 -2 0"/><path d="M7 7m-1 0a1 1 0 1 0 2 0a1 1 0 1 0 -2 0"/><path d="M6 18l12 -12"/></svg></span>
   <span class="tool-card-title">Percentage calculator</span>
   <span class="tool-card-desc">Four percentage calculations in one place: B% of A, what percent A is of B, percent change from A to B, and A increased or decreased by B%.</span>
 </a>
 <a class="tool-card" data-category="calc" href="/en/date-diff/">
+  <span class="tool-card-icon"><svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M11.795 21h-6.795a2 2 0 0 1 -2 -2v-12a2 2 0 0 1 2 -2h12a2 2 0 0 1 2 2v4"/><path d="M18 14v4h4"/><path d="M18 18m-4 0a4 4 0 1 0 8 0a4 4 0 1 0 -8 0"/><path d="M15 3v4"/><path d="M7 3v4"/><path d="M3 11h16"/></svg></span>
   <span class="tool-card-title">Date difference calculator</span>
   <span class="tool-card-desc">Enter a start and end date to get the number of days and weeks between them. Leap years are included.</span>
 </a></div>
@@ -168,8 +173,8 @@
   <p><a href="/en/guides/">Guides</a> · <a href="/en/about/">About this site</a> · <a href="/en/contact/">Contact</a> · <a href="/en/privacy/">Privacy policy</a></p>
 </footer>
 <script type="application/json" id="tool-labels">{"fuelLabel":"Fuel","fuelEngine":"Gasoline, diesel, LPG, hybrid","fuelElectric":"Electric (incl. hydrogen fuel cell)","ccLabel":"Engine size","unitCc":"cc","registeredLabel":"First registration date","yearLabel":"Tax year","year2027":"2027","year2026":"2026","wonFormat":"{n} won","yearsFormat":"year {n}","agePairFormat":"June bill {first} · December bill {second}","breakdownFormat":"Car tax {tax} + education tax {education}","juneLumpFormat":"{amount} (full year billed in June)","paidInJune":"Paid with the June bill","annualTotalLabel":"Yearly car tax (incl. education tax)","firstHalfLabel":"June bill (first half)","secondHalfLabel":"December bill (second half)","prepayLabel":"If paid in January","ageLabel":"Car age","breakdownLabel":"Yearly total by tax","errorInvalidCc":"Enter an engine size in cc greater than 0.","errorInvalidDate":"Enter a first registration date in or before the tax year.","carTableHeading":"Yearly car tax by engine size and age (2027, incl. education tax)","carTableNote":"Yearly totals for a private passenger car in 2027, before the January discount. Ages assume a car first registered on January 1, calculated with the same rules as the calculator above.","colCc":"Engine (cc)","colAgeNew":"Years 1-2 (won)","colAge5":"Year 5 (won)","colAge10":"Year 10 (won)","colAge12":"Year 12+ (won)"}</script>
-<script src="/assets/logic/living.js?v=c488f2a3"></script>
-<script src="/assets/common.js?v=c488f2a3"></script>
-<script src="/assets/tools/car-tax.js?v=c488f2a3" defer></script>
+<script src="/assets/logic/living.js?v=db8854d7"></script>
+<script src="/assets/common.js?v=db8854d7"></script>
+<script src="/assets/tools/car-tax.js?v=db8854d7" defer></script>
 </body>
 </html>

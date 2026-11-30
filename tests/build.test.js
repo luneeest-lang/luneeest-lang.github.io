@@ -112,14 +112,60 @@ test('도구 페이지는 카테고리 속성을 가진다', () => {
   assert.match(read('ko/char-count/index.html'), /<main class="tool" data-category="text">/);
 });
 
-test('홈 카테고리 섹션에 카테고리 속성이 있다', () => {
-  const home = read('ko/index.html');
-  assert.match(home, /class="category category-calc" data-category="calc"/);
-  assert.match(home, /class="category category-text" data-category="text"/);
+test('홈에 검색창, 분야 버튼, 많이 찾는 계산기, 분야별 묶음이 있다', () => {
+  for (const lang of ['ko', 'en']) {
+    const home = read(`${lang}/index.html`);
+    assert.match(home, /<input[^>]* id="tool-search"[^>]* type="search"/, `${lang} search`);
+    for (const filter of ['all', 'money', 'date', 'life', 'text']) {
+      assert.match(home, new RegExp(`<button[^>]* data-filter="${filter}"`), `${lang} filter ${filter}`);
+    }
+    const popular = home.match(/<section class="popular"[\s\S]*?<\/section>/);
+    assert.ok(popular, `${lang} popular`);
+    assert.equal((popular[0].match(/class="tool-card"/g) || []).length, 8, `${lang} popular count`);
+    for (const group of ['money', 'date', 'life', 'text']) {
+      assert.match(home, new RegExp(`<section class="category" data-group="${group}"`), `${lang} group ${group}`);
+    }
+    assert.match(home, /<p id="search-empty"[^>]*hidden/, `${lang} empty message`);
+    assert.match(home, /src="\/assets\/home\.js\?v=[0-9a-f]{8}"/, `${lang} home script`);
+  }
 });
 
-test('부드러운 글꼴을 Google Fonts에서 불러온다', () => {
-  assert.match(read('ko/index.html'), /fonts\.googleapis\.com\/css2\?family=Gowun/);
+test('홈의 모든 계산기 카드는 분야, 검색어, 아이콘을 가진다', () => {
+  const home = read('ko/index.html');
+  const groups = home.match(/<section class="category" data-group[\s\S]*?<\/section>/g);
+  const cards = groups.join('').match(/<a class="tool-card"[^>]*>[\s\S]*?<\/a>/g);
+  assert.equal(cards.length, 22);
+  for (const card of cards) {
+    assert.match(card, /data-group="(money|date|life|text)"/);
+    assert.match(card, /data-search="[^"]+"/);
+    assert.match(card, /<svg class="icon"/);
+  }
+});
+
+test('Pretendard 글꼴을 jsDelivr에서 불러오고 Google Fonts는 쓰지 않는다', () => {
+  for (const page of ['ko/index.html', 'en/bmi/index.html', '404.html']) {
+    const html = read(page);
+    assert.match(html, /cdn\.jsdelivr\.net\/gh\/orioncactus\/pretendard@v1\.3\.9\//, page);
+    assert.doesNotMatch(html, /fonts\.googleapis\.com/, page);
+  }
+});
+
+test('모든 도구에 아이콘이 정해져 있다', () => {
+  const { ICONS, TOOL_ICONS } = require('../scripts/lib/icons');
+  const { TOOL_FORMS } = require('../scripts/lib/forms');
+  for (const slug of Object.keys(TOOL_FORMS).concat(['char-count', 'case-convert', 'dedupe-lines', 'line-cleanup'])) {
+    assert.ok(TOOL_ICONS[slug] && ICONS[TOOL_ICONS[slug]], slug);
+  }
+});
+
+test('계산기 화면은 입력 카드와 결과 카드로 나뉜다', () => {
+  for (const page of ['ko/take-home-pay/index.html', 'en/car-tax/index.html', 'ko/char-count/index.html']) {
+    const html = read(page);
+    const form = html.match(/<form class="tool-form" id="tool-form">([\s\S]*?)<\/form>/);
+    assert.ok(form, page);
+    assert.match(form[1], /<div class="input-card">[\s\S]*<\/div>\s*<div class="results"/, page);
+  }
+  assert.match(read('ko/take-home-pay/index.html'), /<div class="deduction-bars" id="deduction-bars"/);
 });
 
 test('스타일에 카테고리별 색 변수가 있다', () => {
@@ -790,10 +836,10 @@ test('연말정산 가이드가 실수령액 계산기와 연결되고 비교표
   assert.ok((page.match(/<table class="data-table">/g) || []).length >= 3);
 });
 
-test('웹폰트는 화면 표시를 막지 않게 불러오고 쓰지 않는 굵기는 받지 않는다', () => {
+test('웹폰트는 화면 표시를 막지 않게 불러온다', () => {
   for (const page of ['ko/index.html', 'en/take-home-pay/index.html', 'ko/guides/annual-leave/index.html', '404.html']) {
     const html = read(page);
-    const fontLinks = html.match(/<link[^>]+fonts\.googleapis\.com\/css2[^>]*>/g) || [];
+    const fontLinks = html.match(/<link[^>]+pretendard[^>]+\.css[^>]*>/g) || [];
     assert.ok(fontLinks.length >= 2, page);
     for (const link of fontLinks) {
       assert.doesNotMatch(link, /wght@400;700/, page);
@@ -803,7 +849,7 @@ test('웹폰트는 화면 표시를 막지 않게 불러오고 쓰지 않는 굵
         assert.ok(html.includes(`<noscript>${link}</noscript>`), page);
       }
     }
-    assert.match(html, /<link rel="preload" as="style" href="https:\/\/fonts\.googleapis\.com\/css2[^"]+">/, page);
+    assert.match(html, /<link rel="preload" as="style" href="https:\/\/cdn\.jsdelivr\.net\/gh\/orioncactus\/pretendard[^"]+">/, page);
     assert.match(html, /media="print" onload="this\.media='all'"/, page);
   }
 });

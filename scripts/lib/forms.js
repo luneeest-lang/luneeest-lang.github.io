@@ -128,6 +128,7 @@ const TOOL_FORMS = {
     errorKeys: [],
   },
   'take-home-pay': {
+    deductionBars: true,
     inputs: [
       { id: 'annualSalary', labelKey: 'annualSalaryLabel', type: 'text', inputmode: 'decimal', unitKey: 'unitWon', value: '40,000,000', example: true },
       { id: 'nonTaxable', labelKey: 'nonTaxableLabel', type: 'text', inputmode: 'decimal', unitKey: 'unitWon', value: '200,000' },
@@ -437,7 +438,16 @@ const CALC_SLUGS = [
 ];
 const TEXT_SLUGS = ['char-count', 'case-convert', 'line-cleanup', 'dedupe-lines'];
 
-module.exports = { TOOL_FORMS, CALC_SLUGS, TEXT_SLUGS };
+// Home page groups (filter buttons) and the "popular" row, from search data.
+const HOME_GROUPS = [
+  ['money', 'groupMoney', 'briefcase', ['take-home-pay', 'hourly-wage', 'weekly-holiday-pay', 'severance', 'unemployment-benefit', 'annual-leave', 'parental-leave-pay']],
+  ['date', 'groupDate', 'calendar', ['date-add', 'date-diff', 'korean-age', 'discharge-date', 'military-savings']],
+  ['life', 'groupLife', 'building-community', ['loan-calculator', 'brokerage-fee', 'car-tax', 'pyeong', 'percent', 'bmi']],
+  ['text', 'groupText', 'typography', ['char-count', 'case-convert', 'dedupe-lines', 'line-cleanup']],
+];
+const POPULAR = ['date-add', 'take-home-pay', 'discharge-date', 'korean-age', 'date-diff', 'hourly-wage', 'car-tax', 'char-count'];
+
+module.exports = { TOOL_FORMS, CALC_SLUGS, TEXT_SLUGS, HOME_GROUPS, POPULAR };
 
 // Two or three tools a visitor is likely to need next, shown under each tool.
 const RELATED_TOOLS = {

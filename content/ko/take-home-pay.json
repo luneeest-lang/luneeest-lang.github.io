@@ -25,6 +25,8 @@
     }
   ],
   "labels": {
+    "barNetFormat": "실수령 {p}%",
+    "barDeductionFormat": "세금·4대 보험 {p}%",
     "annualSalaryLabel": "세전 연봉",
     "nonTaxableLabel": "월 비과세액 (식대 등)",
     "familyLabel": "공제대상가족 수 (본인 포함)",

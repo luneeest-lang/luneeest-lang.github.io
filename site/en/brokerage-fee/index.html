@@ -4,11 +4,10 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <meta name="naver-site-verification" content="039452e4a2ed6ef92166e9a02eaa07735279ac95" />
-  <link rel="preconnect" href="https://fonts.googleapis.com">
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link rel="preload" as="style" href="https://fonts.googleapis.com/css2?family=Gowun+Batang&family=Gowun+Dodum&display=swap">
-  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Gowun+Batang&family=Gowun+Dodum&display=swap" media="print" onload="this.media='all'">
-  <noscript><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Gowun+Batang&family=Gowun+Dodum&display=swap"></noscript>
+  <link rel="preconnect" href="https://cdn.jsdelivr.net" crossorigin>
+  <link rel="preload" as="style" href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/variable/pretendardvariable-dynamic-subset.min.css">
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/variable/pretendardvariable-dynamic-subset.min.css" media="print" onload="this.media='all'">
+  <noscript><link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/variable/pretendardvariable-dynamic-subset.min.css"></noscript>
   <title>Korea Real Estate Agent Fee Calculator (Sale, Jeonse, Rent)</title>
   <meta name="description" content="Find the legal maximum real estate agent fee in Korea for a home sale, jeonse or monthly rent from the official rate table, with officetel rates and 10% VAT.">
   <link rel="canonical" href="https://moatool.com/en/brokerage-fee/">
@@ -26,10 +25,10 @@
   <meta property="og:locale" content="en_US">
   <meta name="twitter:card" content="summary_large_image">
   <script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"WebApplication","name":"Real Estate Agent Fee Calculator (Korea)","description":"Find the legal maximum real estate agent fee in Korea for a home sale, jeonse or monthly rent from the official rate table, with officetel rates and 10% VAT.","url":"https://moatool.com/en/brokerage-fee/","inLanguage":"en","applicationCategory":"UtilitiesApplication","operatingSystem":"Any","browserRequirements":"Requires JavaScript","isAccessibleForFree":true,"offers":{"@type":"Offer","price":"0","priceCurrency":"KRW"},"dateModified":"2026-11-30","publisher":{"@id":"https://moatool.com/#organization"}},{"@type":"Organization","@id":"https://moatool.com/#organization","name":"moatool","alternateName":"모아툴","url":"https://moatool.com/","logo":"https://moatool.com/assets/apple-touch-icon.png"},{"@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Home","item":"https://moatool.com/en/"},{"@type":"ListItem","position":2,"name":"Real Estate Agent Fee Calculator (Korea)","item":"https://moatool.com/en/brokerage-fee/"}]}]}</script>
-  <link rel="stylesheet" href="/assets/style.css?v=c488f2a3">
-  <link rel="icon" href="/assets/favicon.svg?v=c488f2a3" type="image/svg+xml">
+  <link rel="stylesheet" href="/assets/style.css?v=db8854d7">
+  <link rel="icon" href="/assets/favicon.svg?v=db8854d7" type="image/svg+xml">
   <link rel="icon" href="/favicon.ico" sizes="48x48">
-  <link rel="apple-touch-icon" href="/assets/apple-touch-icon.png?v=c488f2a3">
+  <link rel="apple-touch-icon" href="/assets/apple-touch-icon.png?v=db8854d7">
   <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-4375672351563367" crossorigin="anonymous"></script>
 </head>
 <body>
@@ -41,6 +40,7 @@
 <main class="tool" data-category="calc">
   <h1>Real Estate Agent Fee Calculator (Korea)</h1>
   <form class="tool-form" id="tool-form">
+    <div class="input-card">
     <p class="example-hint">Example values are filled in. Replace them with your own and the result updates right away.</p>
     <div class="field">
   <label for="deal">Deal type</label>
@@ -65,6 +65,7 @@
   </div>
 </div>
     
+    </div>
     <div class="results" aria-live="polite">
       <div class="output output-primary">
   <span class="output-label">Maximum fee (one party)</span>
@@ -82,6 +83,7 @@
   <span class="output-label">With 10% VAT</span>
   <output id="feeWithVat"></output>
 </div>
+      
     </div>
     <p class="error" data-error="errorInvalidAmount" role="alert" hidden>Enter a sale price or deposit greater than 0.</p>
 <p class="error" data-error="errorInvalidRent" role="alert" hidden>Enter a monthly rent of 0 or more.</p>
@@ -134,14 +136,17 @@
   <section class="related-tools">
     <h2>Related tools</h2>
     <div class="grid"><a class="tool-card" data-category="calc" href="/en/loan-calculator/">
+  <span class="tool-card-icon"><svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M3 21l18 0"/><path d="M3 10l18 0"/><path d="M5 6l7 -3l7 3"/><path d="M4 10l0 11"/><path d="M20 10l0 11"/><path d="M8 14l0 3"/><path d="M12 14l0 3"/><path d="M16 14l0 3"/></svg></span>
   <span class="tool-card-title">Loan interest calculator</span>
   <span class="tool-card-desc">Enter a loan amount, rate, and term to compare equal payments, equal principal, and interest-only repayment, with a monthly schedule.</span>
 </a>
 <a class="tool-card" data-category="calc" href="/en/pyeong/">
+  <span class="tool-card-icon"><svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M17 3l4 4l-14 14l-4 -4z"/><path d="M16 7l-1.5 -1.5"/><path d="M13 10l-1.5 -1.5"/><path d="M10 13l-1.5 -1.5"/><path d="M7 16l-1.5 -1.5"/></svg></span>
   <span class="tool-card-title">Pyeong to square meters converter</span>
   <span class="tool-card-desc">Convert pyeong, the Korean unit of floor area, to square meters and back. 1 pyeong is about 3.3058 m², or about 35.58 square feet.</span>
 </a>
 <a class="tool-card" data-category="calc" href="/en/percent/">
+  <span class="tool-card-icon"><svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M17 17m-1 0a1 1 0 1 0 2 0a1 1 0 1 0 -2 0"/><path d="M7 7m-1 0a1 1 0 1 0 2 0a1 1 0 1 0 -2 0"/><path d="M6 18l12 -12"/></svg></span>
   <span class="tool-card-title">Percentage calculator</span>
   <span class="tool-card-desc">Four percentage calculations in one place: B% of A, what percent A is of B, percent change from A to B, and A increased or decreased by B%.</span>
 </a></div>
@@ -163,8 +168,8 @@
   <p><a href="/en/guides/">Guides</a> · <a href="/en/about/">About this site</a> · <a href="/en/contact/">Contact</a> · <a href="/en/privacy/">Privacy policy</a></p>
 </footer>
 <script type="application/json" id="tool-labels">{"dealLabel":"Deal type","dealSale":"Sale / exchange","dealLease":"Jeonse (deposit lease)","dealMonthly":"Monthly rent","propertyLabel":"Property type","propertyHouse":"Home (apartment, villa, house)","propertyOfficetel":"Residential officetel (85 m² or less)","propertyOther":"Other (land, shops, etc.)","amountLabel":"Sale price or deposit","rentLabel":"Monthly rent (rent deals only)","unitWon":"won","wonFormat":"{n} won","feeLabel":"Maximum fee (one party)","rateLabel":"Maximum rate","rateCapFormat":"{rate} (cap {cap})","baseLabel":"Transaction amount","feeWithVatLabel":"With 10% VAT","errorInvalidAmount":"Enter a sale price or deposit greater than 0.","errorInvalidRent":"Enter a monthly rent of 0 or more.","feeTableHeading":"Maximum home brokerage fee by transaction amount","feeTableNote":"The legal maximum one party pays when trading a home, calculated from the rates and caps in Table 1 of the Enforcement Rule. VAT is not included.","colAmount":"Amount (won)","colSale":"Sale maximum (won)","colLease":"Jeonse maximum (won)"}</script>
-<script src="/assets/logic/living.js?v=c488f2a3"></script>
-<script src="/assets/common.js?v=c488f2a3"></script>
-<script src="/assets/tools/brokerage-fee.js?v=c488f2a3" defer></script>
+<script src="/assets/logic/living.js?v=db8854d7"></script>
+<script src="/assets/common.js?v=db8854d7"></script>
+<script src="/assets/tools/brokerage-fee.js?v=db8854d7" defer></script>
 </body>
 </html>

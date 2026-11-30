@@ -4,11 +4,10 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <meta name="naver-site-verification" content="039452e4a2ed6ef92166e9a02eaa07735279ac95" />
-  <link rel="preconnect" href="https://fonts.googleapis.com">
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link rel="preload" as="style" href="https://fonts.googleapis.com/css2?family=Gowun+Batang&family=Gowun+Dodum&display=swap">
-  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Gowun+Batang&family=Gowun+Dodum&display=swap" media="print" onload="this.media='all'">
-  <noscript><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Gowun+Batang&family=Gowun+Dodum&display=swap"></noscript>
+  <link rel="preconnect" href="https://cdn.jsdelivr.net" crossorigin>
+  <link rel="preload" as="style" href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/variable/pretendardvariable-dynamic-subset.min.css">
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/variable/pretendardvariable-dynamic-subset.min.css" media="print" onload="this.media='all'">
+  <noscript><link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/variable/pretendardvariable-dynamic-subset.min.css"></noscript>
   <title>Korean Annual Leave Calculator | Days and Unused Leave Pay</title>
   <meta name="description" content="Find how many paid annual leave days you have under Korean labor law based on your hire date, when the next days arrive, and your unused leave pay.">
   <link rel="canonical" href="https://moatool.com/en/annual-leave/">
@@ -26,10 +25,10 @@
   <meta property="og:locale" content="en_US">
   <meta name="twitter:card" content="summary_large_image">
   <script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"WebApplication","name":"Korean annual leave calculator","description":"Find how many paid annual leave days you have under Korean labor law based on your hire date, when the next days arrive, and your unused leave pay.","url":"https://moatool.com/en/annual-leave/","inLanguage":"en","applicationCategory":"UtilitiesApplication","operatingSystem":"Any","browserRequirements":"Requires JavaScript","isAccessibleForFree":true,"offers":{"@type":"Offer","price":"0","priceCurrency":"KRW"},"dateModified":"2026-11-13","publisher":{"@id":"https://moatool.com/#organization"}},{"@type":"Organization","@id":"https://moatool.com/#organization","name":"moatool","alternateName":"모아툴","url":"https://moatool.com/","logo":"https://moatool.com/assets/apple-touch-icon.png"},{"@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Home","item":"https://moatool.com/en/"},{"@type":"ListItem","position":2,"name":"Korean annual leave calculator","item":"https://moatool.com/en/annual-leave/"}]}]}</script>
-  <link rel="stylesheet" href="/assets/style.css?v=c488f2a3">
-  <link rel="icon" href="/assets/favicon.svg?v=c488f2a3" type="image/svg+xml">
+  <link rel="stylesheet" href="/assets/style.css?v=db8854d7">
+  <link rel="icon" href="/assets/favicon.svg?v=db8854d7" type="image/svg+xml">
   <link rel="icon" href="/favicon.ico" sizes="48x48">
-  <link rel="apple-touch-icon" href="/assets/apple-touch-icon.png?v=c488f2a3">
+  <link rel="apple-touch-icon" href="/assets/apple-touch-icon.png?v=db8854d7">
   <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-4375672351563367" crossorigin="anonymous"></script>
 </head>
 <body>
@@ -41,6 +40,7 @@
 <main class="tool" data-category="calc">
   <h1>Korean annual leave calculator</h1>
   <form class="tool-form" id="tool-form">
+    <div class="input-card">
     <p class="example-hint">Example values are filled in. Replace them with your own and the result updates right away.</p>
     <div class="field">
   <label for="hireDate">Hire date</label>
@@ -71,6 +71,7 @@
   </div>
 </div>
     
+    </div>
     <div class="results" aria-live="polite">
       <div class="output output-primary">
   <span class="output-label">Leave this year</span>
@@ -92,6 +93,7 @@
   <span class="output-label">Unused leave pay</span>
   <output id="leavePay"></output>
 </div>
+      
     </div>
     <p class="error" data-error="errorInvalidDate" role="alert" hidden>Enter a valid date.</p>
 <p class="error" data-error="errorHireAfterBase" role="alert" hidden>The hire date is after the reference date.</p>
@@ -135,14 +137,17 @@
   <section class="related-tools">
     <h2>Related tools</h2>
     <div class="grid"><a class="tool-card" data-category="calc" href="/en/severance/">
+  <span class="tool-card-icon"><svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M5 21v-16a2 2 0 0 1 2 -2h10a2 2 0 0 1 2 2v16l-3 -2l-2 2l-2 -2l-2 2l-2 -2l-3 2m4 -14h6m-6 4h6m-2 4h2"/></svg></span>
   <span class="tool-card-title">Severance pay calculator</span>
   <span class="tool-card-desc">Estimate Korean severance pay (toejikgeum): average daily wage × 30 days for each year worked. Enter your dates and last three months of wages.</span>
 </a>
 <a class="tool-card" data-category="calc" href="/en/take-home-pay/">
+  <span class="tool-card-icon"><svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M7 9m0 2a2 2 0 0 1 2 -2h10a2 2 0 0 1 2 2v6a2 2 0 0 1 -2 2h-10a2 2 0 0 1 -2 -2z"/><path d="M14 14m-2 0a2 2 0 1 0 4 0a2 2 0 1 0 -4 0"/><path d="M17 9v-2a2 2 0 0 0 -2 -2h-10a2 2 0 0 0 -2 2v6a2 2 0 0 0 2 2h2"/></svg></span>
   <span class="tool-card-title">Korean take-home pay calculator</span>
   <span class="tool-card-desc">Estimate monthly take-home pay in South Korea after the four social insurances and income tax from the official NTS withholding table, with family deductions.</span>
 </a>
 <a class="tool-card" data-category="calc" href="/en/hourly-wage/">
+  <span class="tool-card-icon"><svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M20.866 10.45a9 9 0 1 0 -7.815 10.488"/><path d="M12 7v5l1.5 1.5"/><path d="M21 15h-2.5a1.5 1.5 0 0 0 0 3h1a1.5 1.5 0 0 1 0 3h-2.5"/><path d="M19 21v1m0 -8v1"/></svg></span>
   <span class="tool-card-title">Korean hourly and monthly wage calculator</span>
   <span class="tool-card-desc">Convert an hourly wage to a monthly wage in Korea and back, including weekly holiday pay (juhyu sudang) and the 209-hour monthly standard.</span>
 </a></div>
@@ -164,8 +169,8 @@
   <p><a href="/en/guides/">Guides</a> · <a href="/en/about/">About this site</a> · <a href="/en/contact/">Contact</a> · <a href="/en/privacy/">Privacy policy</a></p>
 </footer>
 <script type="application/json" id="tool-labels">{"hireDateLabel":"Hire date","onLabel":"Reference date (last working day if leaving)","monthlyWageLabel":"Monthly ordinary wage (optional)","unusedDaysLabel":"Unused leave days (optional)","unitWon":"won","unitDays":"days","wonFormat":"{n} won","daysFormat":"{n} days","yearsFormat":"{n} full years","leaveNowLabel":"Leave this year","leaveYearFormat":"{n} (granted {date})","leaveMonthlyFormat":"{n} (first year, 1 day a month)","yearsCompletedLabel":"Length of service","totalAccruedLabel":"Total leave accrued since hire","nextGrantLabel":"Next leave grant","nextGrantFormat":"{n} on {date}","leavePayLabel":"Unused leave pay","leavePayFormat":"{pay} (daily wage {daily})","leavePayHint":"Enter monthly wage and unused days to calculate","errorInvalidDate":"Enter a valid date.","errorHireAfterBase":"The hire date is after the reference date.","errorInvalidWage":"Enter a monthly wage greater than 0.","errorInvalidDays":"Enter unused days of 0 or more, in steps of 0.5."}</script>
-<script src="/assets/logic/date.js?v=c488f2a3"></script>
-<script src="/assets/common.js?v=c488f2a3"></script>
-<script src="/assets/tools/annual-leave.js?v=c488f2a3" defer></script>
+<script src="/assets/logic/date.js?v=db8854d7"></script>
+<script src="/assets/common.js?v=db8854d7"></script>
+<script src="/assets/tools/annual-leave.js?v=db8854d7" defer></script>
 </body>
 </html>

@@ -4,11 +4,10 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <meta name="naver-site-verification" content="039452e4a2ed6ef92166e9a02eaa07735279ac95" />
-  <link rel="preconnect" href="https://fonts.googleapis.com">
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link rel="preload" as="style" href="https://fonts.googleapis.com/css2?family=Gowun+Batang&family=Gowun+Dodum&display=swap">
-  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Gowun+Batang&family=Gowun+Dodum&display=swap" media="print" onload="this.media='all'">
-  <noscript><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Gowun+Batang&family=Gowun+Dodum&display=swap"></noscript>
+  <link rel="preconnect" href="https://cdn.jsdelivr.net" crossorigin>
+  <link rel="preload" as="style" href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/variable/pretendardvariable-dynamic-subset.min.css">
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/variable/pretendardvariable-dynamic-subset.min.css" media="print" onload="this.media='all'">
+  <noscript><link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/variable/pretendardvariable-dynamic-subset.min.css"></noscript>
   <title>자동차세 계산기 2027 | 배기량·차령 경감, 1월 연납 할인</title>
   <meta name="description" content="배기량과 최초 등록일만 넣으면 6월·12월 자동차세와 지방교육세, 1월 연납 금액을 계산합니다. 차령 3년차부터 5%씩 최대 50% 경감과 전기차 10만 원 기준을 반영했습니다.">
   <link rel="canonical" href="https://moatool.com/ko/car-tax/">
@@ -26,10 +25,10 @@
   <meta property="og:locale" content="ko_KR">
   <meta name="twitter:card" content="summary_large_image">
   <script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"WebApplication","name":"자동차세 계산기","description":"배기량과 최초 등록일만 넣으면 6월·12월 자동차세와 지방교육세, 1월 연납 금액을 계산합니다. 차령 3년차부터 5%씩 최대 50% 경감과 전기차 10만 원 기준을 반영했습니다.","url":"https://moatool.com/ko/car-tax/","inLanguage":"ko","applicationCategory":"UtilitiesApplication","operatingSystem":"Any","browserRequirements":"Requires JavaScript","isAccessibleForFree":true,"offers":{"@type":"Offer","price":"0","priceCurrency":"KRW"},"dateModified":"2026-11-30","publisher":{"@id":"https://moatool.com/#organization"}},{"@type":"Organization","@id":"https://moatool.com/#organization","name":"moatool","alternateName":"모아툴","url":"https://moatool.com/","logo":"https://moatool.com/assets/apple-touch-icon.png"},{"@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"홈","item":"https://moatool.com/ko/"},{"@type":"ListItem","position":2,"name":"자동차세 계산기","item":"https://moatool.com/ko/car-tax/"}]}]}</script>
-  <link rel="stylesheet" href="/assets/style.css?v=c488f2a3">
-  <link rel="icon" href="/assets/favicon.svg?v=c488f2a3" type="image/svg+xml">
+  <link rel="stylesheet" href="/assets/style.css?v=db8854d7">
+  <link rel="icon" href="/assets/favicon.svg?v=db8854d7" type="image/svg+xml">
   <link rel="icon" href="/favicon.ico" sizes="48x48">
-  <link rel="apple-touch-icon" href="/assets/apple-touch-icon.png?v=c488f2a3">
+  <link rel="apple-touch-icon" href="/assets/apple-touch-icon.png?v=db8854d7">
   <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-4375672351563367" crossorigin="anonymous"></script>
 </head>
 <body>
@@ -41,6 +40,7 @@
 <main class="tool" data-category="calc">
   <h1>자동차세 계산기</h1>
   <form class="tool-form" id="tool-form">
+    <div class="input-card">
     <p class="example-hint">예시 값이 미리 들어 있습니다. 내 값으로 바꾸면 결과가 바로 다시 계산됩니다.</p>
     <div class="field">
   <label for="fuel">연료</label>
@@ -65,6 +65,7 @@
   <select id="year" name="year"><option value="2027">2027년</option><option value="2026">2026년</option></select>
 </div>
     
+    </div>
     <div class="results" aria-live="polite">
       <div class="output output-primary">
   <span class="output-label">1년 자동차세 (지방교육세 포함)</span>
@@ -90,6 +91,7 @@
   <span class="output-label">1년 세목별 합계</span>
   <output id="breakdown"></output>
 </div>
+      
     </div>
     <p class="error" data-error="errorInvalidCc" role="alert" hidden>배기량을 0보다 큰 숫자(cc)로 입력해 주세요.</p>
 <p class="error" data-error="errorInvalidDate" role="alert" hidden>최초 등록일을 과세 연도와 같거나 이전 날짜로 입력해 주세요.</p>
@@ -139,14 +141,17 @@
   <section class="related-tools">
     <h2>함께 쓰면 좋은 도구</h2>
     <div class="grid"><a class="tool-card" data-category="calc" href="/ko/loan-calculator/">
+  <span class="tool-card-icon"><svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M3 21l18 0"/><path d="M3 10l18 0"/><path d="M5 6l7 -3l7 3"/><path d="M4 10l0 11"/><path d="M20 10l0 11"/><path d="M8 14l0 3"/><path d="M12 14l0 3"/><path d="M16 14l0 3"/></svg></span>
   <span class="tool-card-title">대출 이자 계산기</span>
   <span class="tool-card-desc">대출 원금, 금리, 기간을 넣으면 원리금균등, 원금균등, 만기일시 상환 방식별 월 상환액과 총 이자, 월별 상환표를 계산합니다.</span>
 </a>
 <a class="tool-card" data-category="calc" href="/ko/percent/">
+  <span class="tool-card-icon"><svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M17 17m-1 0a1 1 0 1 0 2 0a1 1 0 1 0 -2 0"/><path d="M7 7m-1 0a1 1 0 1 0 2 0a1 1 0 1 0 -2 0"/><path d="M6 18l12 -12"/></svg></span>
   <span class="tool-card-title">퍼센트 계산기</span>
   <span class="tool-card-desc">A의 B%, A는 B의 몇 %, A에서 B로 몇 % 증감했는지, A에서 B% 늘리거나 줄인 값을 바로 계산합니다. 할인율, 상승률 계산에 쓰세요.</span>
 </a>
 <a class="tool-card" data-category="calc" href="/ko/date-diff/">
+  <span class="tool-card-icon"><svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M11.795 21h-6.795a2 2 0 0 1 -2 -2v-12a2 2 0 0 1 2 -2h12a2 2 0 0 1 2 2v4"/><path d="M18 14v4h4"/><path d="M18 18m-4 0a4 4 0 1 0 8 0a4 4 0 1 0 -8 0"/><path d="M15 3v4"/><path d="M7 3v4"/><path d="M3 11h16"/></svg></span>
   <span class="tool-card-title">날짜 수 세기 (날짜 차이 계산기)</span>
   <span class="tool-card-desc">시작일과 종료일을 넣으면 두 날짜 사이가 며칠인지, 몇 주인지 바로 셉니다. 사귄 날, 시험까지 남은 날 세기에 쓰세요. 윤년도 반영됩니다.</span>
 </a></div>
@@ -168,8 +173,8 @@
   <p><a href="/ko/guides/">가이드</a> · <a href="/ko/about/">사이트 소개</a> · <a href="/ko/contact/">문의</a> · <a href="/ko/privacy/">개인정보처리방침</a></p>
 </footer>
 <script type="application/json" id="tool-labels">{"fuelLabel":"연료","fuelEngine":"휘발유·경유·LPG·하이브리드","fuelElectric":"전기차 (수소전기차 포함)","ccLabel":"배기량","unitCc":"cc","registeredLabel":"최초 등록일 (차령 기산일)","yearLabel":"과세 연도","year2027":"2027년","year2026":"2026년","wonFormat":"{n}원","yearsFormat":"{n}년차","agePairFormat":"6월분 {first} · 12월분 {second}","breakdownFormat":"자동차세 {tax} + 지방교육세 {education}","juneLumpFormat":"{amount} (1년 치를 6월에 한꺼번에)","paidInJune":"6월에 함께 냄","annualTotalLabel":"1년 자동차세 (지방교육세 포함)","firstHalfLabel":"6월분 (1기)","secondHalfLabel":"12월분 (2기)","prepayLabel":"1월에 연납하면","ageLabel":"차령","breakdownLabel":"1년 세목별 합계","errorInvalidCc":"배기량을 0보다 큰 숫자(cc)로 입력해 주세요.","errorInvalidDate":"최초 등록일을 과세 연도와 같거나 이전 날짜로 입력해 주세요.","carTableHeading":"배기량·차령별 1년 자동차세 (2027년, 지방교육세 포함)","carTableNote":"비영업용 승용차가 2027년에 내는 1년 합계입니다(연납 공제 전). 차령은 1월 1일에 처음 등록한 차를 기준으로 했고, 위 계산기와 같은 식으로 계산했습니다.","colCc":"배기량 (cc)","colAgeNew":"1~2년차 (원)","colAge5":"5년차 (원)","colAge10":"10년차 (원)","colAge12":"12년차 이상 (원)"}</script>
-<script src="/assets/logic/living.js?v=c488f2a3"></script>
-<script src="/assets/common.js?v=c488f2a3"></script>
-<script src="/assets/tools/car-tax.js?v=c488f2a3" defer></script>
+<script src="/assets/logic/living.js?v=db8854d7"></script>
+<script src="/assets/common.js?v=db8854d7"></script>
+<script src="/assets/tools/car-tax.js?v=db8854d7" defer></script>
 </body>
 </html>

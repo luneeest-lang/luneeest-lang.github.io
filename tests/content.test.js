@@ -199,11 +199,11 @@ test('개인정보처리방침 콘텐츠가 두 언어로 있다', () => {
 
 test('개인정보처리방침은 쿠키, 광고, 글꼴 서비스, 입력값 처리를 다룬다', () => {
   const ko = JSON.stringify(loadPrivacy('ko'));
-  for (const word of ['쿠키', 'AdSense', 'Google Fonts', 'GitHub Pages', '서버로 전송되지 않']) {
+  for (const word of ['쿠키', 'AdSense', 'jsDelivr', 'GitHub Pages', '서버로 전송되지 않']) {
     assert.ok(ko.includes(word), `ko privacy mentions ${word}`);
   }
   const en = JSON.stringify(loadPrivacy('en'));
-  for (const word of ['cookies', 'AdSense', 'Google Fonts', 'GitHub Pages', 'never sent']) {
+  for (const word of ['cookies', 'AdSense', 'jsDelivr', 'GitHub Pages', 'never sent']) {
     assert.ok(en.includes(word), `en privacy mentions ${word}`);
   }
 });

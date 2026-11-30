@@ -4,11 +4,10 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <meta name="naver-site-verification" content="039452e4a2ed6ef92166e9a02eaa07735279ac95" />
-  <link rel="preconnect" href="https://fonts.googleapis.com">
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link rel="preload" as="style" href="https://fonts.googleapis.com/css2?family=Gowun+Batang&family=Gowun+Dodum&display=swap">
-  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Gowun+Batang&family=Gowun+Dodum&display=swap" media="print" onload="this.media='all'">
-  <noscript><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Gowun+Batang&family=Gowun+Dodum&display=swap"></noscript>
+  <link rel="preconnect" href="https://cdn.jsdelivr.net" crossorigin>
+  <link rel="preload" as="style" href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/variable/pretendardvariable-dynamic-subset.min.css">
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/variable/pretendardvariable-dynamic-subset.min.css" media="print" onload="this.media='all'">
+  <noscript><link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/variable/pretendardvariable-dynamic-subset.min.css"></noscript>
   <title>연봉 실수령액 계산기 | 2026 4대보험·소득세 공제 후 월급</title>
   <meta name="description" content="연봉을 넣으면 국민연금, 건강보험, 장기요양, 고용보험과 국세청 간이세액표 소득세를 뺀 월 실수령액을 계산합니다. 부양가족과 자녀 공제도 반영합니다.">
   <link rel="canonical" href="https://moatool.com/ko/take-home-pay/">
@@ -26,10 +25,10 @@
   <meta property="og:locale" content="ko_KR">
   <meta name="twitter:card" content="summary_large_image">
   <script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"WebApplication","name":"연봉 실수령액 계산기","description":"연봉을 넣으면 국민연금, 건강보험, 장기요양, 고용보험과 국세청 간이세액표 소득세를 뺀 월 실수령액을 계산합니다. 부양가족과 자녀 공제도 반영합니다.","url":"https://moatool.com/ko/take-home-pay/","inLanguage":"ko","applicationCategory":"UtilitiesApplication","operatingSystem":"Any","browserRequirements":"Requires JavaScript","isAccessibleForFree":true,"offers":{"@type":"Offer","price":"0","priceCurrency":"KRW"},"dateModified":"2026-11-15","publisher":{"@id":"https://moatool.com/#organization"}},{"@type":"Organization","@id":"https://moatool.com/#organization","name":"moatool","alternateName":"모아툴","url":"https://moatool.com/","logo":"https://moatool.com/assets/apple-touch-icon.png"},{"@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"홈","item":"https://moatool.com/ko/"},{"@type":"ListItem","position":2,"name":"연봉 실수령액 계산기","item":"https://moatool.com/ko/take-home-pay/"}]}]}</script>
-  <link rel="stylesheet" href="/assets/style.css?v=c488f2a3">
-  <link rel="icon" href="/assets/favicon.svg?v=c488f2a3" type="image/svg+xml">
+  <link rel="stylesheet" href="/assets/style.css?v=db8854d7">
+  <link rel="icon" href="/assets/favicon.svg?v=db8854d7" type="image/svg+xml">
   <link rel="icon" href="/favicon.ico" sizes="48x48">
-  <link rel="apple-touch-icon" href="/assets/apple-touch-icon.png?v=c488f2a3">
+  <link rel="apple-touch-icon" href="/assets/apple-touch-icon.png?v=db8854d7">
   <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-4375672351563367" crossorigin="anonymous"></script>
 </head>
 <body>
@@ -41,6 +40,7 @@
 <main class="tool" data-category="calc">
   <h1>연봉 실수령액 계산기</h1>
   <form class="tool-form" id="tool-form">
+    <div class="input-card">
     <p class="example-hint">예시 값이 미리 들어 있습니다. 내 값으로 바꾸면 결과가 바로 다시 계산됩니다.</p>
     <div class="field">
   <label for="annualSalary">세전 연봉</label>
@@ -71,6 +71,7 @@
   </div>
 </div>
     
+    </div>
     <div class="results" aria-live="polite">
       <div class="output output-primary">
   <span class="output-label">월 실수령액</span>
@@ -108,6 +109,7 @@
   <span class="output-label">지방소득세 (소득세의 10%)</span>
   <output id="localTax"></output>
 </div>
+      <div class="deduction-bars" id="deduction-bars" hidden></div>
     </div>
     <p class="error" data-error="errorInvalidSalary" role="alert" hidden>연봉을 0보다 큰 숫자로 입력해 주세요.</p>
 <p class="error" data-error="errorInvalidNonTaxable" role="alert" hidden>비과세액은 0 이상이고 월급보다 적어야 합니다.</p>
@@ -168,14 +170,17 @@
   <section class="related-tools">
     <h2>함께 쓰면 좋은 도구</h2>
     <div class="grid"><a class="tool-card" data-category="calc" href="/ko/hourly-wage/">
+  <span class="tool-card-icon"><svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M20.866 10.45a9 9 0 1 0 -7.815 10.488"/><path d="M12 7v5l1.5 1.5"/><path d="M21 15h-2.5a1.5 1.5 0 0 0 0 3h1a1.5 1.5 0 0 1 0 3h-2.5"/><path d="M19 21v1m0 -8v1"/></svg></span>
   <span class="tool-card-title">시급 월급 계산기</span>
   <span class="tool-card-desc">시급을 월급으로, 월급을 시급으로 바꿉니다. 주 근무시간에 따라 주휴수당과 월 환산 시간(주 40시간이면 209시간)을 자동으로 계산합니다.</span>
 </a>
 <a class="tool-card" data-category="calc" href="/ko/annual-leave/">
+  <span class="tool-card-icon"><svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M17.553 16.75a7.5 7.5 0 0 0 -10.606 0"/><path d="M18 3.804a6 6 0 0 0 -8.196 2.196l10.392 6a6 6 0 0 0 -2.196 -8.196z"/><path d="M16.732 10c1.658 -2.87 2.225 -5.644 1.268 -6.196c-.957 -.552 -3.075 1.326 -4.732 4.196"/><path d="M15 9l-3 5.196"/><path d="M3 19.25a2.4 2.4 0 0 1 1 -.25a2.4 2.4 0 0 1 2 1a2.4 2.4 0 0 0 2 1a2.4 2.4 0 0 0 2 -1a2.4 2.4 0 0 1 2 -1a2.4 2.4 0 0 1 2 1a2.4 2.4 0 0 0 2 1a2.4 2.4 0 0 0 2 -1a2.4 2.4 0 0 1 2 -1a2.4 2.4 0 0 1 1 .25"/></svg></span>
   <span class="tool-card-title">연차 계산기</span>
   <span class="tool-card-desc">입사일을 넣으면 근로기준법 기준으로 지금까지 생긴 연차와 다음 연차 발생일을 계산합니다. 월 통상임금과 미사용 일수로 연차수당도 계산합니다.</span>
 </a>
 <a class="tool-card" data-category="calc" href="/ko/severance/">
+  <span class="tool-card-icon"><svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M5 21v-16a2 2 0 0 1 2 -2h10a2 2 0 0 1 2 2v16l-3 -2l-2 2l-2 -2l-2 2l-2 -2l-3 2m4 -14h6m-6 4h6m-2 4h2"/></svg></span>
   <span class="tool-card-title">퇴직금 계산기</span>
   <span class="tool-card-desc">입사일과 퇴직일, 3개월 임금, 상여금, 연차수당을 넣으면 고용노동부 계산 방식으로 퇴직금 개략액을 계산합니다.</span>
 </a></div>
@@ -196,9 +201,9 @@
   <p>입력하신 값은 저장되거나 서버로 전송되지 않습니다. 광고 서비스는 쿠키를 사용할 수 있습니다.</p>
   <p><a href="/ko/guides/">가이드</a> · <a href="/ko/about/">사이트 소개</a> · <a href="/ko/contact/">문의</a> · <a href="/ko/privacy/">개인정보처리방침</a></p>
 </footer>
-<script type="application/json" id="tool-labels">{"annualSalaryLabel":"세전 연봉","nonTaxableLabel":"월 비과세액 (식대 등)","familyLabel":"공제대상가족 수 (본인 포함)","childrenLabel":"그중 8세 이상 20세 이하 자녀 수","unitWon":"원","unitPeople":"명","wonFormat":"{n}원","monthlyNetLabel":"월 실수령액","annualNetLabel":"연 실수령액 (월 × 12)","totalDeductionLabel":"월 공제액 합계","pensionLabel":"국민연금 (4.75%)","healthLabel":"건강보험 (3.595%)","longTermCareLabel":"장기요양보험","employmentLabel":"고용보험 (0.9%)","incomeTaxLabel":"소득세 (간이세액표)","localTaxLabel":"지방소득세 (소득세의 10%)","errorInvalidSalary":"연봉을 0보다 큰 숫자로 입력해 주세요.","errorInvalidNonTaxable":"비과세액은 0 이상이고 월급보다 적어야 합니다.","errorInvalidFamily":"공제대상가족 수는 본인을 포함해 1명에서 11명 사이로 입력해 주세요.","errorInvalidChildren":"자녀 수는 0 이상이고 공제대상가족 수보다 적어야 합니다.","salaryTableHeading":"연봉별 실수령액 표 (2026년 기준)","salaryTableNote":"비과세 식대 월 20만 원, 본인 1명(부양가족 없음)으로 계산했습니다. 2026년 4대보험 요율과 국세청 간이세액표 기준이며, 부양가족이나 8~20세 자녀가 있으면 소득세가 줄어 실수령액이 늘어납니다.","colSalary":"연봉 (원)","colMonthlyNet":"월 실수령액","colDeduction":"월 공제액","colAnnualNet":"연 실수령액"}</script>
-<script src="/assets/logic/salary.js?v=c488f2a3"></script>
-<script src="/assets/common.js?v=c488f2a3"></script>
-<script src="/assets/tools/take-home-pay.js?v=c488f2a3" defer></script>
+<script type="application/json" id="tool-labels">{"barNetFormat":"실수령 {p}%","barDeductionFormat":"세금·4대 보험 {p}%","annualSalaryLabel":"세전 연봉","nonTaxableLabel":"월 비과세액 (식대 등)","familyLabel":"공제대상가족 수 (본인 포함)","childrenLabel":"그중 8세 이상 20세 이하 자녀 수","unitWon":"원","unitPeople":"명","wonFormat":"{n}원","monthlyNetLabel":"월 실수령액","annualNetLabel":"연 실수령액 (월 × 12)","totalDeductionLabel":"월 공제액 합계","pensionLabel":"국민연금 (4.75%)","healthLabel":"건강보험 (3.595%)","longTermCareLabel":"장기요양보험","employmentLabel":"고용보험 (0.9%)","incomeTaxLabel":"소득세 (간이세액표)","localTaxLabel":"지방소득세 (소득세의 10%)","errorInvalidSalary":"연봉을 0보다 큰 숫자로 입력해 주세요.","errorInvalidNonTaxable":"비과세액은 0 이상이고 월급보다 적어야 합니다.","errorInvalidFamily":"공제대상가족 수는 본인을 포함해 1명에서 11명 사이로 입력해 주세요.","errorInvalidChildren":"자녀 수는 0 이상이고 공제대상가족 수보다 적어야 합니다.","salaryTableHeading":"연봉별 실수령액 표 (2026년 기준)","salaryTableNote":"비과세 식대 월 20만 원, 본인 1명(부양가족 없음)으로 계산했습니다. 2026년 4대보험 요율과 국세청 간이세액표 기준이며, 부양가족이나 8~20세 자녀가 있으면 소득세가 줄어 실수령액이 늘어납니다.","colSalary":"연봉 (원)","colMonthlyNet":"월 실수령액","colDeduction":"월 공제액","colAnnualNet":"연 실수령액"}</script>
+<script src="/assets/logic/salary.js?v=db8854d7"></script>
+<script src="/assets/common.js?v=db8854d7"></script>
+<script src="/assets/tools/take-home-pay.js?v=db8854d7" defer></script>
 </body>
 </html>
