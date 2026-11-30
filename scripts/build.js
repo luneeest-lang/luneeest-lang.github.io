@@ -35,6 +35,11 @@ const SLUGS = [
   'unemployment-benefit',
   'take-home-pay',
   'annual-leave',
+  'weekly-holiday-pay',
+  'parental-leave-pay',
+  'brokerage-fee',
+  'car-tax',
+  'military-savings',
 ];
 const LANGS = ['ko', 'en'];
 const GUIDE_SLUGS = {

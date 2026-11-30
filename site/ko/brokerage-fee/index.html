@@ -1,0 +1,170 @@
+<!doctype html>
+<html lang="ko">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="naver-site-verification" content="039452e4a2ed6ef92166e9a02eaa07735279ac95" />
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="preload" as="style" href="https://fonts.googleapis.com/css2?family=Gowun+Batang&family=Gowun+Dodum&display=swap">
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Gowun+Batang&family=Gowun+Dodum&display=swap" media="print" onload="this.media='all'">
+  <noscript><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Gowun+Batang&family=Gowun+Dodum&display=swap"></noscript>
+  <title>부동산 중개보수(복비) 계산기 | 매매·전세·월세 법정 상한</title>
+  <meta name="description" content="매매가나 보증금, 월세를 넣으면 공인중개사법 시행규칙 요율표로 부동산 중개보수(복비) 상한을 계산합니다. 주택, 오피스텔, 토지·상가 구분과 부가세 포함 금액도 보여 줍니다.">
+  <link rel="canonical" href="https://moatool.com/ko/brokerage-fee/">
+    <link rel="alternate" hreflang="ko" href="https://moatool.com/ko/brokerage-fee/">
+    <link rel="alternate" hreflang="en" href="https://moatool.com/en/brokerage-fee/">
+    <link rel="alternate" hreflang="x-default" href="https://moatool.com/ko/brokerage-fee/">
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="모아툴">
+  <meta property="og:title" content="부동산 중개보수(복비) 계산기 | 매매·전세·월세 법정 상한">
+  <meta property="og:description" content="매매가나 보증금, 월세를 넣으면 공인중개사법 시행규칙 요율표로 부동산 중개보수(복비) 상한을 계산합니다. 주택, 오피스텔, 토지·상가 구분과 부가세 포함 금액도 보여 줍니다.">
+  <meta property="og:url" content="https://moatool.com/ko/brokerage-fee/">
+  <meta property="og:image" content="https://moatool.com/assets/og-ko.png">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta property="og:locale" content="ko_KR">
+  <meta name="twitter:card" content="summary_large_image">
+  <script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"WebApplication","name":"부동산 중개보수 계산기 (복비 계산기)","description":"매매가나 보증금, 월세를 넣으면 공인중개사법 시행규칙 요율표로 부동산 중개보수(복비) 상한을 계산합니다. 주택, 오피스텔, 토지·상가 구분과 부가세 포함 금액도 보여 줍니다.","url":"https://moatool.com/ko/brokerage-fee/","inLanguage":"ko","applicationCategory":"UtilitiesApplication","operatingSystem":"Any","browserRequirements":"Requires JavaScript","isAccessibleForFree":true,"offers":{"@type":"Offer","price":"0","priceCurrency":"KRW"},"dateModified":"2026-11-30","publisher":{"@id":"https://moatool.com/#organization"}},{"@type":"Organization","@id":"https://moatool.com/#organization","name":"moatool","alternateName":"모아툴","url":"https://moatool.com/","logo":"https://moatool.com/assets/apple-touch-icon.png"},{"@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"홈","item":"https://moatool.com/ko/"},{"@type":"ListItem","position":2,"name":"부동산 중개보수 계산기 (복비 계산기)","item":"https://moatool.com/ko/brokerage-fee/"}]}]}</script>
+  <link rel="stylesheet" href="/assets/style.css?v=c488f2a3">
+  <link rel="icon" href="/assets/favicon.svg?v=c488f2a3" type="image/svg+xml">
+  <link rel="icon" href="/favicon.ico" sizes="48x48">
+  <link rel="apple-touch-icon" href="/assets/apple-touch-icon.png?v=c488f2a3">
+  <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-4375672351563367" crossorigin="anonymous"></script>
+</head>
+<body>
+<header class="site-header">
+  <a class="site-name" href="/ko/">모아툴</a>
+  <nav class="site-nav" aria-label="주 메뉴"><a href="/ko/">도구</a><a href="/ko/guides/">가이드</a><a href="/ko/about/">소개</a></nav>
+  <a class="lang-switch" href="/en/brokerage-fee/" hreflang="en" lang="en">English</a>
+</header>
+<main class="tool" data-category="calc">
+  <h1>부동산 중개보수 계산기 (복비 계산기)</h1>
+  <form class="tool-form" id="tool-form">
+    <p class="example-hint">예시 값이 미리 들어 있습니다. 내 값으로 바꾸면 결과가 바로 다시 계산됩니다.</p>
+    <div class="field">
+  <label for="deal">거래 종류</label>
+  <select id="deal" name="deal"><option value="sale">매매·교환</option><option value="lease">전세</option><option value="monthly">월세</option></select>
+</div>
+<div class="field">
+  <label for="property">부동산 종류</label>
+  <select id="property" name="property"><option value="house">주택 (아파트·빌라·단독주택)</option><option value="officetel">주거용 오피스텔 (전용 85㎡ 이하)</option><option value="other">그 밖의 부동산 (토지·상가 등)</option></select>
+</div>
+<div class="field">
+  <label for="amount">매매가 또는 보증금</label>
+  <div class="field-row">
+    <input id="amount" name="amount" type="text" inputmode="decimal" value="500,000,000" data-example>
+    <span class="unit">원</span>
+  </div>
+</div>
+<div class="field">
+  <label for="rent">월세 (월세 계약만)</label>
+  <div class="field-row">
+    <input id="rent" name="rent" type="text" inputmode="decimal">
+    <span class="unit">원</span>
+  </div>
+</div>
+    
+    <div class="results" aria-live="polite">
+      <div class="output output-primary">
+  <span class="output-label">중개보수 상한 (한쪽 기준)</span>
+  <output id="fee"></output>
+</div>
+<div class="output">
+  <span class="output-label">상한요율</span>
+  <output id="rate"></output>
+</div>
+<div class="output">
+  <span class="output-label">거래금액</span>
+  <output id="base"></output>
+</div>
+<div class="output">
+  <span class="output-label">부가세 10% 포함 시</span>
+  <output id="feeWithVat"></output>
+</div>
+    </div>
+    <p class="error" data-error="errorInvalidAmount" role="alert" hidden>매매가 또는 보증금을 0보다 큰 숫자로 입력해 주세요.</p>
+<p class="error" data-error="errorInvalidRent" role="alert" hidden>월세를 0 이상의 숫자로 입력해 주세요.</p>
+  </form>
+  <div class="share">
+    <button type="button" class="copy-btn" data-share data-label="결과 링크 복사" data-copied="링크를 복사했습니다">결과 링크 복사</button>
+    <p class="share-hint">입력한 값이 링크에 담깁니다. 링크를 받은 사람도 같은 결과를 볼 수 있습니다.</p>
+  </div>
+  
+  
+  
+  <section class="ref-table" id="brokerage-table">
+    <h2>거래금액별 주택 중개보수 상한</h2>
+    <p>주택을 거래할 때 한쪽이 내는 중개보수의 법정 상한입니다. 공인중개사법 시행규칙 별표 1의 요율과 한도액으로 계산했고 부가세는 포함하지 않았습니다.</p>
+    <div class="table-wrap"><table class="data-table">
+      <thead><tr><th scope="col">거래금액 (원)</th><th scope="col">매매 상한 (원)</th><th scope="col">전세 상한 (원)</th></tr></thead>
+      <tbody><tr><td>100,000,000</td><td>500,000</td><td>300,000</td></tr>
+<tr><td>300,000,000</td><td>1,200,000</td><td>900,000</td></tr>
+<tr><td>500,000,000</td><td>2,000,000</td><td>1,500,000</td></tr>
+<tr><td>900,000,000</td><td>4,500,000</td><td>3,600,000</td></tr>
+<tr><td>1,200,000,000</td><td>7,200,000</td><td>6,000,000</td></tr>
+<tr><td>1,500,000,000</td><td>10,500,000</td><td>9,000,000</td></tr>
+<tr><td>2,000,000,000</td><td>14,000,000</td><td>12,000,000</td></tr></tbody>
+    </table></div>
+  </section>
+  <div class="intro"><p>집을 사고팔거나 전세·월세 계약을 할 때 공인중개사에게 주는 중개보수(흔히 복비)는 법에서 정한 상한 안에서 서로 협의해 정합니다. 거래 종류와 부동산 종류, 금액을 넣으면 한쪽(매도인 또는 매수인, 임대인 또는 임차인)이 내는 중개보수의 법정 상한을 계산합니다.</p>
+<p>주택 요율은 공인중개사법 시행규칙 별표 1을 따릅니다. 매매는 2억 원 이상 9억 원 미만이 0.4%, 9억 원 이상 12억 원 미만 0.5%, 15억 원 이상 0.7%이고, 전세·월세는 1억 원 이상 6억 원 미만이 0.3%입니다. 계산한 금액은 받을 수 있는 최대치라 이보다 낮게 협의할 수 있습니다.</p></div>
+  <section class="howto">
+    <h2>사용 방법</h2>
+    <ol><li>거래 종류를 매매·교환, 전세, 월세 중에서 고릅니다.</li><li>부동산 종류를 고릅니다. 아파트·빌라·단독주택은 &quot;주택&quot;입니다.</li><li>매매는 매매가를, 전세·월세는 보증금을 입력합니다. 월세라면 아래 칸에 월세도 넣습니다.</li><li>중개보수 상한, 적용 요율, 거래금액, 부가세 10% 포함 금액이 바로 계산됩니다.</li></ol>
+  </section>
+  <section class="formula">
+    <h2>계산·처리 방식</h2>
+    <p>중개보수 상한 = 거래금액 × 상한요율이고, 한도액이 있는 구간은 한도액을 넘지 않습니다. 원 단위 미만은 버립니다.</p>
+<p>주택 매매·교환: 5천만 원 미만 0.6%(한도 25만 원), 5천만 원 이상 2억 원 미만 0.5%(한도 80만 원), 2억 원 이상 9억 원 미만 0.4%, 9억 원 이상 12억 원 미만 0.5%, 12억 원 이상 15억 원 미만 0.6%, 15억 원 이상 0.7%.</p>
+<p>주택 임대차(전세·월세): 5천만 원 미만 0.5%(한도 20만 원), 5천만 원 이상 1억 원 미만 0.4%(한도 30만 원), 1억 원 이상 6억 원 미만 0.3%, 6억 원 이상 12억 원 미만 0.4%, 12억 원 이상 15억 원 미만 0.5%, 15억 원 이상 0.6%.</p>
+<p>월세의 거래금액은 보증금 + 월세 × 100이고, 이 값이 5천만 원 미만이면 보증금 + 월세 × 70입니다.</p>
+  </section>
+  <section class="example">
+    <h2>예시</h2>
+    <p>5억 원짜리 아파트를 사면 2억 원 이상 9억 원 미만 구간이라 0.4%를 적용해 중개보수 상한은 200만 원입니다. 공인중개사가 일반과세자라면 부가세를 더해 최대 220만 원입니다.</p>
+<p>보증금 3억 원 전세는 1억 원 이상 6억 원 미만 구간이라 0.3%, 90만 원이 상한입니다. 1억 8천만 원 주택을 사면 0.5%로 90만 원이 나오지만 한도액 80만 원이 적용됩니다.</p>
+<p>보증금 500만 원, 월세 40만 원 원룸은 500만 + 4,000만 = 4,500만 원으로 5천만 원 미만이라 500만 + 40만 × 70 = 3,300만 원이 거래금액이고, 0.5%를 적용해 16만 5천 원이 상한입니다.</p>
+  </section>
+  <section class="notes">
+    <h2>알아 두세요</h2>
+    <ul><li>주택 중개보수는 시행규칙 별표 1의 범위에서 시·도 조례로 정합니다. 중개사무소가 있는 시·도의 조례 기준을 따르므로, 사무소에 붙어 있는 요율표를 함께 확인하세요.</li><li>계산 결과는 받을 수 있는 최대 금액입니다. 실제 금액은 이 범위 안에서 중개의뢰인과 공인중개사가 협의해 정합니다.</li><li>주택과 상가가 함께 있는 건물은 주택 면적이 2분의 1 이상이면 주택 요율을, 2분의 1 미만이면 주택 외 요율을 적용합니다(시행규칙 제20조 제6항).</li><li>권리관계 확인 등에 드는 실비는 중개보수와 별도로 영수증을 붙여 청구할 수 있습니다(시행규칙 제20조 제2항).</li></ul>
+  </section>
+  
+  <section class="related-tools">
+    <h2>함께 쓰면 좋은 도구</h2>
+    <div class="grid"><a class="tool-card" data-category="calc" href="/ko/loan-calculator/">
+  <span class="tool-card-title">대출 이자 계산기</span>
+  <span class="tool-card-desc">대출 원금, 금리, 기간을 넣으면 원리금균등, 원금균등, 만기일시 상환 방식별 월 상환액과 총 이자, 월별 상환표를 계산합니다.</span>
+</a>
+<a class="tool-card" data-category="calc" href="/ko/pyeong/">
+  <span class="tool-card-title">평수 계산기</span>
+  <span class="tool-card-desc">평을 제곱미터로, 제곱미터를 평으로 바꿉니다. 1평은 약 3.3058㎡입니다. 아파트 전용면적 84㎡가 몇 평인지 바로 확인하세요.</span>
+</a>
+<a class="tool-card" data-category="calc" href="/ko/percent/">
+  <span class="tool-card-title">퍼센트 계산기</span>
+  <span class="tool-card-desc">A의 B%, A는 B의 몇 %, A에서 B로 몇 % 증감했는지, A에서 B% 늘리거나 줄인 값을 바로 계산합니다. 할인율, 상승률 계산에 쓰세요.</span>
+</a></div>
+  </section>
+  <section class="faq">
+    <h2>자주 묻는 질문</h2>
+    <details><summary>월세는 거래금액을 어떻게 계산하나요?</summary><p>보증금에 월세 × 100을 더한 금액이 거래금액입니다. 이렇게 더한 금액이 5천만 원 미만이면 월세 × 70을 더합니다(공인중개사법 시행규칙 제20조 제5항). 예를 들어 보증금 1천만 원, 월세 50만 원이면 1천만 + 5천만 = 6천만 원이 거래금액이고 요율 0.4%를 적용해 24만 원입니다.</p></details>
+<details><summary>중개보수에 부가세가 따로 붙나요?</summary><p>중개 서비스는 부가가치세가 붙는 용역이라, 공인중개사가 일반과세자라면 법정 중개보수에 부가세 10%를 더해 받는 경우가 많습니다. 간이과세자는 세금 계산 방식이 달라 금액이 다를 수 있으니, 계약 전에 부가세 포함 여부를 꼭 물어보세요. 계산기의 &quot;부가세 10% 포함 시&quot;는 일반과세자를 가정한 금액입니다.</p></details>
+<details><summary>오피스텔은 주택 요율로 계산하나요?</summary><p>전용면적 85㎡ 이하이고 전용 입식 부엌, 수세식 화장실과 목욕시설을 갖춘 오피스텔은 매매 0.5%, 임대차 0.4%가 상한입니다(시행규칙 제20조 제4항, 별표 2). 이 요건에 맞지 않는 오피스텔과 토지·상가 등은 거래금액의 0.9% 안에서 협의합니다.</p></details>
+  </section>
+  <section class="sources">
+    <h2>참고 자료</h2>
+    <ul><li><a href="https://www.law.go.kr/법령/공인중개사법시행규칙" target="_blank" rel="noopener noreferrer">국가법령정보센터: 공인중개사법 시행규칙 (제20조, 별표 1 주택 중개보수 상한요율, 별표 2 오피스텔)</a></li><li><a href="https://www.law.go.kr/법령/공인중개사법" target="_blank" rel="noopener noreferrer">국가법령정보센터: 공인중개사법 (제32조 중개보수)</a></li></ul>
+  </section>
+  <p class="updated">최종 수정일: 2026-11-30</p>
+</main>
+<footer class="site-footer">
+  <p>입력하신 값은 저장되거나 서버로 전송되지 않습니다. 광고 서비스는 쿠키를 사용할 수 있습니다.</p>
+  <p><a href="/ko/guides/">가이드</a> · <a href="/ko/about/">사이트 소개</a> · <a href="/ko/contact/">문의</a> · <a href="/ko/privacy/">개인정보처리방침</a></p>
+</footer>
+<script type="application/json" id="tool-labels">{"dealLabel":"거래 종류","dealSale":"매매·교환","dealLease":"전세","dealMonthly":"월세","propertyLabel":"부동산 종류","propertyHouse":"주택 (아파트·빌라·단독주택)","propertyOfficetel":"주거용 오피스텔 (전용 85㎡ 이하)","propertyOther":"그 밖의 부동산 (토지·상가 등)","amountLabel":"매매가 또는 보증금","rentLabel":"월세 (월세 계약만)","unitWon":"원","wonFormat":"{n}원","feeLabel":"중개보수 상한 (한쪽 기준)","rateLabel":"상한요율","rateCapFormat":"{rate} (한도 {cap})","baseLabel":"거래금액","feeWithVatLabel":"부가세 10% 포함 시","errorInvalidAmount":"매매가 또는 보증금을 0보다 큰 숫자로 입력해 주세요.","errorInvalidRent":"월세를 0 이상의 숫자로 입력해 주세요.","feeTableHeading":"거래금액별 주택 중개보수 상한","feeTableNote":"주택을 거래할 때 한쪽이 내는 중개보수의 법정 상한입니다. 공인중개사법 시행규칙 별표 1의 요율과 한도액으로 계산했고 부가세는 포함하지 않았습니다.","colAmount":"거래금액 (원)","colSale":"매매 상한 (원)","colLease":"전세 상한 (원)"}</script>
+<script src="/assets/logic/living.js?v=c488f2a3"></script>
+<script src="/assets/common.js?v=c488f2a3"></script>
+<script src="/assets/tools/brokerage-fee.js?v=c488f2a3" defer></script>
+</body>
+</html>

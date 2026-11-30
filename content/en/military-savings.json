@@ -1,0 +1,65 @@
+{
+  "slug": "military-savings",
+  "title": "Korean Soldier Savings Calculator | 550,000 Won, 100% Match",
+  "description": "Estimate what a Korean soldier gets from the Tomorrow Preparation Savings at discharge: principal, tax-free interest and the 100% government matching grant.",
+  "h1": "Soldier Savings Calculator (Korea)",
+  "intro": "The Tomorrow Preparation Savings for Soldiers (장병내일준비적금) helps people doing mandatory military or alternative service in Korea save part of their pay and leave with a lump sum. Enter the monthly deposit, the number of months and the bank's interest rate to see the principal, interest, government matching grant and total at maturity.\n\nAccording to the Ministry of National Defense, since January 2025 each person may deposit up to 550,000 won a month (up to 300,000 won per bank, in two accounts at different banks). Since 2024, the government adds a matching grant equal to 100% of the principal at maturity, on top of bank interest of about 5%, which is tax-free.",
+  "howTo": [
+    "Enter the amount you deposit each month. If you split it between two banks, enter the total (up to 550,000 won).",
+    "Enter the number of months. The longest terms are 18 months for the Army and Marines, 20 for the Navy and 21 for the Air Force and social service.",
+    "Enter the bank's annual interest rate. Rates differ by bank.",
+    "The amount you receive at discharge (principal + interest + matching grant) appears right away."
+  ],
+  "faq": [
+    {
+      "q": "When and how much is the matching grant?",
+      "a": "When the savings mature on discharge, you receive a grant equal to 100% of your deposits. Until 2023 it was a share of principal plus interest (33% in 2022 and 71% in 2023), but from 2024 deposits it is 100% of principal (Ministry of National Defense). If you deposited 9.9 million won, the grant is also 9.9 million won."
+    },
+    {
+      "q": "What happens if I close the account early?",
+      "a": "Closing before maturity loses the tax exemption on interest and the government support. People discharged early should keep the account until its maturity date, and people who change status (to officer or social service) should keep it until both the maturity date and the end of service (Ministry of National Defense)."
+    },
+    {
+      "q": "How is the interest calculated?",
+      "a": "Installment savings usually pay simple interest on each deposit for the months it stays in the account. The first deposit earns 18 months of interest and the last earns one month, so interest = monthly deposit × annual rate ÷ 12 × months × (months + 1) ÷ 2. This matches the ministry's example of 285,000 won for 400,000 won a month over 18 months at 5%."
+    }
+  ],
+  "labels": {
+    "monthlyLabel": "Monthly deposit",
+    "monthsLabel": "Number of months",
+    "rateLabel": "Bank rate (yearly)",
+    "unitWon": "won",
+    "unitMonths": "months",
+    "unitPercent": "%",
+    "wonFormat": "{n} won",
+    "totalLabel": "Amount at discharge (estimate)",
+    "principalLabel": "Principal deposited",
+    "interestLabel": "Bank interest (tax-free)",
+    "matchingLabel": "Matching grant (100% of principal)",
+    "errorInvalidAmount": "Enter a monthly deposit greater than 0.",
+    "errorOverLimit": "The monthly limit is 550,000 won per person (since January 2025, up to 300,000 won per bank).",
+    "errorInvalidMonths": "Enter the number of months as a whole number from 1 to 24.",
+    "errorInvalidRate": "Enter an interest rate from 0 to 20 percent.",
+    "savingsTableHeading": "Amount at maturity by monthly deposit and service length (5% a year)",
+    "savingsTableNote": "Totals assume the same deposit every month for the whole service, simple interest at 5% a year and a matching grant of 100% of principal. Actual bank rates vary.",
+    "colMonthly": "Monthly deposit (won)",
+    "col18": "18 months (Army, Marines)",
+    "col20": "20 months (Navy)",
+    "col21": "21 months (Air Force, social service)"
+  },
+  "formula": "Principal = monthly deposit × months.\n\nBank interest = monthly deposit × annual rate ÷ 12 × months × (months + 1) ÷ 2, rounded to the won and tax-free.\n\nMatching grant = principal × 100%.\n\nAmount at discharge = principal + bank interest + matching grant. Deposits cannot exceed 550,000 won a month per person or 300,000 won per bank. The limit is set in steps of 50,000 won and new members cannot change it later.",
+  "example": "Depositing 550,000 won a month for 18 months (Army) at 5% gives 9.9 million won of principal, 391,875 won of interest and a 9.9 million won matching grant, so you receive 20,191,875 won at discharge.\n\nThe same deposit for 21 months (Air Force) gives 11.55 million won of principal, 529,375 won of interest and an 11.55 million won grant, for 23,629,375 won.\n\nThe ministry's own example of 400,000 won a month for 18 months gives 7.2 million won of principal, 285,000 won of interest and a 7.2 million won grant, or 14,685,000 won in total.",
+  "notes": [
+    "Eligible members are active-duty enlisted soldiers, full-time reservists, social service personnel and alternative service personnel. You can join with at least one month of service left.",
+    "Bank rates and bonus-rate conditions vary. The Korea Federation of Banks website compares rates by bank.",
+    "The matching rate and deposit limit depend on the government budget and guidelines and may change. Check notices from the Ministry of National Defense and the Military Manpower Administration before joining.",
+    "The calculator assumes the same deposit every month with no missed months. Official notices are in Korean."
+  ],
+  "sources": [
+    {
+      "title": "Ministry of National Defense: Tomorrow Preparation Savings for Soldiers (eligibility, limits, interest, support) (in Korean)",
+      "url": "https://www.mnd.go.kr/mnd/288/subview.do"
+    }
+  ],
+  "updated": "2026-11-30"
+}

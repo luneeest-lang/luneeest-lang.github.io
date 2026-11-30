@@ -1,0 +1,161 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="naver-site-verification" content="039452e4a2ed6ef92166e9a02eaa07735279ac95" />
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="preload" as="style" href="https://fonts.googleapis.com/css2?family=Gowun+Batang&family=Gowun+Dodum&display=swap">
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Gowun+Batang&family=Gowun+Dodum&display=swap" media="print" onload="this.media='all'">
+  <noscript><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Gowun+Batang&family=Gowun+Dodum&display=swap"></noscript>
+  <title>Korea Parental Leave Pay Calculator 2026 (Monthly Benefit)</title>
+  <meta name="description" content="Korean parental leave pay by month: 100% up to 2.5M won in months 1-3, 2M in months 4-6, 80% up to 1.6M after, plus the 6+6 and single-parent rules.">
+  <link rel="canonical" href="https://moatool.com/en/parental-leave-pay/">
+    <link rel="alternate" hreflang="ko" href="https://moatool.com/ko/parental-leave-pay/">
+    <link rel="alternate" hreflang="en" href="https://moatool.com/en/parental-leave-pay/">
+    <link rel="alternate" hreflang="x-default" href="https://moatool.com/ko/parental-leave-pay/">
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="moatool">
+  <meta property="og:title" content="Korea Parental Leave Pay Calculator 2026 (Monthly Benefit)">
+  <meta property="og:description" content="Korean parental leave pay by month: 100% up to 2.5M won in months 1-3, 2M in months 4-6, 80% up to 1.6M after, plus the 6+6 and single-parent rules.">
+  <meta property="og:url" content="https://moatool.com/en/parental-leave-pay/">
+  <meta property="og:image" content="https://moatool.com/assets/og-en.png">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta property="og:locale" content="en_US">
+  <meta name="twitter:card" content="summary_large_image">
+  <script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"WebApplication","name":"Parental Leave Pay Calculator (Korea)","description":"Korean parental leave pay by month: 100% up to 2.5M won in months 1-3, 2M in months 4-6, 80% up to 1.6M after, plus the 6+6 and single-parent rules.","url":"https://moatool.com/en/parental-leave-pay/","inLanguage":"en","applicationCategory":"UtilitiesApplication","operatingSystem":"Any","browserRequirements":"Requires JavaScript","isAccessibleForFree":true,"offers":{"@type":"Offer","price":"0","priceCurrency":"KRW"},"dateModified":"2026-11-30","publisher":{"@id":"https://moatool.com/#organization"}},{"@type":"Organization","@id":"https://moatool.com/#organization","name":"moatool","alternateName":"모아툴","url":"https://moatool.com/","logo":"https://moatool.com/assets/apple-touch-icon.png"},{"@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Home","item":"https://moatool.com/en/"},{"@type":"ListItem","position":2,"name":"Parental Leave Pay Calculator (Korea)","item":"https://moatool.com/en/parental-leave-pay/"}]}]}</script>
+  <link rel="stylesheet" href="/assets/style.css?v=c488f2a3">
+  <link rel="icon" href="/assets/favicon.svg?v=c488f2a3" type="image/svg+xml">
+  <link rel="icon" href="/favicon.ico" sizes="48x48">
+  <link rel="apple-touch-icon" href="/assets/apple-touch-icon.png?v=c488f2a3">
+  <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-4375672351563367" crossorigin="anonymous"></script>
+</head>
+<body>
+<header class="site-header">
+  <a class="site-name" href="/en/">moatool</a>
+  <nav class="site-nav" aria-label="Main menu"><a href="/en/">Tools</a><a href="/en/guides/">Guides</a><a href="/en/about/">About</a></nav>
+  <a class="lang-switch" href="/ko/parental-leave-pay/" hreflang="ko" lang="ko">한국어</a>
+</header>
+<main class="tool" data-category="calc">
+  <h1>Parental Leave Pay Calculator (Korea)</h1>
+  <form class="tool-form" id="tool-form">
+    <p class="example-hint">Example values are filled in. Replace them with your own and the result updates right away.</p>
+    <div class="field">
+  <label for="monthlyWage">Ordinary monthly wage</label>
+  <div class="field-row">
+    <input id="monthlyWage" name="monthlyWage" type="text" inputmode="decimal" value="3,000,000" data-example>
+    <span class="unit">won</span>
+  </div>
+</div>
+<div class="field">
+  <label for="months">Length of leave</label>
+  <div class="field-row">
+    <input id="months" name="months" type="text" inputmode="numeric" value="12" data-example>
+    <span class="unit">months</span>
+  </div>
+</div>
+<div class="field">
+  <label for="type">Rule</label>
+  <select id="type" name="type"><option value="standard">Standard parental leave</option><option value="both">6+6: both parents (within 18 months of birth)</option><option value="single">Single parent</option></select>
+</div>
+    
+    <div class="results" aria-live="polite">
+      <div class="output output-primary">
+  <span class="output-label">Total parental leave pay (estimate)</span>
+  <output id="total"></output>
+</div>
+<div class="output">
+  <span class="output-label">Monthly payments</span>
+  <output id="breakdown"></output>
+</div>
+<div class="output">
+  <span class="output-label">Monthly average</span>
+  <output id="average"></output>
+</div>
+    </div>
+    <p class="error" data-error="errorInvalidWage" role="alert" hidden>Enter an ordinary monthly wage greater than 0.</p>
+<p class="error" data-error="errorInvalidMonths" role="alert" hidden>Enter the leave length as a whole number of months from 1 to 18.</p>
+<p class="error" data-error="noticeOver12" role="alert" hidden>Parental leave is limited to one year. Months 13 to 18 are only for parents who each took 3+ months for the same child, single parents and parents of a child with a disability.</p>
+<p class="error" data-error="noticeBothOver6" role="alert" hidden>The 6+6 rule covers the first six months only. From month 7 the calculator uses the standard 80% rate, capped at 1.6 million won.</p>
+  </form>
+  <div class="share">
+    <button type="button" class="copy-btn" data-share data-label="Copy result link" data-copied="Link copied">Copy result link</button>
+    <p class="share-hint">The link contains the values you entered, so anyone you send it to sees the same result.</p>
+  </div>
+  
+  
+  
+  <section class="ref-table" id="leave-table">
+    <h2>Parental leave pay by ordinary monthly wage (standard, 12 months)</h2>
+    <p>Monthly payments and the 12-month total for standard leave, calculated with the same rules as the calculator above (Enforcement Decree Article 95).</p>
+    <div class="table-wrap"><table class="data-table">
+      <thead><tr><th scope="col">Monthly wage (won)</th><th scope="col">Months 1-3 (per month)</th><th scope="col">Months 4-6 (per month)</th><th scope="col">Month 7+ (per month)</th><th scope="col">12-month total</th></tr></thead>
+      <tbody><tr><td>1,500,000</td><td>1,500,000</td><td>1,500,000</td><td>1,200,000</td><td>16,200,000</td></tr>
+<tr><td>2,000,000</td><td>2,000,000</td><td>2,000,000</td><td>1,600,000</td><td>21,600,000</td></tr>
+<tr><td>2,500,000</td><td>2,500,000</td><td>2,000,000</td><td>1,600,000</td><td>23,100,000</td></tr>
+<tr><td>3,000,000</td><td>2,500,000</td><td>2,000,000</td><td>1,600,000</td><td>23,100,000</td></tr>
+<tr><td>4,000,000</td><td>2,500,000</td><td>2,000,000</td><td>1,600,000</td><td>23,100,000</td></tr></tbody>
+    </table></div>
+  </section>
+  <div class="intro"><p>Korean employment insurance pays a monthly parental leave benefit based on your ordinary monthly wage (통상임금) on the day your leave starts. The rate and cap change by month. Enter your ordinary monthly wage, the number of months on leave and which rule applies (standard, both parents within 18 months of birth, or single parent) to see each month&#39;s payment and the total.</p>
+<p>The rules come from Employment Insurance Act Enforcement Decree Articles 95 and 95-3. Standard leave pays 100% of ordinary wages for months 1 to 3 (capped at 2.5 million won), 100% for months 4 to 6 (capped at 2 million won) and 80% from month 7 (capped at 1.6 million won), with a floor of 700,000 won a month. Since 2025 the whole benefit is paid during leave; the old rule that held back part of it until you returned to work was removed.</p></div>
+  <section class="howto">
+    <h2>How to use</h2>
+    <ol><li>Enter your ordinary monthly wage on the day your leave starts. It usually covers base pay and fixed allowances, not performance bonuses or overtime.</li><li>Enter the length of your leave in months. The standard maximum is 12 months.</li><li>Choose the rule. Pick 6+6 if both parents take leave before the child turns 18 months old, or single parent if that applies.</li><li>The total, the month-by-month amounts and the monthly average appear right away.</li></ol>
+  </section>
+  <section class="formula">
+    <h2>How it works</h2>
+    <p>Standard leave (Enforcement Decree Article 95): months 1 to 3 pay 100% of the ordinary monthly wage, capped at 2.5 million won; months 4 to 6 pay 100%, capped at 2 million won; from month 7 the benefit is 80%, capped at 1.6 million won. Every month has a floor of 700,000 won.</p>
+<p>6+6, both parents (Article 95-3(1)): the first six months pay 100% with caps of 2.5 million won in months 1 and 2, 3 million in month 3, 3.5 million in month 4, 4 million in month 5 and 4.5 million in month 6.</p>
+<p>Single parent (Article 95-3(3)): the cap for months 1 to 3 is 3 million won; other months follow the standard rule. A month that is not complete is paid in proportion to the days on leave, but this calculator works in whole months.</p>
+  </section>
+  <section class="example">
+    <h2>Example</h2>
+    <p>With an ordinary monthly wage of 3 million won and 12 months of standard leave, you receive 2.5 million won a month for months 1 to 3, 2 million won for months 4 to 6 and 1.6 million won for months 7 to 12 (80% would be 2.4 million, above the cap). The total is 23.1 million won, an average of 1,925,000 won a month.</p>
+<p>At 2.2 million won, months 1 to 3 pay 2.2 million won, months 4 to 6 pay 2 million won and later months pay 1.6 million won (80% is 1.76 million, capped), for 22.2 million won over 12 months.</p>
+<p>If both parents earn 5 million won and each takes six months before the child turns 18 months old (6+6), each receives 2.5, 2.5, 3, 3.5, 4 and 4.5 million won, or 20 million won per parent.</p>
+  </section>
+  <section class="notes">
+    <h2>Good to know</h2>
+    <ul><li>Ordinary wages depend on your company&#39;s pay rules. Check your payslip or HR for the exact figure.</li><li>To qualify you need at least 30 days of leave and at least 180 days of employment insurance coverage before the leave starts. Apply from one month after the leave starts until 12 months after it ends (Employment Insurance Act Article 70).</li><li>The 6+6 result assumes both parents use the same number of months. If they differ, check with the Ministry of Employment and Labor helpline (1350) or Work24.</li><li>This page explains Korean law for readers in English. The legal texts and the application site (Work24) are in Korean.</li></ul>
+  </section>
+  
+  <section class="related-tools">
+    <h2>Related tools</h2>
+    <div class="grid"><a class="tool-card" data-category="calc" href="/en/take-home-pay/">
+  <span class="tool-card-title">Korean take-home pay calculator</span>
+  <span class="tool-card-desc">Estimate monthly take-home pay in South Korea after the four social insurances and income tax from the official NTS withholding table, with family deductions.</span>
+</a>
+<a class="tool-card" data-category="calc" href="/en/unemployment-benefit/">
+  <span class="tool-card-title">Korean unemployment benefit calculator</span>
+  <span class="tool-card-desc">Estimate Korean unemployment benefits: 60% of average daily wage, 66,048 to 68,100 won a day for full-time work in 2026, for 120 to 270 days. 2027 included.</span>
+</a>
+<a class="tool-card" data-category="calc" href="/en/date-add/">
+  <span class="tool-card-title">Add days to a date</span>
+  <span class="tool-card-desc">Find the date and weekday N days from today or any date, or N days ago. See 100 to 1,000 days before and after at a glance, with anniversary counting.</span>
+</a></div>
+  </section>
+  <section class="faq">
+    <h2>Frequently asked questions</h2>
+    <details><summary>What is the 6+6 parental leave rule?</summary><p>If both parents take leave before the child turns 18 months old, each parent receives 100% of ordinary wages for their first six months (Enforcement Decree Article 95-3). The monthly cap rises: 2.5 million won in months 1 and 2, then 3, 3.5, 4 and 4.5 million won in months 3 to 6. This assumes both parents use the same number of months. From month 7 the standard 80% rule applies.</p></details>
+<details><summary>How long can parental leave last in Korea?</summary><p>Up to one year. Parents who each take at least three months for the same child, single parents and parents of a child with a disability may take six more months, for up to 18 months (Equal Employment Opportunity and Work-Family Balance Assistance Act Article 19(2)). The child must be 8 or younger, or in the second grade of elementary school or below.</p></details>
+<details><summary>Is parental leave pay taxed?</summary><p>No. Parental leave benefits paid under the Employment Insurance Act are tax-free income (Income Tax Act Article 12, item 3(e)), so the amounts here are close to what you receive. How social insurance contributions are handled during leave depends on your employer, so check with HR. Money your employer pays you because of the leave can reduce the benefit (Enforcement Decree Article 98).</p></details>
+  </section>
+  <section class="sources">
+    <h2>Sources</h2>
+    <ul><li><a href="https://www.law.go.kr/법령/고용보험법시행령" target="_blank" rel="noopener noreferrer">National Law Information Center: Employment Insurance Act Enforcement Decree, Articles 95, 95-3 and 98 (in Korean)</a></li><li><a href="https://www.law.go.kr/법령/남녀고용평등과일·가정양립지원에관한법률" target="_blank" rel="noopener noreferrer">National Law Information Center: Equal Employment Opportunity and Work-Family Balance Assistance Act, Article 19 (in Korean)</a></li></ul>
+  </section>
+  <p class="updated">Last updated: 2026-11-30</p>
+</main>
+<footer class="site-footer">
+  <p>Values you enter are never stored or sent to a server. Advertising partners may use cookies.</p>
+  <p><a href="/en/guides/">Guides</a> · <a href="/en/about/">About this site</a> · <a href="/en/contact/">Contact</a> · <a href="/en/privacy/">Privacy policy</a></p>
+</footer>
+<script type="application/json" id="tool-labels">{"monthlyWageLabel":"Ordinary monthly wage","monthsLabel":"Length of leave","typeLabel":"Rule","typeStandard":"Standard parental leave","typeBoth":"6+6: both parents (within 18 months of birth)","typeSingle":"Single parent","unitWon":"won","unitMonths":"months","wonFormat":"{n} won","rangeSep":"-","segmentFormat":"Month {range}: {amount}","totalLabel":"Total parental leave pay (estimate)","breakdownLabel":"Monthly payments","averageLabel":"Monthly average","errorInvalidWage":"Enter an ordinary monthly wage greater than 0.","errorInvalidMonths":"Enter the leave length as a whole number of months from 1 to 18.","noticeOver12":"Parental leave is limited to one year. Months 13 to 18 are only for parents who each took 3+ months for the same child, single parents and parents of a child with a disability.","noticeBothOver6":"The 6+6 rule covers the first six months only. From month 7 the calculator uses the standard 80% rate, capped at 1.6 million won.","leaveTableHeading":"Parental leave pay by ordinary monthly wage (standard, 12 months)","leaveTableNote":"Monthly payments and the 12-month total for standard leave, calculated with the same rules as the calculator above (Enforcement Decree Article 95).","colMonthlyWage":"Monthly wage (won)","colMonths1to3":"Months 1-3 (per month)","colMonths4to6":"Months 4-6 (per month)","colMonths7plus":"Month 7+ (per month)","colTotal12":"12-month total"}</script>
+<script src="/assets/logic/finance.js?v=c488f2a3"></script>
+<script src="/assets/common.js?v=c488f2a3"></script>
+<script src="/assets/tools/parental-leave-pay.js?v=c488f2a3" defer></script>
+</body>
+</html>

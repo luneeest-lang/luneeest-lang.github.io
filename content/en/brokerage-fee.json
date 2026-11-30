@@ -1,0 +1,72 @@
+{
+  "slug": "brokerage-fee",
+  "title": "Korea Real Estate Agent Fee Calculator (Sale, Jeonse, Rent)",
+  "description": "Find the legal maximum real estate agent fee in Korea for a home sale, jeonse or monthly rent from the official rate table, with officetel rates and 10% VAT.",
+  "h1": "Real Estate Agent Fee Calculator (Korea)",
+  "intro": "When you buy, sell or rent property in Korea through a licensed agent, each side pays a brokerage fee (중개보수, often called bokbi). The law sets a maximum rate and you agree on the actual amount within it. Choose the deal type and property type and enter the price or deposit to see the maximum fee one party pays.\n\nHome rates follow Table 1 of the Enforcement Rule of the Licensed Real Estate Agents Act. A sale between 200 million and 900 million won is capped at 0.4%, 900 million to 1.2 billion won at 0.5% and 1.5 billion won or more at 0.7%. A jeonse or monthly rent lease between 100 million and 600 million won is capped at 0.3%. The result is the most an agent may charge, and you can negotiate a lower fee.",
+  "howTo": [
+    "Choose the deal type: sale or exchange, jeonse (a lump-sum deposit lease) or monthly rent.",
+    "Choose the property type. Apartments, villas and houses count as homes.",
+    "Enter the sale price, or the deposit for jeonse and monthly rent. For monthly rent, also enter the monthly rent.",
+    "The maximum fee, the rate, the transaction amount and the fee with 10% VAT appear right away."
+  ],
+  "faq": [
+    {
+      "q": "How is the amount calculated for a monthly rent lease?",
+      "a": "The transaction amount is the deposit plus monthly rent × 100. If that sum is under 50 million won, it is the deposit plus monthly rent × 70 instead (Enforcement Rule Article 20(5)). For a 10 million won deposit and 500,000 won rent, the amount is 60 million won, so the 0.4% rate gives a maximum fee of 240,000 won."
+    },
+    {
+      "q": "Do I pay VAT on top of the agent fee?",
+      "a": "Brokerage is a service subject to value-added tax, so an agent registered as a general taxpayer often adds 10% VAT to the fee. Simplified taxpayers calculate tax differently, so ask whether VAT is included before you sign. The \"with 10% VAT\" figure assumes a general taxpayer."
+    },
+    {
+      "q": "Are officetels charged at home rates?",
+      "a": "An officetel of 85 square meters or less of exclusive area with its own kitchen, flush toilet and bathing facilities is capped at 0.5% for a sale and 0.4% for a lease (Enforcement Rule Article 20(4) and Table 2). Other officetels, land and commercial property are negotiated up to 0.9% of the transaction amount."
+    }
+  ],
+  "labels": {
+    "dealLabel": "Deal type",
+    "dealSale": "Sale / exchange",
+    "dealLease": "Jeonse (deposit lease)",
+    "dealMonthly": "Monthly rent",
+    "propertyLabel": "Property type",
+    "propertyHouse": "Home (apartment, villa, house)",
+    "propertyOfficetel": "Residential officetel (85 m² or less)",
+    "propertyOther": "Other (land, shops, etc.)",
+    "amountLabel": "Sale price or deposit",
+    "rentLabel": "Monthly rent (rent deals only)",
+    "unitWon": "won",
+    "wonFormat": "{n} won",
+    "feeLabel": "Maximum fee (one party)",
+    "rateLabel": "Maximum rate",
+    "rateCapFormat": "{rate} (cap {cap})",
+    "baseLabel": "Transaction amount",
+    "feeWithVatLabel": "With 10% VAT",
+    "errorInvalidAmount": "Enter a sale price or deposit greater than 0.",
+    "errorInvalidRent": "Enter a monthly rent of 0 or more.",
+    "feeTableHeading": "Maximum home brokerage fee by transaction amount",
+    "feeTableNote": "The legal maximum one party pays when trading a home, calculated from the rates and caps in Table 1 of the Enforcement Rule. VAT is not included.",
+    "colAmount": "Amount (won)",
+    "colSale": "Sale maximum (won)",
+    "colLease": "Jeonse maximum (won)"
+  },
+  "formula": "Maximum fee = transaction amount × maximum rate, never above the cap where a bracket has one. Amounts below one won are dropped.\n\nHome sale or exchange: under 50 million won 0.6% (cap 250,000 won); 50 million to under 200 million 0.5% (cap 800,000 won); 200 million to under 900 million 0.4%; 900 million to under 1.2 billion 0.5%; 1.2 billion to under 1.5 billion 0.6%; 1.5 billion or more 0.7%.\n\nHome lease (jeonse or monthly rent): under 50 million won 0.5% (cap 200,000 won); 50 million to under 100 million 0.4% (cap 300,000 won); 100 million to under 600 million 0.3%; 600 million to under 1.2 billion 0.4%; 1.2 billion to under 1.5 billion 0.5%; 1.5 billion or more 0.6%.\n\nFor monthly rent the amount is deposit + rent × 100, or deposit + rent × 70 when the first sum is under 50 million won.",
+  "example": "Buying a 500 million won apartment falls in the 200 to 900 million won bracket, so the maximum fee is 0.4%, or 2,000,000 won. With 10% VAT from a general-taxpayer agent it is up to 2,200,000 won.\n\nA 300 million won jeonse is in the 100 to 600 million won bracket at 0.3%, a maximum of 900,000 won. A 180 million won home sale gives 900,000 won at 0.5%, but the 800,000 won cap applies.\n\nA studio with a 5 million won deposit and 400,000 won monthly rent first gives 5 million + 40 million = 45 million won, which is under 50 million, so the amount becomes 5 million + 400,000 × 70 = 33 million won. At 0.5% the maximum fee is 165,000 won.",
+  "notes": [
+    "Each city or province sets home brokerage rates by ordinance within Table 1, and the rules of the province where the agent's office is located apply. Check the rate table posted in the office.",
+    "The result is the legal maximum. The actual fee is agreed between you and the agent within that limit.",
+    "In a building with both homes and shops, home rates apply when the home area is at least half of the building (Enforcement Rule Article 20(6)).",
+    "Actual costs such as checking property rights may be billed separately with receipts (Article 20(2)). Legal texts are in Korean."
+  ],
+  "sources": [
+    {
+      "title": "National Law Information Center: Enforcement Rule of the Licensed Real Estate Agents Act, Article 20 and Tables 1 and 2 (in Korean)",
+      "url": "https://www.law.go.kr/법령/공인중개사법시행규칙"
+    },
+    {
+      "title": "National Law Information Center: Licensed Real Estate Agents Act, Article 32 (in Korean)",
+      "url": "https://www.law.go.kr/법령/공인중개사법"
+    }
+  ],
+  "updated": "2026-11-30"
+}

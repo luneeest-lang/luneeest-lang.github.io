@@ -1,0 +1,73 @@
+{
+  "slug": "parental-leave-pay",
+  "title": "Korea Parental Leave Pay Calculator 2026 (Monthly Benefit)",
+  "description": "Korean parental leave pay by month: 100% up to 2.5M won in months 1-3, 2M in months 4-6, 80% up to 1.6M after, plus the 6+6 and single-parent rules.",
+  "h1": "Parental Leave Pay Calculator (Korea)",
+  "intro": "Korean employment insurance pays a monthly parental leave benefit based on your ordinary monthly wage (통상임금) on the day your leave starts. The rate and cap change by month. Enter your ordinary monthly wage, the number of months on leave and which rule applies (standard, both parents within 18 months of birth, or single parent) to see each month's payment and the total.\n\nThe rules come from Employment Insurance Act Enforcement Decree Articles 95 and 95-3. Standard leave pays 100% of ordinary wages for months 1 to 3 (capped at 2.5 million won), 100% for months 4 to 6 (capped at 2 million won) and 80% from month 7 (capped at 1.6 million won), with a floor of 700,000 won a month. Since 2025 the whole benefit is paid during leave; the old rule that held back part of it until you returned to work was removed.",
+  "howTo": [
+    "Enter your ordinary monthly wage on the day your leave starts. It usually covers base pay and fixed allowances, not performance bonuses or overtime.",
+    "Enter the length of your leave in months. The standard maximum is 12 months.",
+    "Choose the rule. Pick 6+6 if both parents take leave before the child turns 18 months old, or single parent if that applies.",
+    "The total, the month-by-month amounts and the monthly average appear right away."
+  ],
+  "faq": [
+    {
+      "q": "What is the 6+6 parental leave rule?",
+      "a": "If both parents take leave before the child turns 18 months old, each parent receives 100% of ordinary wages for their first six months (Enforcement Decree Article 95-3). The monthly cap rises: 2.5 million won in months 1 and 2, then 3, 3.5, 4 and 4.5 million won in months 3 to 6. This assumes both parents use the same number of months. From month 7 the standard 80% rule applies."
+    },
+    {
+      "q": "How long can parental leave last in Korea?",
+      "a": "Up to one year. Parents who each take at least three months for the same child, single parents and parents of a child with a disability may take six more months, for up to 18 months (Equal Employment Opportunity and Work-Family Balance Assistance Act Article 19(2)). The child must be 8 or younger, or in the second grade of elementary school or below."
+    },
+    {
+      "q": "Is parental leave pay taxed?",
+      "a": "No. Parental leave benefits paid under the Employment Insurance Act are tax-free income (Income Tax Act Article 12, item 3(e)), so the amounts here are close to what you receive. How social insurance contributions are handled during leave depends on your employer, so check with HR. Money your employer pays you because of the leave can reduce the benefit (Enforcement Decree Article 98)."
+    }
+  ],
+  "labels": {
+    "monthlyWageLabel": "Ordinary monthly wage",
+    "monthsLabel": "Length of leave",
+    "typeLabel": "Rule",
+    "typeStandard": "Standard parental leave",
+    "typeBoth": "6+6: both parents (within 18 months of birth)",
+    "typeSingle": "Single parent",
+    "unitWon": "won",
+    "unitMonths": "months",
+    "wonFormat": "{n} won",
+    "rangeSep": "-",
+    "segmentFormat": "Month {range}: {amount}",
+    "totalLabel": "Total parental leave pay (estimate)",
+    "breakdownLabel": "Monthly payments",
+    "averageLabel": "Monthly average",
+    "errorInvalidWage": "Enter an ordinary monthly wage greater than 0.",
+    "errorInvalidMonths": "Enter the leave length as a whole number of months from 1 to 18.",
+    "noticeOver12": "Parental leave is limited to one year. Months 13 to 18 are only for parents who each took 3+ months for the same child, single parents and parents of a child with a disability.",
+    "noticeBothOver6": "The 6+6 rule covers the first six months only. From month 7 the calculator uses the standard 80% rate, capped at 1.6 million won.",
+    "leaveTableHeading": "Parental leave pay by ordinary monthly wage (standard, 12 months)",
+    "leaveTableNote": "Monthly payments and the 12-month total for standard leave, calculated with the same rules as the calculator above (Enforcement Decree Article 95).",
+    "colMonthlyWage": "Monthly wage (won)",
+    "colMonths1to3": "Months 1-3 (per month)",
+    "colMonths4to6": "Months 4-6 (per month)",
+    "colMonths7plus": "Month 7+ (per month)",
+    "colTotal12": "12-month total"
+  },
+  "formula": "Standard leave (Enforcement Decree Article 95): months 1 to 3 pay 100% of the ordinary monthly wage, capped at 2.5 million won; months 4 to 6 pay 100%, capped at 2 million won; from month 7 the benefit is 80%, capped at 1.6 million won. Every month has a floor of 700,000 won.\n\n6+6, both parents (Article 95-3(1)): the first six months pay 100% with caps of 2.5 million won in months 1 and 2, 3 million in month 3, 3.5 million in month 4, 4 million in month 5 and 4.5 million in month 6.\n\nSingle parent (Article 95-3(3)): the cap for months 1 to 3 is 3 million won; other months follow the standard rule. A month that is not complete is paid in proportion to the days on leave, but this calculator works in whole months.",
+  "example": "With an ordinary monthly wage of 3 million won and 12 months of standard leave, you receive 2.5 million won a month for months 1 to 3, 2 million won for months 4 to 6 and 1.6 million won for months 7 to 12 (80% would be 2.4 million, above the cap). The total is 23.1 million won, an average of 1,925,000 won a month.\n\nAt 2.2 million won, months 1 to 3 pay 2.2 million won, months 4 to 6 pay 2 million won and later months pay 1.6 million won (80% is 1.76 million, capped), for 22.2 million won over 12 months.\n\nIf both parents earn 5 million won and each takes six months before the child turns 18 months old (6+6), each receives 2.5, 2.5, 3, 3.5, 4 and 4.5 million won, or 20 million won per parent.",
+  "notes": [
+    "Ordinary wages depend on your company's pay rules. Check your payslip or HR for the exact figure.",
+    "To qualify you need at least 30 days of leave and at least 180 days of employment insurance coverage before the leave starts. Apply from one month after the leave starts until 12 months after it ends (Employment Insurance Act Article 70).",
+    "The 6+6 result assumes both parents use the same number of months. If they differ, check with the Ministry of Employment and Labor helpline (1350) or Work24.",
+    "This page explains Korean law for readers in English. The legal texts and the application site (Work24) are in Korean."
+  ],
+  "sources": [
+    {
+      "title": "National Law Information Center: Employment Insurance Act Enforcement Decree, Articles 95, 95-3 and 98 (in Korean)",
+      "url": "https://www.law.go.kr/법령/고용보험법시행령"
+    },
+    {
+      "title": "National Law Information Center: Equal Employment Opportunity and Work-Family Balance Assistance Act, Article 19 (in Korean)",
+      "url": "https://www.law.go.kr/법령/남녀고용평등과일·가정양립지원에관한법률"
+    }
+  ],
+  "updated": "2026-11-30"
+}

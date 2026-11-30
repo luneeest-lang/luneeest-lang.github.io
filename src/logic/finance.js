@@ -250,6 +250,56 @@ function unemploymentBenefit({ lastWorkDay, wagesLast3Months, dailyHours, olderO
   };
 }
 
-const api = { monthlyPayment, loanSchedule, severancePeriod, severancePay, convertWage, unemploymentBenefit };
+// Labor Standards Act Articles 18(3) and 55: paid weekly holiday from 15 contractual
+// hours a week, worth weekly hours / 40 x 8 hours. Contractual hours stop at 40 a week.
+function weeklyHolidayPay({ hourly, daysPerWeek, hoursPerDay }) {
+  if (!Number.isFinite(hourly) || hourly <= 0) return { error: 'invalid_wage' };
+  if (!Number.isInteger(daysPerWeek) || daysPerWeek < 1 || daysPerWeek > 7) return { error: 'invalid_days' };
+  if (!Number.isFinite(hoursPerDay) || hoursPerDay <= 0 || hoursPerDay > 24) return { error: 'invalid_hours' };
+  const weeklyHours = Math.round(daysPerWeek * hoursPerDay * 100) / 100;
+  if (weeklyHours > 40) return { error: 'over_40' };
+  const eligible = weeklyHours >= 15;
+  const holidayHours = eligible ? (weeklyHours / 40) * 8 : 0;
+  const weekly = Math.round(hourly * holidayHours);
+  return {
+    error: null,
+    weeklyHours,
+    eligible,
+    holidayHours,
+    weeklyHolidayPay: weekly,
+    monthlyHolidayPay: Math.round(weekly * WEEKS_PER_MONTH),
+    monthlyPay: convertWage({ mode: 'hourlyToMonthly', amount: hourly, weeklyHours, includeHoliday: true }).monthly,
+  };
+}
+
+// Employment Insurance Act Enforcement Decree Article 95 (standard), 95-3(1) (both parents
+// within 18 months of birth, "6+6") and 95-3(3) (single parent). Monthly amounts in won.
+const LEAVE_FLOOR = 700000;
+function leaveCap(type, month) {
+  if (month >= 7) return 1600000;
+  if (type === 'both') return [2500000, 2500000, 3000000, 3500000, 4000000, 4500000][month - 1];
+  if (month <= 3) return type === 'single' ? 3000000 : 2500000;
+  return 2000000;
+}
+
+function parentalLeavePay({ monthlyWage, months, type }) {
+  if (!Number.isFinite(monthlyWage) || monthlyWage <= 0) return { error: 'invalid_wage' };
+  if (!Number.isInteger(months) || months < 1 || months > 18) return { error: 'invalid_months' };
+  if (!['standard', 'both', 'single'].includes(type)) return { error: 'invalid_type' };
+  const monthly = [];
+  for (let month = 1; month <= months; month += 1) {
+    const base = month >= 7 ? Math.round(monthlyWage * 0.8) : monthlyWage;
+    monthly.push(Math.max(LEAVE_FLOOR, Math.min(base, leaveCap(type, month))));
+  }
+  const segments = [];
+  monthly.forEach((amount, i) => {
+    const last = segments[segments.length - 1];
+    if (last && last.amount === amount) last.to = i + 1;
+    else segments.push({ from: i + 1, to: i + 1, amount });
+  });
+  return { error: null, monthly, segments, total: monthly.reduce((sum, amount) => sum + amount, 0) };
+}
+
+const api = { monthlyPayment, loanSchedule, severancePeriod, severancePay, convertWage, unemploymentBenefit, weeklyHolidayPay, parentalLeavePay };
 if (typeof module !== 'undefined') module.exports = api;
 if (typeof window !== 'undefined') window.ToolLogic = Object.assign(window.ToolLogic || {}, api);

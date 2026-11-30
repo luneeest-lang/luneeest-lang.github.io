@@ -1,0 +1,169 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="naver-site-verification" content="039452e4a2ed6ef92166e9a02eaa07735279ac95" />
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="preload" as="style" href="https://fonts.googleapis.com/css2?family=Gowun+Batang&family=Gowun+Dodum&display=swap">
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Gowun+Batang&family=Gowun+Dodum&display=swap" media="print" onload="this.media='all'">
+  <noscript><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Gowun+Batang&family=Gowun+Dodum&display=swap"></noscript>
+  <title>Korean Soldier Savings Calculator | 550,000 Won, 100% Match</title>
+  <meta name="description" content="Estimate what a Korean soldier gets from the Tomorrow Preparation Savings at discharge: principal, tax-free interest and the 100% government matching grant.">
+  <link rel="canonical" href="https://moatool.com/en/military-savings/">
+    <link rel="alternate" hreflang="ko" href="https://moatool.com/ko/military-savings/">
+    <link rel="alternate" hreflang="en" href="https://moatool.com/en/military-savings/">
+    <link rel="alternate" hreflang="x-default" href="https://moatool.com/ko/military-savings/">
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="moatool">
+  <meta property="og:title" content="Korean Soldier Savings Calculator | 550,000 Won, 100% Match">
+  <meta property="og:description" content="Estimate what a Korean soldier gets from the Tomorrow Preparation Savings at discharge: principal, tax-free interest and the 100% government matching grant.">
+  <meta property="og:url" content="https://moatool.com/en/military-savings/">
+  <meta property="og:image" content="https://moatool.com/assets/og-en.png">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta property="og:locale" content="en_US">
+  <meta name="twitter:card" content="summary_large_image">
+  <script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"WebApplication","name":"Soldier Savings Calculator (Korea)","description":"Estimate what a Korean soldier gets from the Tomorrow Preparation Savings at discharge: principal, tax-free interest and the 100% government matching grant.","url":"https://moatool.com/en/military-savings/","inLanguage":"en","applicationCategory":"UtilitiesApplication","operatingSystem":"Any","browserRequirements":"Requires JavaScript","isAccessibleForFree":true,"offers":{"@type":"Offer","price":"0","priceCurrency":"KRW"},"dateModified":"2026-11-30","publisher":{"@id":"https://moatool.com/#organization"}},{"@type":"Organization","@id":"https://moatool.com/#organization","name":"moatool","alternateName":"모아툴","url":"https://moatool.com/","logo":"https://moatool.com/assets/apple-touch-icon.png"},{"@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Home","item":"https://moatool.com/en/"},{"@type":"ListItem","position":2,"name":"Soldier Savings Calculator (Korea)","item":"https://moatool.com/en/military-savings/"}]}]}</script>
+  <link rel="stylesheet" href="/assets/style.css?v=c488f2a3">
+  <link rel="icon" href="/assets/favicon.svg?v=c488f2a3" type="image/svg+xml">
+  <link rel="icon" href="/favicon.ico" sizes="48x48">
+  <link rel="apple-touch-icon" href="/assets/apple-touch-icon.png?v=c488f2a3">
+  <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-4375672351563367" crossorigin="anonymous"></script>
+</head>
+<body>
+<header class="site-header">
+  <a class="site-name" href="/en/">moatool</a>
+  <nav class="site-nav" aria-label="Main menu"><a href="/en/">Tools</a><a href="/en/guides/">Guides</a><a href="/en/about/">About</a></nav>
+  <a class="lang-switch" href="/ko/military-savings/" hreflang="ko" lang="ko">한국어</a>
+</header>
+<main class="tool" data-category="calc">
+  <h1>Soldier Savings Calculator (Korea)</h1>
+  <form class="tool-form" id="tool-form">
+    <p class="example-hint">Example values are filled in. Replace them with your own and the result updates right away.</p>
+    <div class="field">
+  <label for="monthly">Monthly deposit</label>
+  <div class="field-row">
+    <input id="monthly" name="monthly" type="text" inputmode="decimal" value="550,000" data-example>
+    <span class="unit">won</span>
+  </div>
+</div>
+<div class="field">
+  <label for="months">Number of months</label>
+  <div class="field-row">
+    <input id="months" name="months" type="text" inputmode="numeric" value="18" data-example>
+    <span class="unit">months</span>
+  </div>
+</div>
+<div class="field">
+  <label for="rate">Bank rate (yearly)</label>
+  <div class="field-row">
+    <input id="rate" name="rate" type="text" inputmode="decimal" value="5" data-example>
+    <span class="unit">%</span>
+  </div>
+</div>
+    
+    <div class="results" aria-live="polite">
+      <div class="output output-primary">
+  <span class="output-label">Amount at discharge (estimate)</span>
+  <output id="total"></output>
+</div>
+<div class="output">
+  <span class="output-label">Principal deposited</span>
+  <output id="principal"></output>
+</div>
+<div class="output">
+  <span class="output-label">Bank interest (tax-free)</span>
+  <output id="interest"></output>
+</div>
+<div class="output">
+  <span class="output-label">Matching grant (100% of principal)</span>
+  <output id="matching"></output>
+</div>
+    </div>
+    <p class="error" data-error="errorInvalidAmount" role="alert" hidden>Enter a monthly deposit greater than 0.</p>
+<p class="error" data-error="errorOverLimit" role="alert" hidden>The monthly limit is 550,000 won per person (since January 2025, up to 300,000 won per bank).</p>
+<p class="error" data-error="errorInvalidMonths" role="alert" hidden>Enter the number of months as a whole number from 1 to 24.</p>
+<p class="error" data-error="errorInvalidRate" role="alert" hidden>Enter an interest rate from 0 to 20 percent.</p>
+  </form>
+  <div class="share">
+    <button type="button" class="copy-btn" data-share data-label="Copy result link" data-copied="Link copied">Copy result link</button>
+    <p class="share-hint">The link contains the values you entered, so anyone you send it to sees the same result.</p>
+  </div>
+  
+  
+  
+  <section class="ref-table" id="savings-table">
+    <h2>Amount at maturity by monthly deposit and service length (5% a year)</h2>
+    <p>Totals assume the same deposit every month for the whole service, simple interest at 5% a year and a matching grant of 100% of principal. Actual bank rates vary.</p>
+    <div class="table-wrap"><table class="data-table">
+      <thead><tr><th scope="col">Monthly deposit (won)</th><th scope="col">18 months (Army, Marines)</th><th scope="col">20 months (Navy)</th><th scope="col">21 months (Air Force, social service)</th></tr></thead>
+      <tbody><tr><td>100,000</td><td>3,671,250</td><td>4,087,500</td><td>4,296,250</td></tr>
+<tr><td>200,000</td><td>7,342,500</td><td>8,175,000</td><td>8,592,500</td></tr>
+<tr><td>300,000</td><td>11,013,750</td><td>12,262,500</td><td>12,888,750</td></tr>
+<tr><td>400,000</td><td>14,685,000</td><td>16,350,000</td><td>17,185,000</td></tr>
+<tr><td>550,000</td><td>20,191,875</td><td>22,481,250</td><td>23,629,375</td></tr></tbody>
+    </table></div>
+  </section>
+  <div class="intro"><p>The Tomorrow Preparation Savings for Soldiers (장병내일준비적금) helps people doing mandatory military or alternative service in Korea save part of their pay and leave with a lump sum. Enter the monthly deposit, the number of months and the bank&#39;s interest rate to see the principal, interest, government matching grant and total at maturity.</p>
+<p>According to the Ministry of National Defense, since January 2025 each person may deposit up to 550,000 won a month (up to 300,000 won per bank, in two accounts at different banks). Since 2024, the government adds a matching grant equal to 100% of the principal at maturity, on top of bank interest of about 5%, which is tax-free.</p></div>
+  <section class="howto">
+    <h2>How to use</h2>
+    <ol><li>Enter the amount you deposit each month. If you split it between two banks, enter the total (up to 550,000 won).</li><li>Enter the number of months. The longest terms are 18 months for the Army and Marines, 20 for the Navy and 21 for the Air Force and social service.</li><li>Enter the bank&#39;s annual interest rate. Rates differ by bank.</li><li>The amount you receive at discharge (principal + interest + matching grant) appears right away.</li></ol>
+  </section>
+  <section class="formula">
+    <h2>How it works</h2>
+    <p>Principal = monthly deposit × months.</p>
+<p>Bank interest = monthly deposit × annual rate ÷ 12 × months × (months + 1) ÷ 2, rounded to the won and tax-free.</p>
+<p>Matching grant = principal × 100%.</p>
+<p>Amount at discharge = principal + bank interest + matching grant. Deposits cannot exceed 550,000 won a month per person or 300,000 won per bank. The limit is set in steps of 50,000 won and new members cannot change it later.</p>
+  </section>
+  <section class="example">
+    <h2>Example</h2>
+    <p>Depositing 550,000 won a month for 18 months (Army) at 5% gives 9.9 million won of principal, 391,875 won of interest and a 9.9 million won matching grant, so you receive 20,191,875 won at discharge.</p>
+<p>The same deposit for 21 months (Air Force) gives 11.55 million won of principal, 529,375 won of interest and an 11.55 million won grant, for 23,629,375 won.</p>
+<p>The ministry&#39;s own example of 400,000 won a month for 18 months gives 7.2 million won of principal, 285,000 won of interest and a 7.2 million won grant, or 14,685,000 won in total.</p>
+  </section>
+  <section class="notes">
+    <h2>Good to know</h2>
+    <ul><li>Eligible members are active-duty enlisted soldiers, full-time reservists, social service personnel and alternative service personnel. You can join with at least one month of service left.</li><li>Bank rates and bonus-rate conditions vary. The Korea Federation of Banks website compares rates by bank.</li><li>The matching rate and deposit limit depend on the government budget and guidelines and may change. Check notices from the Ministry of National Defense and the Military Manpower Administration before joining.</li><li>The calculator assumes the same deposit every month with no missed months. Official notices are in Korean.</li></ul>
+  </section>
+  
+  <section class="related-tools">
+    <h2>Related tools</h2>
+    <div class="grid"><a class="tool-card" data-category="calc" href="/en/discharge-date/">
+  <span class="tool-card-title">Korean military discharge date calculator</span>
+  <span class="tool-card-desc">Find the discharge date for Korean military service from the enlistment date: Army and Marines 18 months, Navy 20, Air Force 21, social service 21.</span>
+</a>
+<a class="tool-card" data-category="calc" href="/en/date-diff/">
+  <span class="tool-card-title">Date difference calculator</span>
+  <span class="tool-card-desc">Enter a start and end date to get the number of days and weeks between them. Leap years are included.</span>
+</a>
+<a class="tool-card" data-category="calc" href="/en/loan-calculator/">
+  <span class="tool-card-title">Loan interest calculator</span>
+  <span class="tool-card-desc">Enter a loan amount, rate, and term to compare equal payments, equal principal, and interest-only repayment, with a monthly schedule.</span>
+</a></div>
+  </section>
+  <section class="faq">
+    <h2>Frequently asked questions</h2>
+    <details><summary>When and how much is the matching grant?</summary><p>When the savings mature on discharge, you receive a grant equal to 100% of your deposits. Until 2023 it was a share of principal plus interest (33% in 2022 and 71% in 2023), but from 2024 deposits it is 100% of principal (Ministry of National Defense). If you deposited 9.9 million won, the grant is also 9.9 million won.</p></details>
+<details><summary>What happens if I close the account early?</summary><p>Closing before maturity loses the tax exemption on interest and the government support. People discharged early should keep the account until its maturity date, and people who change status (to officer or social service) should keep it until both the maturity date and the end of service (Ministry of National Defense).</p></details>
+<details><summary>How is the interest calculated?</summary><p>Installment savings usually pay simple interest on each deposit for the months it stays in the account. The first deposit earns 18 months of interest and the last earns one month, so interest = monthly deposit × annual rate ÷ 12 × months × (months + 1) ÷ 2. This matches the ministry&#39;s example of 285,000 won for 400,000 won a month over 18 months at 5%.</p></details>
+  </section>
+  <section class="sources">
+    <h2>Sources</h2>
+    <ul><li><a href="https://www.mnd.go.kr/mnd/288/subview.do" target="_blank" rel="noopener noreferrer">Ministry of National Defense: Tomorrow Preparation Savings for Soldiers (eligibility, limits, interest, support) (in Korean)</a></li></ul>
+  </section>
+  <p class="updated">Last updated: 2026-11-30</p>
+</main>
+<footer class="site-footer">
+  <p>Values you enter are never stored or sent to a server. Advertising partners may use cookies.</p>
+  <p><a href="/en/guides/">Guides</a> · <a href="/en/about/">About this site</a> · <a href="/en/contact/">Contact</a> · <a href="/en/privacy/">Privacy policy</a></p>
+</footer>
+<script type="application/json" id="tool-labels">{"monthlyLabel":"Monthly deposit","monthsLabel":"Number of months","rateLabel":"Bank rate (yearly)","unitWon":"won","unitMonths":"months","unitPercent":"%","wonFormat":"{n} won","totalLabel":"Amount at discharge (estimate)","principalLabel":"Principal deposited","interestLabel":"Bank interest (tax-free)","matchingLabel":"Matching grant (100% of principal)","errorInvalidAmount":"Enter a monthly deposit greater than 0.","errorOverLimit":"The monthly limit is 550,000 won per person (since January 2025, up to 300,000 won per bank).","errorInvalidMonths":"Enter the number of months as a whole number from 1 to 24.","errorInvalidRate":"Enter an interest rate from 0 to 20 percent.","savingsTableHeading":"Amount at maturity by monthly deposit and service length (5% a year)","savingsTableNote":"Totals assume the same deposit every month for the whole service, simple interest at 5% a year and a matching grant of 100% of principal. Actual bank rates vary.","colMonthly":"Monthly deposit (won)","col18":"18 months (Army, Marines)","col20":"20 months (Navy)","col21":"21 months (Air Force, social service)"}</script>
+<script src="/assets/logic/living.js?v=c488f2a3"></script>
+<script src="/assets/common.js?v=c488f2a3"></script>
+<script src="/assets/tools/military-savings.js?v=c488f2a3" defer></script>
+</body>
+</html>

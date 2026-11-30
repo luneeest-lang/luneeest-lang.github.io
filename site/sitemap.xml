@@ -2,13 +2,13 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:xhtml="http://www.w3.org/1999/xhtml">
   <url>
     <loc>https://moatool.com/ko/</loc>
-    <lastmod>2026-11-25</lastmod>
+    <lastmod>2026-11-30</lastmod>
     <xhtml:link rel="alternate" hreflang="ko" href="https://moatool.com/ko/"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://moatool.com/en/"/>
   </url>
   <url>
     <loc>https://moatool.com/en/</loc>
-    <lastmod>2026-11-25</lastmod>
+    <lastmod>2026-11-30</lastmod>
     <xhtml:link rel="alternate" hreflang="ko" href="https://moatool.com/ko/"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://moatool.com/en/"/>
   </url>
@@ -115,6 +115,36 @@
     <xhtml:link rel="alternate" hreflang="en" href="https://moatool.com/en/annual-leave/"/>
   </url>
   <url>
+    <loc>https://moatool.com/ko/weekly-holiday-pay/</loc>
+    <lastmod>2026-11-30</lastmod>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://moatool.com/ko/weekly-holiday-pay/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://moatool.com/en/weekly-holiday-pay/"/>
+  </url>
+  <url>
+    <loc>https://moatool.com/ko/parental-leave-pay/</loc>
+    <lastmod>2026-11-30</lastmod>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://moatool.com/ko/parental-leave-pay/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://moatool.com/en/parental-leave-pay/"/>
+  </url>
+  <url>
+    <loc>https://moatool.com/ko/brokerage-fee/</loc>
+    <lastmod>2026-11-30</lastmod>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://moatool.com/ko/brokerage-fee/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://moatool.com/en/brokerage-fee/"/>
+  </url>
+  <url>
+    <loc>https://moatool.com/ko/car-tax/</loc>
+    <lastmod>2026-11-30</lastmod>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://moatool.com/ko/car-tax/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://moatool.com/en/car-tax/"/>
+  </url>
+  <url>
+    <loc>https://moatool.com/ko/military-savings/</loc>
+    <lastmod>2026-11-30</lastmod>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://moatool.com/ko/military-savings/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://moatool.com/en/military-savings/"/>
+  </url>
+  <url>
     <loc>https://moatool.com/en/loan-calculator/</loc>
     <lastmod>2026-10-29</lastmod>
     <xhtml:link rel="alternate" hreflang="ko" href="https://moatool.com/ko/loan-calculator/"/>
@@ -215,6 +245,36 @@
     <lastmod>2026-11-13</lastmod>
     <xhtml:link rel="alternate" hreflang="ko" href="https://moatool.com/ko/annual-leave/"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://moatool.com/en/annual-leave/"/>
+  </url>
+  <url>
+    <loc>https://moatool.com/en/weekly-holiday-pay/</loc>
+    <lastmod>2026-11-30</lastmod>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://moatool.com/ko/weekly-holiday-pay/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://moatool.com/en/weekly-holiday-pay/"/>
+  </url>
+  <url>
+    <loc>https://moatool.com/en/parental-leave-pay/</loc>
+    <lastmod>2026-11-30</lastmod>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://moatool.com/ko/parental-leave-pay/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://moatool.com/en/parental-leave-pay/"/>
+  </url>
+  <url>
+    <loc>https://moatool.com/en/brokerage-fee/</loc>
+    <lastmod>2026-11-30</lastmod>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://moatool.com/ko/brokerage-fee/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://moatool.com/en/brokerage-fee/"/>
+  </url>
+  <url>
+    <loc>https://moatool.com/en/car-tax/</loc>
+    <lastmod>2026-11-30</lastmod>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://moatool.com/ko/car-tax/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://moatool.com/en/car-tax/"/>
+  </url>
+  <url>
+    <loc>https://moatool.com/en/military-savings/</loc>
+    <lastmod>2026-11-30</lastmod>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://moatool.com/ko/military-savings/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://moatool.com/en/military-savings/"/>
   </url>
   <url>
     <loc>https://moatool.com/ko/guides/</loc>

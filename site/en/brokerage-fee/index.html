@@ -1,0 +1,170 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="naver-site-verification" content="039452e4a2ed6ef92166e9a02eaa07735279ac95" />
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="preload" as="style" href="https://fonts.googleapis.com/css2?family=Gowun+Batang&family=Gowun+Dodum&display=swap">
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Gowun+Batang&family=Gowun+Dodum&display=swap" media="print" onload="this.media='all'">
+  <noscript><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Gowun+Batang&family=Gowun+Dodum&display=swap"></noscript>
+  <title>Korea Real Estate Agent Fee Calculator (Sale, Jeonse, Rent)</title>
+  <meta name="description" content="Find the legal maximum real estate agent fee in Korea for a home sale, jeonse or monthly rent from the official rate table, with officetel rates and 10% VAT.">
+  <link rel="canonical" href="https://moatool.com/en/brokerage-fee/">
+    <link rel="alternate" hreflang="ko" href="https://moatool.com/ko/brokerage-fee/">
+    <link rel="alternate" hreflang="en" href="https://moatool.com/en/brokerage-fee/">
+    <link rel="alternate" hreflang="x-default" href="https://moatool.com/ko/brokerage-fee/">
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="moatool">
+  <meta property="og:title" content="Korea Real Estate Agent Fee Calculator (Sale, Jeonse, Rent)">
+  <meta property="og:description" content="Find the legal maximum real estate agent fee in Korea for a home sale, jeonse or monthly rent from the official rate table, with officetel rates and 10% VAT.">
+  <meta property="og:url" content="https://moatool.com/en/brokerage-fee/">
+  <meta property="og:image" content="https://moatool.com/assets/og-en.png">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta property="og:locale" content="en_US">
+  <meta name="twitter:card" content="summary_large_image">
+  <script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"WebApplication","name":"Real Estate Agent Fee Calculator (Korea)","description":"Find the legal maximum real estate agent fee in Korea for a home sale, jeonse or monthly rent from the official rate table, with officetel rates and 10% VAT.","url":"https://moatool.com/en/brokerage-fee/","inLanguage":"en","applicationCategory":"UtilitiesApplication","operatingSystem":"Any","browserRequirements":"Requires JavaScript","isAccessibleForFree":true,"offers":{"@type":"Offer","price":"0","priceCurrency":"KRW"},"dateModified":"2026-11-30","publisher":{"@id":"https://moatool.com/#organization"}},{"@type":"Organization","@id":"https://moatool.com/#organization","name":"moatool","alternateName":"모아툴","url":"https://moatool.com/","logo":"https://moatool.com/assets/apple-touch-icon.png"},{"@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Home","item":"https://moatool.com/en/"},{"@type":"ListItem","position":2,"name":"Real Estate Agent Fee Calculator (Korea)","item":"https://moatool.com/en/brokerage-fee/"}]}]}</script>
+  <link rel="stylesheet" href="/assets/style.css?v=c488f2a3">
+  <link rel="icon" href="/assets/favicon.svg?v=c488f2a3" type="image/svg+xml">
+  <link rel="icon" href="/favicon.ico" sizes="48x48">
+  <link rel="apple-touch-icon" href="/assets/apple-touch-icon.png?v=c488f2a3">
+  <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-4375672351563367" crossorigin="anonymous"></script>
+</head>
+<body>
+<header class="site-header">
+  <a class="site-name" href="/en/">moatool</a>
+  <nav class="site-nav" aria-label="Main menu"><a href="/en/">Tools</a><a href="/en/guides/">Guides</a><a href="/en/about/">About</a></nav>
+  <a class="lang-switch" href="/ko/brokerage-fee/" hreflang="ko" lang="ko">한국어</a>
+</header>
+<main class="tool" data-category="calc">
+  <h1>Real Estate Agent Fee Calculator (Korea)</h1>
+  <form class="tool-form" id="tool-form">
+    <p class="example-hint">Example values are filled in. Replace them with your own and the result updates right away.</p>
+    <div class="field">
+  <label for="deal">Deal type</label>
+  <select id="deal" name="deal"><option value="sale">Sale / exchange</option><option value="lease">Jeonse (deposit lease)</option><option value="monthly">Monthly rent</option></select>
+</div>
+<div class="field">
+  <label for="property">Property type</label>
+  <select id="property" name="property"><option value="house">Home (apartment, villa, house)</option><option value="officetel">Residential officetel (85 m² or less)</option><option value="other">Other (land, shops, etc.)</option></select>
+</div>
+<div class="field">
+  <label for="amount">Sale price or deposit</label>
+  <div class="field-row">
+    <input id="amount" name="amount" type="text" inputmode="decimal" value="500,000,000" data-example>
+    <span class="unit">won</span>
+  </div>
+</div>
+<div class="field">
+  <label for="rent">Monthly rent (rent deals only)</label>
+  <div class="field-row">
+    <input id="rent" name="rent" type="text" inputmode="decimal">
+    <span class="unit">won</span>
+  </div>
+</div>
+    
+    <div class="results" aria-live="polite">
+      <div class="output output-primary">
+  <span class="output-label">Maximum fee (one party)</span>
+  <output id="fee"></output>
+</div>
+<div class="output">
+  <span class="output-label">Maximum rate</span>
+  <output id="rate"></output>
+</div>
+<div class="output">
+  <span class="output-label">Transaction amount</span>
+  <output id="base"></output>
+</div>
+<div class="output">
+  <span class="output-label">With 10% VAT</span>
+  <output id="feeWithVat"></output>
+</div>
+    </div>
+    <p class="error" data-error="errorInvalidAmount" role="alert" hidden>Enter a sale price or deposit greater than 0.</p>
+<p class="error" data-error="errorInvalidRent" role="alert" hidden>Enter a monthly rent of 0 or more.</p>
+  </form>
+  <div class="share">
+    <button type="button" class="copy-btn" data-share data-label="Copy result link" data-copied="Link copied">Copy result link</button>
+    <p class="share-hint">The link contains the values you entered, so anyone you send it to sees the same result.</p>
+  </div>
+  
+  
+  
+  <section class="ref-table" id="brokerage-table">
+    <h2>Maximum home brokerage fee by transaction amount</h2>
+    <p>The legal maximum one party pays when trading a home, calculated from the rates and caps in Table 1 of the Enforcement Rule. VAT is not included.</p>
+    <div class="table-wrap"><table class="data-table">
+      <thead><tr><th scope="col">Amount (won)</th><th scope="col">Sale maximum (won)</th><th scope="col">Jeonse maximum (won)</th></tr></thead>
+      <tbody><tr><td>100,000,000</td><td>500,000</td><td>300,000</td></tr>
+<tr><td>300,000,000</td><td>1,200,000</td><td>900,000</td></tr>
+<tr><td>500,000,000</td><td>2,000,000</td><td>1,500,000</td></tr>
+<tr><td>900,000,000</td><td>4,500,000</td><td>3,600,000</td></tr>
+<tr><td>1,200,000,000</td><td>7,200,000</td><td>6,000,000</td></tr>
+<tr><td>1,500,000,000</td><td>10,500,000</td><td>9,000,000</td></tr>
+<tr><td>2,000,000,000</td><td>14,000,000</td><td>12,000,000</td></tr></tbody>
+    </table></div>
+  </section>
+  <div class="intro"><p>When you buy, sell or rent property in Korea through a licensed agent, each side pays a brokerage fee (중개보수, often called bokbi). The law sets a maximum rate and you agree on the actual amount within it. Choose the deal type and property type and enter the price or deposit to see the maximum fee one party pays.</p>
+<p>Home rates follow Table 1 of the Enforcement Rule of the Licensed Real Estate Agents Act. A sale between 200 million and 900 million won is capped at 0.4%, 900 million to 1.2 billion won at 0.5% and 1.5 billion won or more at 0.7%. A jeonse or monthly rent lease between 100 million and 600 million won is capped at 0.3%. The result is the most an agent may charge, and you can negotiate a lower fee.</p></div>
+  <section class="howto">
+    <h2>How to use</h2>
+    <ol><li>Choose the deal type: sale or exchange, jeonse (a lump-sum deposit lease) or monthly rent.</li><li>Choose the property type. Apartments, villas and houses count as homes.</li><li>Enter the sale price, or the deposit for jeonse and monthly rent. For monthly rent, also enter the monthly rent.</li><li>The maximum fee, the rate, the transaction amount and the fee with 10% VAT appear right away.</li></ol>
+  </section>
+  <section class="formula">
+    <h2>How it works</h2>
+    <p>Maximum fee = transaction amount × maximum rate, never above the cap where a bracket has one. Amounts below one won are dropped.</p>
+<p>Home sale or exchange: under 50 million won 0.6% (cap 250,000 won); 50 million to under 200 million 0.5% (cap 800,000 won); 200 million to under 900 million 0.4%; 900 million to under 1.2 billion 0.5%; 1.2 billion to under 1.5 billion 0.6%; 1.5 billion or more 0.7%.</p>
+<p>Home lease (jeonse or monthly rent): under 50 million won 0.5% (cap 200,000 won); 50 million to under 100 million 0.4% (cap 300,000 won); 100 million to under 600 million 0.3%; 600 million to under 1.2 billion 0.4%; 1.2 billion to under 1.5 billion 0.5%; 1.5 billion or more 0.6%.</p>
+<p>For monthly rent the amount is deposit + rent × 100, or deposit + rent × 70 when the first sum is under 50 million won.</p>
+  </section>
+  <section class="example">
+    <h2>Example</h2>
+    <p>Buying a 500 million won apartment falls in the 200 to 900 million won bracket, so the maximum fee is 0.4%, or 2,000,000 won. With 10% VAT from a general-taxpayer agent it is up to 2,200,000 won.</p>
+<p>A 300 million won jeonse is in the 100 to 600 million won bracket at 0.3%, a maximum of 900,000 won. A 180 million won home sale gives 900,000 won at 0.5%, but the 800,000 won cap applies.</p>
+<p>A studio with a 5 million won deposit and 400,000 won monthly rent first gives 5 million + 40 million = 45 million won, which is under 50 million, so the amount becomes 5 million + 400,000 × 70 = 33 million won. At 0.5% the maximum fee is 165,000 won.</p>
+  </section>
+  <section class="notes">
+    <h2>Good to know</h2>
+    <ul><li>Each city or province sets home brokerage rates by ordinance within Table 1, and the rules of the province where the agent&#39;s office is located apply. Check the rate table posted in the office.</li><li>The result is the legal maximum. The actual fee is agreed between you and the agent within that limit.</li><li>In a building with both homes and shops, home rates apply when the home area is at least half of the building (Enforcement Rule Article 20(6)).</li><li>Actual costs such as checking property rights may be billed separately with receipts (Article 20(2)). Legal texts are in Korean.</li></ul>
+  </section>
+  
+  <section class="related-tools">
+    <h2>Related tools</h2>
+    <div class="grid"><a class="tool-card" data-category="calc" href="/en/loan-calculator/">
+  <span class="tool-card-title">Loan interest calculator</span>
+  <span class="tool-card-desc">Enter a loan amount, rate, and term to compare equal payments, equal principal, and interest-only repayment, with a monthly schedule.</span>
+</a>
+<a class="tool-card" data-category="calc" href="/en/pyeong/">
+  <span class="tool-card-title">Pyeong to square meters converter</span>
+  <span class="tool-card-desc">Convert pyeong, the Korean unit of floor area, to square meters and back. 1 pyeong is about 3.3058 m², or about 35.58 square feet.</span>
+</a>
+<a class="tool-card" data-category="calc" href="/en/percent/">
+  <span class="tool-card-title">Percentage calculator</span>
+  <span class="tool-card-desc">Four percentage calculations in one place: B% of A, what percent A is of B, percent change from A to B, and A increased or decreased by B%.</span>
+</a></div>
+  </section>
+  <section class="faq">
+    <h2>Frequently asked questions</h2>
+    <details><summary>How is the amount calculated for a monthly rent lease?</summary><p>The transaction amount is the deposit plus monthly rent × 100. If that sum is under 50 million won, it is the deposit plus monthly rent × 70 instead (Enforcement Rule Article 20(5)). For a 10 million won deposit and 500,000 won rent, the amount is 60 million won, so the 0.4% rate gives a maximum fee of 240,000 won.</p></details>
+<details><summary>Do I pay VAT on top of the agent fee?</summary><p>Brokerage is a service subject to value-added tax, so an agent registered as a general taxpayer often adds 10% VAT to the fee. Simplified taxpayers calculate tax differently, so ask whether VAT is included before you sign. The &quot;with 10% VAT&quot; figure assumes a general taxpayer.</p></details>
+<details><summary>Are officetels charged at home rates?</summary><p>An officetel of 85 square meters or less of exclusive area with its own kitchen, flush toilet and bathing facilities is capped at 0.5% for a sale and 0.4% for a lease (Enforcement Rule Article 20(4) and Table 2). Other officetels, land and commercial property are negotiated up to 0.9% of the transaction amount.</p></details>
+  </section>
+  <section class="sources">
+    <h2>Sources</h2>
+    <ul><li><a href="https://www.law.go.kr/법령/공인중개사법시행규칙" target="_blank" rel="noopener noreferrer">National Law Information Center: Enforcement Rule of the Licensed Real Estate Agents Act, Article 20 and Tables 1 and 2 (in Korean)</a></li><li><a href="https://www.law.go.kr/법령/공인중개사법" target="_blank" rel="noopener noreferrer">National Law Information Center: Licensed Real Estate Agents Act, Article 32 (in Korean)</a></li></ul>
+  </section>
+  <p class="updated">Last updated: 2026-11-30</p>
+</main>
+<footer class="site-footer">
+  <p>Values you enter are never stored or sent to a server. Advertising partners may use cookies.</p>
+  <p><a href="/en/guides/">Guides</a> · <a href="/en/about/">About this site</a> · <a href="/en/contact/">Contact</a> · <a href="/en/privacy/">Privacy policy</a></p>
+</footer>
+<script type="application/json" id="tool-labels">{"dealLabel":"Deal type","dealSale":"Sale / exchange","dealLease":"Jeonse (deposit lease)","dealMonthly":"Monthly rent","propertyLabel":"Property type","propertyHouse":"Home (apartment, villa, house)","propertyOfficetel":"Residential officetel (85 m² or less)","propertyOther":"Other (land, shops, etc.)","amountLabel":"Sale price or deposit","rentLabel":"Monthly rent (rent deals only)","unitWon":"won","wonFormat":"{n} won","feeLabel":"Maximum fee (one party)","rateLabel":"Maximum rate","rateCapFormat":"{rate} (cap {cap})","baseLabel":"Transaction amount","feeWithVatLabel":"With 10% VAT","errorInvalidAmount":"Enter a sale price or deposit greater than 0.","errorInvalidRent":"Enter a monthly rent of 0 or more.","feeTableHeading":"Maximum home brokerage fee by transaction amount","feeTableNote":"The legal maximum one party pays when trading a home, calculated from the rates and caps in Table 1 of the Enforcement Rule. VAT is not included.","colAmount":"Amount (won)","colSale":"Sale maximum (won)","colLease":"Jeonse maximum (won)"}</script>
+<script src="/assets/logic/living.js?v=c488f2a3"></script>
+<script src="/assets/common.js?v=c488f2a3"></script>
+<script src="/assets/tools/brokerage-fee.js?v=c488f2a3" defer></script>
+</body>
+</html>

@@ -1,7 +1,8 @@
 const { TOOL_FORMS, CALC_SLUGS, TEXT_SLUGS } = require('./forms');
 const { takeHomePay } = require('../../src/logic/salary');
 const { dischargeDate, koreanAge } = require('../../src/logic/date');
-const { severancePeriod, severancePay, unemploymentBenefit } = require('../../src/logic/finance');
+const { severancePeriod, severancePay, unemploymentBenefit, weeklyHolidayPay, parentalLeavePay } = require('../../src/logic/finance');
+const { brokerageFee, carTax, militarySavings } = require('../../src/logic/living');
 
 function categoryOf(slug) {
   return CALC_SLUGS.includes(slug) ? 'calc' : 'text';
@@ -24,6 +25,11 @@ const LOGIC_FILE = {
   'char-count': 'text',
   'case-convert': 'text',
   'line-cleanup': 'text',
+  'weekly-holiday-pay': 'finance',
+  'parental-leave-pay': 'finance',
+  'brokerage-fee': 'living',
+  'car-tax': 'living',
+  'military-savings': 'living',
   'dedupe-lines': 'text',
 };
 
@@ -619,6 +625,56 @@ const REF_TABLES = {
       ]),
     };
   },
+  'holiday-pay-table': (labels, lang) => ({
+    prefix: 'holidayTable',
+    headers: [labels.colWeeklyHours, labels.colHolidayHours, labels.col2026, labels.col2027],
+    rows: [15, 20, 25, 30, 35, 40].map((hours) => {
+      const pay = (hourly) => weeklyHolidayPay({ hourly, daysPerWeek: 5, hoursPerDay: hours / 5 });
+      return [
+        labels.hoursFormat.replace('{n}', hours),
+        labels.hoursFormat.replace('{n}', pay(10320).holidayHours),
+        numberFormat(lang).format(pay(10320).weeklyHolidayPay),
+        numberFormat(lang).format(pay(10700).weeklyHolidayPay),
+      ];
+    }),
+  }),
+  'leave-table': (labels, lang) => ({
+    prefix: 'leaveTable',
+    headers: [labels.colMonthlyWage, labels.colMonths1to3, labels.colMonths4to6, labels.colMonths7plus, labels.colTotal12],
+    rows: [1500000, 2000000, 2500000, 3000000, 4000000].map((monthlyWage) => {
+      const r = parentalLeavePay({ monthlyWage, months: 12, type: 'standard' });
+      return [monthlyWage, r.monthly[0], r.monthly[3], r.monthly[6], r.total].map((n) => numberFormat(lang).format(n));
+    }),
+  }),
+  'brokerage-table': (labels, lang) => ({
+    prefix: 'feeTable',
+    headers: [labels.colAmount, labels.colSale, labels.colLease],
+    rows: [100000000, 300000000, 500000000, 900000000, 1200000000, 1500000000, 2000000000].map((amount) =>
+      [
+        amount,
+        brokerageFee({ deal: 'sale', property: 'house', amount }).fee,
+        brokerageFee({ deal: 'lease', property: 'house', amount }).fee,
+      ].map((n) => numberFormat(lang).format(n))
+    ),
+  }),
+  'car-tax-table': (labels, lang) => ({
+    prefix: 'carTable',
+    headers: [labels.colCc, labels.colAgeNew, labels.colAge5, labels.colAge10, labels.colAge12],
+    rows: [998, 1598, 1999, 2497, 3470].map((cc) => [
+      numberFormat(lang).format(cc),
+      ...['2027-01-01', '2023-01-01', '2018-01-01', '2016-01-01'].map((registered) =>
+        numberFormat(lang).format(carTax({ fuel: 'engine', cc, registered, year: 2027 }).annualTotal)
+      ),
+    ]),
+  }),
+  'savings-table': (labels, lang) => ({
+    prefix: 'savingsTable',
+    headers: [labels.colMonthly, labels.col18, labels.col20, labels.col21],
+    rows: [100000, 200000, 300000, 400000, 550000].map((monthly) => [
+      numberFormat(lang).format(monthly),
+      ...[18, 20, 21].map((months) => numberFormat(lang).format(militarySavings({ monthly, months, ratePercent: 5 }).total)),
+    ]),
+  }),
 };
 
 function renderRefTable(name, tool, lang) {

@@ -58,9 +58,9 @@ test('계산기 페이지에 폼 입력 칸이 있다', () => {
   assert.match(page, /id="months"/);
 });
 
-test('페이지 수는 62 (루트 1, 404 1, 언어 홈 2, 도구 34, 개인정보 2, 소개 2, 연락처 2, 가이드 목록 2, 가이드 16)', () => {
+test('페이지 수는 73 (루트 1, 404 1, 언어 홈 2, 도구 44, 개인정보 2, 소개 2, 연락처 2, 가이드 목록 2, 가이드 16)', () => {
   const result = buildSite({ rootDir: ROOT, outDir: fs.mkdtempSync(path.join(os.tmpdir(), 'site-count-')) });
-  assert.equal(result.pages, 63);
+  assert.equal(result.pages, 73);
 });
 
 test('로직 파일이 site/assets/logic에 복사된다', () => {
@@ -842,6 +842,11 @@ const EXAMPLE_FIELDS = {
   bmi: 'height',
   pyeong: 'value',
   percent: 'a',
+  'weekly-holiday-pay': 'hourly',
+  'parental-leave-pay': 'monthlyWage',
+  'brokerage-fee': 'amount',
+  'car-tax': 'cc',
+  'military-savings': 'monthly',
 };
 
 test('계산기는 처음 열 때 결과가 보이도록 예시 값과 안내 문구를 갖는다', () => {
@@ -910,4 +915,51 @@ test('퇴직금 계산기에 월급·근속연수별 예상액 표가 있다', (
     assert.match(s, /2,934,783/, `${lang} 3M won 1 year`);
     assert.match(s, /8,812,388/, `${lang} 3M won 3 years`);
   }
+});
+
+const NEW_CALCS = {
+  'weekly-holiday-pay': 'finance',
+  'parental-leave-pay': 'finance',
+  'brokerage-fee': 'living',
+  'car-tax': 'living',
+  'military-savings': 'living',
+};
+
+test('새 계산기 5개(주휴수당·육아휴직·중개보수·자동차세·장병적금)가 두 언어로 생성되고 홈·사이트맵에 들어간다', () => {
+  const sitemap = read('sitemap.xml');
+  for (const [slug, file] of Object.entries(NEW_CALCS)) {
+    for (const lang of ['ko', 'en']) {
+      const page = read(`${lang}/${slug}/index.html`);
+      assert.match(page, new RegExp(`/assets/logic/${file}\\.js`), `${lang}/${slug} logic`);
+      assert.match(page, new RegExp(`/assets/tools/${slug}\\.js`), `${lang}/${slug} script`);
+      assert.match(page, /<main class="tool" data-category="calc">/, `${lang}/${slug} category`);
+      assert.match(page, /<section class="sources">/, `${lang}/${slug} sources`);
+      assert.match(read(`${lang}/index.html`), new RegExp(`href="/${lang}/${slug}/"`), `${lang} home link ${slug}`);
+      assert.ok(sitemap.includes(`https://moatool.com/${lang}/${slug}/`), `sitemap ${lang}/${slug}`);
+    }
+    assert.ok(fs.existsSync(path.join(ROOT, 'assets', 'tools', `${slug}.js`)), `script file ${slug}`);
+  }
+  assert.ok(fs.existsSync(path.join(outDir, 'assets', 'logic', 'living.js')));
+});
+
+test('새 계산기 5개에 법령 기준으로 계산한 참고 표가 있다', () => {
+  for (const lang of ['ko', 'en']) {
+    const holiday = refSection(read(`${lang}/weekly-holiday-pay/index.html`), 'holiday-pay-table');
+    assert.match(holiday, /41,280/, `${lang} 20h 2026`);
+    assert.match(holiday, /85,600/, `${lang} 40h 2027`);
+    const leave = refSection(read(`${lang}/parental-leave-pay/index.html`), 'leave-table');
+    assert.match(leave, /23,100,000/, `${lang} 3M won 12 months`);
+    const fee = refSection(read(`${lang}/brokerage-fee/index.html`), 'brokerage-table');
+    assert.match(fee, /2,000,000/, `${lang} 500M sale`);
+    assert.match(fee, /1,500,000/, `${lang} 500M lease`);
+    const car = refSection(read(`${lang}/car-tax/index.html`), 'car-tax-table');
+    assert.match(car, /519,740/, `${lang} 1999cc new`);
+    const savings = refSection(read(`${lang}/military-savings/index.html`), 'savings-table');
+    assert.match(savings, /14,685,000/, `${lang} 400k x 18`);
+  }
+});
+
+test('관련 도구에 새 계산기가 연결된다', () => {
+  assert.match(read('ko/hourly-wage/index.html'), /<section class="related-tools">[\s\S]*href="\/ko\/weekly-holiday-pay\/"/);
+  assert.match(read('ko/discharge-date/index.html'), /<section class="related-tools">[\s\S]*href="\/ko\/military-savings\/"/);
 });

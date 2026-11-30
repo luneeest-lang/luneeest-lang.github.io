@@ -1,0 +1,175 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="naver-site-verification" content="039452e4a2ed6ef92166e9a02eaa07735279ac95" />
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="preload" as="style" href="https://fonts.googleapis.com/css2?family=Gowun+Batang&family=Gowun+Dodum&display=swap">
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Gowun+Batang&family=Gowun+Dodum&display=swap" media="print" onload="this.media='all'">
+  <noscript><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Gowun+Batang&family=Gowun+Dodum&display=swap"></noscript>
+  <title>Korea Car Tax Calculator 2027: Engine Size, Age, January</title>
+  <meta name="description" content="Korean car tax from engine size and first registration date: June and December bills, local education tax, age discounts and the January lump-sum discount.">
+  <link rel="canonical" href="https://moatool.com/en/car-tax/">
+    <link rel="alternate" hreflang="ko" href="https://moatool.com/ko/car-tax/">
+    <link rel="alternate" hreflang="en" href="https://moatool.com/en/car-tax/">
+    <link rel="alternate" hreflang="x-default" href="https://moatool.com/ko/car-tax/">
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="moatool">
+  <meta property="og:title" content="Korea Car Tax Calculator 2027: Engine Size, Age, January">
+  <meta property="og:description" content="Korean car tax from engine size and first registration date: June and December bills, local education tax, age discounts and the January lump-sum discount.">
+  <meta property="og:url" content="https://moatool.com/en/car-tax/">
+  <meta property="og:image" content="https://moatool.com/assets/og-en.png">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta property="og:locale" content="en_US">
+  <meta name="twitter:card" content="summary_large_image">
+  <script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"WebApplication","name":"Car Tax Calculator (Korea)","description":"Korean car tax from engine size and first registration date: June and December bills, local education tax, age discounts and the January lump-sum discount.","url":"https://moatool.com/en/car-tax/","inLanguage":"en","applicationCategory":"UtilitiesApplication","operatingSystem":"Any","browserRequirements":"Requires JavaScript","isAccessibleForFree":true,"offers":{"@type":"Offer","price":"0","priceCurrency":"KRW"},"dateModified":"2026-11-30","publisher":{"@id":"https://moatool.com/#organization"}},{"@type":"Organization","@id":"https://moatool.com/#organization","name":"moatool","alternateName":"모아툴","url":"https://moatool.com/","logo":"https://moatool.com/assets/apple-touch-icon.png"},{"@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Home","item":"https://moatool.com/en/"},{"@type":"ListItem","position":2,"name":"Car Tax Calculator (Korea)","item":"https://moatool.com/en/car-tax/"}]}]}</script>
+  <link rel="stylesheet" href="/assets/style.css?v=c488f2a3">
+  <link rel="icon" href="/assets/favicon.svg?v=c488f2a3" type="image/svg+xml">
+  <link rel="icon" href="/favicon.ico" sizes="48x48">
+  <link rel="apple-touch-icon" href="/assets/apple-touch-icon.png?v=c488f2a3">
+  <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-4375672351563367" crossorigin="anonymous"></script>
+</head>
+<body>
+<header class="site-header">
+  <a class="site-name" href="/en/">moatool</a>
+  <nav class="site-nav" aria-label="Main menu"><a href="/en/">Tools</a><a href="/en/guides/">Guides</a><a href="/en/about/">About</a></nav>
+  <a class="lang-switch" href="/ko/car-tax/" hreflang="ko" lang="ko">한국어</a>
+</header>
+<main class="tool" data-category="calc">
+  <h1>Car Tax Calculator (Korea)</h1>
+  <form class="tool-form" id="tool-form">
+    <p class="example-hint">Example values are filled in. Replace them with your own and the result updates right away.</p>
+    <div class="field">
+  <label for="fuel">Fuel</label>
+  <select id="fuel" name="fuel"><option value="engine">Gasoline, diesel, LPG, hybrid</option><option value="electric">Electric (incl. hydrogen fuel cell)</option></select>
+</div>
+<div class="field">
+  <label for="cc">Engine size</label>
+  <div class="field-row">
+    <input id="cc" name="cc" type="text" inputmode="numeric" value="1,998" data-example>
+    <span class="unit">cc</span>
+  </div>
+</div>
+<div class="field">
+  <label for="registered">First registration date</label>
+  <div class="field-row">
+    <input id="registered" name="registered" type="date" value="2022-03-10" data-example>
+    
+  </div>
+</div>
+<div class="field">
+  <label for="year">Tax year</label>
+  <select id="year" name="year"><option value="2027">2027</option><option value="2026">2026</option></select>
+</div>
+    
+    <div class="results" aria-live="polite">
+      <div class="output output-primary">
+  <span class="output-label">Yearly car tax (incl. education tax)</span>
+  <output id="annualTotal"></output>
+</div>
+<div class="output">
+  <span class="output-label">June bill (first half)</span>
+  <output id="firstHalf"></output>
+</div>
+<div class="output">
+  <span class="output-label">December bill (second half)</span>
+  <output id="secondHalf"></output>
+</div>
+<div class="output">
+  <span class="output-label">If paid in January</span>
+  <output id="prepay"></output>
+</div>
+<div class="output">
+  <span class="output-label">Car age</span>
+  <output id="age"></output>
+</div>
+<div class="output">
+  <span class="output-label">Yearly total by tax</span>
+  <output id="breakdown"></output>
+</div>
+    </div>
+    <p class="error" data-error="errorInvalidCc" role="alert" hidden>Enter an engine size in cc greater than 0.</p>
+<p class="error" data-error="errorInvalidDate" role="alert" hidden>Enter a first registration date in or before the tax year.</p>
+  </form>
+  <div class="share">
+    <button type="button" class="copy-btn" data-share data-label="Copy result link" data-copied="Link copied">Copy result link</button>
+    <p class="share-hint">The link contains the values you entered, so anyone you send it to sees the same result.</p>
+  </div>
+  
+  
+  
+  <section class="ref-table" id="car-tax-table">
+    <h2>Yearly car tax by engine size and age (2027, incl. education tax)</h2>
+    <p>Yearly totals for a private passenger car in 2027, before the January discount. Ages assume a car first registered on January 1, calculated with the same rules as the calculator above.</p>
+    <div class="table-wrap"><table class="data-table">
+      <thead><tr><th scope="col">Engine (cc)</th><th scope="col">Years 1-2 (won)</th><th scope="col">Year 5 (won)</th><th scope="col">Year 10 (won)</th><th scope="col">Year 12+ (won)</th></tr></thead>
+      <tbody><tr><td>998</td><td>103,780</td><td>88,200</td><td>62,260</td><td>51,880</td></tr>
+<tr><td>1,598</td><td>290,820</td><td>247,200</td><td>174,480</td><td>145,400</td></tr>
+<tr><td>1,999</td><td>519,740</td><td>441,760</td><td>311,840</td><td>259,860</td></tr>
+<tr><td>2,497</td><td>649,220</td><td>551,820</td><td>389,520</td><td>324,600</td></tr>
+<tr><td>3,470</td><td>902,200</td><td>766,860</td><td>541,320</td><td>451,100</td></tr></tbody>
+    </table></div>
+  </section>
+  <div class="intro"><p>Korean annual car tax (자동차세) on a private passenger car is set by engine displacement times a rate per cc, and it falls as the car gets older. Enter the engine size, first registration date and tax year to see the June (first half) and December (second half) bills, the yearly total and what you pay if you settle the whole year in January. All amounts include local education tax, which is 30% of the car tax.</p>
+<p>The rules come from Local Tax Act Articles 127 and 128. Non-business passenger cars pay 80 won per cc up to 1,000 cc, 140 won up to 1,600 cc and 200 won above 1,600 cc. Electric cars pay a flat 100,000 won a year. From the third year the tax drops 5% a year, down to half from the twelfth year. Paying the year in January takes off interest at 5% a year on the tax for February to December.</p></div>
+  <section class="howto">
+    <h2>How to use</h2>
+    <ol><li>Choose the fuel. Gasoline, diesel, LPG and hybrid cars use engine size; electric cars, including hydrogen fuel cell cars, pay a flat amount.</li><li>Enter the engine displacement in cc, shown on the vehicle registration certificate.</li><li>Enter the first registration date. Age is counted from this date even if you bought the car used.</li><li>Choose the tax year to see the June bill, December bill, yearly total and January lump-sum amount.</li></ol>
+  </section>
+  <section class="formula">
+    <h2>How it works</h2>
+    <p>Yearly base (A) = engine size × rate per cc: 80 won up to 1,000 cc, 140 won up to 1,600 cc, 200 won above 1,600 cc. For electric cars A = 100,000 won.</p>
+<p>Each half-year car tax = A ÷ 2 − (A ÷ 2 × 5% × (age − 2)), reduced only from age 3 and with ages above 12 counted as 12 (Local Tax Act Article 127(1)2). Local education tax is 30% of the car tax (Article 151(1)7). Each amount drops units below 10 won.</p>
+<p>January lump sum = yearly car tax − yearly car tax × days from February 1 to December 31 ÷ days in the year × 5%, and education tax is 30% of the reduced car tax. When the yearly car tax is 100,000 won or less, the whole year may be billed in June, less 5% of the second-half tax (Article 128(4)).</p>
+  </section>
+  <section class="example">
+    <h2>Example</h2>
+    <p>A 1,998 cc car first registered in March 2022 is in year 6 in 2027. A = 1,998 × 200 = 399,600 won, and the June car tax is 199,800 − 199,800 × 5% × 4 = 159,840 won. With 47,950 won of education tax the June bill is 207,790 won. December is the same, so the yearly total is 415,580 won, or 396,560 won if paid in January.</p>
+<p>A 998 cc compact car registered in September 2025 is in year 2 for the June bill and year 3 for the December bill in 2027, so its yearly car tax is 77,840 won. Because that is 100,000 won or less, the whole year is billed in June.</p>
+<p>An electric car pays 100,000 won of car tax plus 30,000 won of education tax, 130,000 won a year regardless of age, or 126,750 won when billed in full in June.</p>
+  </section>
+  <section class="notes">
+    <h2>Good to know</h2>
+    <ul><li>Local governments may raise rates by ordinance up to 50% above the standard rate (Local Tax Act Article 127(3)). If your bill differs, check Wetax or your district office.</li><li>In the year you register, sell or scrap a car, tax is prorated by days owned, so this calculator will not match that year&#39;s bill.</li><li>Reductions for people with disabilities, national merit recipients and other cases, and business, van and truck rates, are not included.</li><li>Results can differ from the bill by a few tens of won because of rounding. Legal texts and Wetax are in Korean.</li></ul>
+  </section>
+  
+  <section class="related-tools">
+    <h2>Related tools</h2>
+    <div class="grid"><a class="tool-card" data-category="calc" href="/en/loan-calculator/">
+  <span class="tool-card-title">Loan interest calculator</span>
+  <span class="tool-card-desc">Enter a loan amount, rate, and term to compare equal payments, equal principal, and interest-only repayment, with a monthly schedule.</span>
+</a>
+<a class="tool-card" data-category="calc" href="/en/percent/">
+  <span class="tool-card-title">Percentage calculator</span>
+  <span class="tool-card-desc">Four percentage calculations in one place: B% of A, what percent A is of B, percent change from A to B, and A increased or decreased by B%.</span>
+</a>
+<a class="tool-card" data-category="calc" href="/en/date-diff/">
+  <span class="tool-card-title">Date difference calculator</span>
+  <span class="tool-card-desc">Enter a start and end date to get the number of days and weeks between them. Leap years are included.</span>
+</a></div>
+  </section>
+  <section class="faq">
+    <h2>Frequently asked questions</h2>
+    <details><summary>How much does paying in January save?</summary><p>Paying the whole year between January 16 and 31 deducts the tax for February 1 to December 31 times a 5% annual interest rate (Local Tax Act Article 128(3), Enforcement Decree Article 125(6)). In 2027 that is 334 ÷ 365 × 5%, about 4.6% of the yearly car tax. Paying in March, June or September also earns a deduction for the remaining months.</p></details>
+<details><summary>How is the car&#39;s age counted?</summary><p>The year of the first registration counts as year 1. If that date falls in January to June, age = tax year − registration year + 1. If it falls in July to December, the June bill uses one year less and the December bill uses the same formula (Enforcement Decree Article 122(2)). Discounts start in year 3 and age stops counting at 12.</p></details>
+<details><summary>What about electric and hybrid cars?</summary><p>Cars without engine displacement, such as electric cars, are &quot;other passenger cars&quot; and pay 100,000 won a year plus 30,000 won of local education tax, 130,000 won in total, with no age discount (Local Tax Act Article 127(1)3). Hybrids have an engine, so they are taxed by engine size like other cars.</p></details>
+  </section>
+  <section class="sources">
+    <h2>Sources</h2>
+    <ul><li><a href="https://www.law.go.kr/법령/지방세법" target="_blank" rel="noopener noreferrer">National Law Information Center: Local Tax Act, Articles 127, 128, 150 and 151 (in Korean)</a></li><li><a href="https://www.law.go.kr/법령/지방세법시행령" target="_blank" rel="noopener noreferrer">National Law Information Center: Enforcement Decree of the Local Tax Act, Articles 122, 123 and 125 (in Korean)</a></li></ul>
+  </section>
+  <p class="updated">Last updated: 2026-11-30</p>
+</main>
+<footer class="site-footer">
+  <p>Values you enter are never stored or sent to a server. Advertising partners may use cookies.</p>
+  <p><a href="/en/guides/">Guides</a> · <a href="/en/about/">About this site</a> · <a href="/en/contact/">Contact</a> · <a href="/en/privacy/">Privacy policy</a></p>
+</footer>
+<script type="application/json" id="tool-labels">{"fuelLabel":"Fuel","fuelEngine":"Gasoline, diesel, LPG, hybrid","fuelElectric":"Electric (incl. hydrogen fuel cell)","ccLabel":"Engine size","unitCc":"cc","registeredLabel":"First registration date","yearLabel":"Tax year","year2027":"2027","year2026":"2026","wonFormat":"{n} won","yearsFormat":"year {n}","agePairFormat":"June bill {first} · December bill {second}","breakdownFormat":"Car tax {tax} + education tax {education}","juneLumpFormat":"{amount} (full year billed in June)","paidInJune":"Paid with the June bill","annualTotalLabel":"Yearly car tax (incl. education tax)","firstHalfLabel":"June bill (first half)","secondHalfLabel":"December bill (second half)","prepayLabel":"If paid in January","ageLabel":"Car age","breakdownLabel":"Yearly total by tax","errorInvalidCc":"Enter an engine size in cc greater than 0.","errorInvalidDate":"Enter a first registration date in or before the tax year.","carTableHeading":"Yearly car tax by engine size and age (2027, incl. education tax)","carTableNote":"Yearly totals for a private passenger car in 2027, before the January discount. Ages assume a car first registered on January 1, calculated with the same rules as the calculator above.","colCc":"Engine (cc)","colAgeNew":"Years 1-2 (won)","colAge5":"Year 5 (won)","colAge10":"Year 10 (won)","colAge12":"Year 12+ (won)"}</script>
+<script src="/assets/logic/living.js?v=c488f2a3"></script>
+<script src="/assets/common.js?v=c488f2a3"></script>
+<script src="/assets/tools/car-tax.js?v=c488f2a3" defer></script>
+</body>
+</html>

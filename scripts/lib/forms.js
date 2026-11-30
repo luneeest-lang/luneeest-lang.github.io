@@ -292,6 +292,127 @@ const TOOL_FORMS = {
     outputs: [{ id: 'result', labelKey: 'resultLabel', primary: true }],
     errorKeys: ['errorInvalid', 'errorDivideByZero'],
   },
+  'weekly-holiday-pay': {
+    inputs: [
+      { id: 'hourly', labelKey: 'hourlyLabel', type: 'text', inputmode: 'decimal', unitKey: 'unitWon', value: '10,320', example: true },
+      { id: 'daysPerWeek', labelKey: 'daysPerWeekLabel', type: 'text', inputmode: 'numeric', unitKey: 'unitDays', value: '5', example: true },
+      { id: 'hoursPerDay', labelKey: 'hoursPerDayLabel', type: 'text', inputmode: 'decimal', unitKey: 'unitHours', value: '4', example: true },
+    ],
+    outputs: [
+      { id: 'weeklyHolidayPay', labelKey: 'weeklyHolidayPayLabel', primary: true },
+      { id: 'holidayHours', labelKey: 'holidayHoursLabel' },
+      { id: 'monthlyHolidayPay', labelKey: 'monthlyHolidayPayLabel' },
+      { id: 'monthlyPay', labelKey: 'monthlyPayLabel' },
+    ],
+    errorKeys: ['errorInvalidWage', 'errorInvalidDays', 'errorInvalidHours', 'errorOver40', 'noticeUnder15'],
+    refTables: ['holiday-pay-table'],
+  },
+  'parental-leave-pay': {
+    inputs: [
+      { id: 'monthlyWage', labelKey: 'monthlyWageLabel', type: 'text', inputmode: 'decimal', unitKey: 'unitWon', value: '3,000,000', example: true },
+      { id: 'months', labelKey: 'monthsLabel', type: 'text', inputmode: 'numeric', unitKey: 'unitMonths', value: '12', example: true },
+      {
+        id: 'type',
+        labelKey: 'typeLabel',
+        type: 'select',
+        options: [
+          { value: 'standard', labelKey: 'typeStandard' },
+          { value: 'both', labelKey: 'typeBoth' },
+          { value: 'single', labelKey: 'typeSingle' },
+        ],
+      },
+    ],
+    outputs: [
+      { id: 'total', labelKey: 'totalLabel', primary: true },
+      { id: 'breakdown', labelKey: 'breakdownLabel' },
+      { id: 'average', labelKey: 'averageLabel' },
+    ],
+    errorKeys: ['errorInvalidWage', 'errorInvalidMonths', 'noticeOver12', 'noticeBothOver6'],
+    refTables: ['leave-table'],
+  },
+  'brokerage-fee': {
+    inputs: [
+      {
+        id: 'deal',
+        labelKey: 'dealLabel',
+        type: 'select',
+        options: [
+          { value: 'sale', labelKey: 'dealSale' },
+          { value: 'lease', labelKey: 'dealLease' },
+          { value: 'monthly', labelKey: 'dealMonthly' },
+        ],
+      },
+      {
+        id: 'property',
+        labelKey: 'propertyLabel',
+        type: 'select',
+        options: [
+          { value: 'house', labelKey: 'propertyHouse' },
+          { value: 'officetel', labelKey: 'propertyOfficetel' },
+          { value: 'other', labelKey: 'propertyOther' },
+        ],
+      },
+      { id: 'amount', labelKey: 'amountLabel', type: 'text', inputmode: 'decimal', unitKey: 'unitWon', value: '500,000,000', example: true },
+      { id: 'rent', labelKey: 'rentLabel', type: 'text', inputmode: 'decimal', unitKey: 'unitWon' },
+    ],
+    outputs: [
+      { id: 'fee', labelKey: 'feeLabel', primary: true },
+      { id: 'rate', labelKey: 'rateLabel' },
+      { id: 'base', labelKey: 'baseLabel' },
+      { id: 'feeWithVat', labelKey: 'feeWithVatLabel' },
+    ],
+    errorKeys: ['errorInvalidAmount', 'errorInvalidRent'],
+    refTables: ['brokerage-table'],
+  },
+  'car-tax': {
+    inputs: [
+      {
+        id: 'fuel',
+        labelKey: 'fuelLabel',
+        type: 'select',
+        options: [
+          { value: 'engine', labelKey: 'fuelEngine' },
+          { value: 'electric', labelKey: 'fuelElectric' },
+        ],
+      },
+      { id: 'cc', labelKey: 'ccLabel', type: 'text', inputmode: 'numeric', unitKey: 'unitCc', value: '1,998', example: true },
+      { id: 'registered', labelKey: 'registeredLabel', type: 'date', value: '2022-03-10', example: true },
+      {
+        id: 'year',
+        labelKey: 'yearLabel',
+        type: 'select',
+        options: [
+          { value: '2027', labelKey: 'year2027' },
+          { value: '2026', labelKey: 'year2026' },
+        ],
+      },
+    ],
+    outputs: [
+      { id: 'annualTotal', labelKey: 'annualTotalLabel', primary: true },
+      { id: 'firstHalf', labelKey: 'firstHalfLabel' },
+      { id: 'secondHalf', labelKey: 'secondHalfLabel' },
+      { id: 'prepay', labelKey: 'prepayLabel' },
+      { id: 'age', labelKey: 'ageLabel' },
+      { id: 'breakdown', labelKey: 'breakdownLabel' },
+    ],
+    errorKeys: ['errorInvalidCc', 'errorInvalidDate'],
+    refTables: ['car-tax-table'],
+  },
+  'military-savings': {
+    inputs: [
+      { id: 'monthly', labelKey: 'monthlyLabel', type: 'text', inputmode: 'decimal', unitKey: 'unitWon', value: '550,000', example: true },
+      { id: 'months', labelKey: 'monthsLabel', type: 'text', inputmode: 'numeric', unitKey: 'unitMonths', value: '18', example: true },
+      { id: 'rate', labelKey: 'rateLabel', type: 'text', inputmode: 'decimal', unitKey: 'unitPercent', value: '5', example: true },
+    ],
+    outputs: [
+      { id: 'total', labelKey: 'totalLabel', primary: true },
+      { id: 'principal', labelKey: 'principalLabel' },
+      { id: 'interest', labelKey: 'interestLabel' },
+      { id: 'matching', labelKey: 'matchingLabel' },
+    ],
+    errorKeys: ['errorInvalidAmount', 'errorOverLimit', 'errorInvalidMonths', 'errorInvalidRate'],
+    refTables: ['savings-table'],
+  },
 };
 
 const CALC_SLUGS = [
@@ -301,10 +422,15 @@ const CALC_SLUGS = [
   'unemployment-benefit',
   'annual-leave',
   'hourly-wage',
+  'weekly-holiday-pay',
+  'parental-leave-pay',
+  'brokerage-fee',
+  'car-tax',
   'date-diff',
   'date-add',
   'korean-age',
   'discharge-date',
+  'military-savings',
   'bmi',
   'pyeong',
   'percent',
@@ -315,19 +441,24 @@ module.exports = { TOOL_FORMS, CALC_SLUGS, TEXT_SLUGS };
 
 // Two or three tools a visitor is likely to need next, shown under each tool.
 const RELATED_TOOLS = {
-  'loan-calculator': ['percent', 'date-diff', 'severance'],
+  'loan-calculator': ['brokerage-fee', 'percent', 'severance'],
   severance: ['unemployment-benefit', 'annual-leave', 'hourly-wage'],
   'annual-leave': ['severance', 'take-home-pay', 'hourly-wage'],
   'unemployment-benefit': ['severance', 'take-home-pay', 'hourly-wage'],
-  'hourly-wage': ['take-home-pay', 'severance', 'unemployment-benefit'],
+  'hourly-wage': ['weekly-holiday-pay', 'take-home-pay', 'severance'],
   'take-home-pay': ['hourly-wage', 'annual-leave', 'severance'],
   'date-diff': ['date-add', 'korean-age', 'discharge-date'],
   'date-add': ['date-diff', 'discharge-date', 'korean-age'],
   'korean-age': ['date-diff', 'date-add', 'bmi'],
-  'discharge-date': ['date-add', 'date-diff', 'korean-age'],
+  'discharge-date': ['military-savings', 'date-add', 'date-diff'],
   bmi: ['korean-age', 'percent'],
-  pyeong: ['percent', 'loan-calculator'],
+  pyeong: ['brokerage-fee', 'percent', 'loan-calculator'],
   percent: ['loan-calculator', 'hourly-wage', 'pyeong'],
+  'weekly-holiday-pay': ['hourly-wage', 'take-home-pay', 'annual-leave'],
+  'parental-leave-pay': ['take-home-pay', 'unemployment-benefit', 'date-add'],
+  'brokerage-fee': ['loan-calculator', 'pyeong', 'percent'],
+  'car-tax': ['loan-calculator', 'percent', 'date-diff'],
+  'military-savings': ['discharge-date', 'date-diff', 'loan-calculator'],
   'char-count': ['line-cleanup', 'dedupe-lines', 'case-convert'],
   'case-convert': ['char-count', 'line-cleanup', 'dedupe-lines'],
   'line-cleanup': ['dedupe-lines', 'char-count', 'case-convert'],

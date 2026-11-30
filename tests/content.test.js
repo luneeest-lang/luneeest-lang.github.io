@@ -22,6 +22,11 @@ const SLUGS = [
   'unemployment-benefit',
   'take-home-pay',
   'annual-leave',
+  'weekly-holiday-pay',
+  'parental-leave-pay',
+  'brokerage-fee',
+  'car-tax',
+  'military-savings',
 ];
 const LANGS = ['ko', 'en'];
 const REQUIRED_KEYS = ['slug', 'title', 'description', 'h1', 'intro', 'howTo', 'faq', 'labels'];
@@ -50,13 +55,13 @@ const UI_KEYS = [
   'copyLabel',
   'copiedLabel',
 ];
-const SOURCE_SLUGS = ['loan-calculator', 'bmi', 'severance'];
+const SOURCE_SLUGS = ['loan-calculator', 'bmi', 'severance', 'weekly-holiday-pay', 'parental-leave-pay', 'brokerage-fee', 'car-tax', 'military-savings'];
 
 function load(lang, slug) {
   return JSON.parse(fs.readFileSync(path.join(ROOT, lang, `${slug}.json`), 'utf8'));
 }
 
-test('17개 도구마다 한국어와 영어 파일이 있다', () => {
+test('22개 도구마다 한국어와 영어 파일이 있다', () => {
   for (const lang of LANGS) {
     for (const slug of SLUGS) {
       assert.ok(fs.existsSync(path.join(ROOT, lang, `${slug}.json`)), `${lang}/${slug}.json`);
