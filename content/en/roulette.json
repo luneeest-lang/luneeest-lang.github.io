@@ -1,0 +1,46 @@
+{
+  "slug": "roulette",
+  "title": "Spin the Wheel | Random Picker and Name Draw",
+  "description": "Add options and spin the wheel to pick one at random, or draw several without repeats. Good for lunch choices, presentation order and giveaways.",
+  "h1": "Spin the wheel",
+  "intro": "A free online wheel for when you cannot decide on lunch or need to pick a presenter or a winner. Enter one option per line, press 'Spin', and the slice the wheel stops on wins.\n\nSet the number to pick to 2 or more and it works like drawing names from a hat: options are picked without repeats, in order. The wheel stops on the first pick, and the full order is listed, so you can also use it to set a running order.",
+  "howTo": [
+    "Enter options one per line, or separated by commas. Use 2 to 30 options.",
+    "Change the number to pick if you need more than one.",
+    "Press 'Spin' and read the result when the wheel stops."
+  ],
+  "faq": [
+    {
+      "q": "Does every option have the same chance?",
+      "a": "Yes. All slices are the same size and each pick uses your browser's random number generator, so every option is equally likely. Entering an option twice doubles its chance."
+    },
+    {
+      "q": "Can the same option come up twice when picking several?",
+      "a": "No. An option that has been picked is removed before the next pick. To shuffle a whole list, set the number to pick to the number of options."
+    },
+    {
+      "q": "Are my options saved?",
+      "a": "No. The wheel runs in your browser and nothing is stored or sent."
+    }
+  ],
+  "labels": {
+    "itemsLabel": "Options (one per line)",
+    "itemsExample": "Pizza\nSushi\nTacos\nBibimbap\nPho\nSandwich",
+    "countLabel": "Number to pick",
+    "unitCount": "",
+    "spinLabel": "Spin",
+    "winnerLabel": "Winner",
+    "picksLabel": "Order picked",
+    "readyText": "Press Spin",
+    "errorItems": "Enter between 2 and 30 options.",
+    "errorCount": "Pick at least 1 and no more than the number of options."
+  },
+  "formula": "The wheel is split into equal slices, one per option. When you press 'Spin', the winner is chosen first with your browser's random number generator, and the wheel turns a few times before stopping with that slice under the pointer at the top.\n\nFor several picks the tool uses a Fisher-Yates shuffle: it picks one of the remaining options with equal probability, removes it, and repeats. No option appears twice and every order is equally likely.",
+  "example": "Enter Pizza, Sushi, Tacos, Bibimbap, Pho and Sandwich, then press 'Spin'. The wheel stops on one slice, for example Tacos, and the winner box shows Tacos.\n\nTo set a presentation order for five people, enter their names and set the number to pick to 5. The order box lists all five, such as '1. Sam, 2. Taylor, ...'.",
+  "notes": [
+    "Spinning again until you like the result is not fair. Agree on the number of spins first.",
+    "With many options the slice labels are shortened. The full name appears in the result.",
+    "For giveaways that need a record, take a screenshot. This page does not keep results."
+  ],
+  "updated": "2026-11-30"
+}

@@ -127,6 +127,134 @@ const TOOL_FORMS = {
     ],
     errorKeys: [],
   },
+  'ladder-game': {
+    inputs: [
+      { id: 'names', labelKey: 'namesLabel', type: 'textarea', rows: 5, value: '철수\n영희\n민수\n지영', valueKey: 'namesExample', example: true },
+      { id: 'prizes', labelKey: 'prizesLabel', type: 'textarea', rows: 5, value: '커피 쏘기\n통과\n통과\n청소 당번', valueKey: 'prizesExample', example: true },
+    ],
+    actions: [
+      { id: 'reveal-all', labelKey: 'revealAllLabel', primary: true },
+      { id: 'reshuffle', labelKey: 'reshuffleLabel' },
+    ],
+    outputs: [
+      { id: 'picked', labelKey: 'pickedLabel', primary: true },
+      { id: 'all', labelKey: 'allLabel', copy: true },
+    ],
+    widget: true,
+    errorKeys: ['errorPlayers', 'errorCount'],
+  },
+  roulette: {
+    inputs: [
+      { id: 'items', labelKey: 'itemsLabel', type: 'textarea', rows: 6, valueKey: 'itemsExample', example: true },
+      { id: 'count', labelKey: 'countLabel', type: 'text', inputmode: 'numeric', unitKey: 'unitCount', value: '1' },
+    ],
+    actions: [{ id: 'spin', labelKey: 'spinLabel', primary: true }],
+    outputs: [
+      { id: 'winner', labelKey: 'winnerLabel', primary: true },
+      { id: 'picks', labelKey: 'picksLabel', copy: true },
+    ],
+    widget: true,
+    errorKeys: ['errorItems', 'errorCount'],
+  },
+  'special-characters': {
+    inputs: [],
+    charGrid: true,
+    actions: [{ id: 'clear', labelKey: 'clearLabel' }],
+    outputs: [{ id: 'collected', labelKey: 'collectedLabel', primary: true, copy: true }],
+    errorKeys: [],
+  },
+  'keyboard-convert': {
+    inputs: [
+      { id: 'text', labelKey: 'inputLabel', type: 'textarea', valueKey: 'inputExample', example: true },
+      {
+        id: 'mode',
+        labelKey: 'modeLabel',
+        type: 'select',
+        options: [
+          { value: 'auto', labelKey: 'modeAuto' },
+          { value: 'toKo', labelKey: 'modeToKo' },
+          { value: 'toEn', labelKey: 'modeToEn' },
+        ],
+      },
+    ],
+    outputs: [
+      { id: 'output', labelKey: 'outputLabel', primary: true, copy: true },
+      { id: 'direction', labelKey: 'directionLabel' },
+    ],
+    errorKeys: [],
+  },
+  'qr-code': {
+    inputs: [
+      { id: 'text', labelKey: 'inputLabel', type: 'textarea', rows: 3, value: 'https://moatool.com', example: true },
+      {
+        id: 'size',
+        labelKey: 'sizeLabel',
+        type: 'select',
+        value: '512',
+        options: [
+          { value: '256', labelKey: 'sizeSmall' },
+          { value: '512', labelKey: 'sizeMedium' },
+          { value: '1024', labelKey: 'sizeLarge' },
+        ],
+      },
+    ],
+    actions: [{ id: 'download', labelKey: 'downloadLabel', primary: true }],
+    outputs: [
+      { id: 'info', labelKey: 'infoLabel', primary: true },
+      { id: 'bytes', labelKey: 'bytesLabel' },
+    ],
+    widget: true,
+    errorKeys: ['errorEmpty', 'errorTooLong'],
+  },
+  'image-compress': {
+    inputs: [
+      { id: 'file', labelKey: 'fileLabel', type: 'file', accept: 'image/*' },
+      {
+        id: 'maxSide',
+        labelKey: 'maxSideLabel',
+        type: 'select',
+        value: '1920',
+        options: [
+          { value: '0', labelKey: 'maxSideOriginal' },
+          { value: '2560', labelKey: 'maxSide2560' },
+          { value: '1920', labelKey: 'maxSide1920' },
+          { value: '1280', labelKey: 'maxSide1280' },
+          { value: '800', labelKey: 'maxSide800' },
+        ],
+      },
+      {
+        id: 'quality',
+        labelKey: 'qualityLabel',
+        type: 'select',
+        value: '0.8',
+        options: [
+          { value: '0.9', labelKey: 'quality90' },
+          { value: '0.8', labelKey: 'quality80' },
+          { value: '0.7', labelKey: 'quality70' },
+          { value: '0.6', labelKey: 'quality60' },
+          { value: '0.5', labelKey: 'quality50' },
+        ],
+      },
+      {
+        id: 'format',
+        labelKey: 'formatLabel',
+        type: 'select',
+        options: [
+          { value: 'image/jpeg', labelKey: 'formatJpeg' },
+          { value: 'image/webp', labelKey: 'formatWebp' },
+        ],
+      },
+    ],
+    actions: [{ id: 'download', labelKey: 'downloadLabel', primary: true }],
+    outputs: [
+      { id: 'newSize', labelKey: 'newSizeLabel', primary: true },
+      { id: 'oldSize', labelKey: 'oldSizeLabel' },
+      { id: 'saved', labelKey: 'savedLabel' },
+      { id: 'dimensions', labelKey: 'dimensionsLabel' },
+    ],
+    widget: true,
+    errorKeys: ['errorNotImage', 'errorFailed'],
+  },
   'take-home-pay': {
     deductionBars: true,
     inputs: [
@@ -436,18 +564,20 @@ const CALC_SLUGS = [
   'pyeong',
   'percent',
 ];
-const TEXT_SLUGS = ['char-count', 'case-convert', 'line-cleanup', 'dedupe-lines'];
+const TEXT_SLUGS = ['char-count', 'case-convert', 'line-cleanup', 'dedupe-lines', 'special-characters', 'keyboard-convert'];
+const HANDY_SLUGS = ['ladder-game', 'roulette', 'qr-code', 'image-compress'];
 
 // Home page groups (filter buttons) and the "popular" row, from search data.
 const HOME_GROUPS = [
   ['money', 'groupMoney', 'briefcase', ['take-home-pay', 'hourly-wage', 'weekly-holiday-pay', 'severance', 'unemployment-benefit', 'annual-leave', 'parental-leave-pay']],
   ['date', 'groupDate', 'calendar', ['date-add', 'date-diff', 'korean-age', 'discharge-date', 'military-savings']],
   ['life', 'groupLife', 'building-community', ['loan-calculator', 'brokerage-fee', 'car-tax', 'pyeong', 'percent', 'bmi']],
-  ['text', 'groupText', 'typography', ['char-count', 'case-convert', 'dedupe-lines', 'line-cleanup']],
+  ['handy', 'groupHandy', 'tool', ['ladder-game', 'roulette', 'qr-code', 'image-compress']],
+  ['text', 'groupText', 'typography', ['char-count', 'special-characters', 'keyboard-convert', 'case-convert', 'dedupe-lines', 'line-cleanup']],
 ];
 const POPULAR = ['date-add', 'take-home-pay', 'discharge-date', 'korean-age', 'date-diff', 'hourly-wage', 'car-tax', 'char-count'];
 
-module.exports = { TOOL_FORMS, CALC_SLUGS, TEXT_SLUGS, HOME_GROUPS, POPULAR };
+module.exports = { TOOL_FORMS, CALC_SLUGS, TEXT_SLUGS, HANDY_SLUGS, HOME_GROUPS, POPULAR };
 
 // Two or three tools a visitor is likely to need next, shown under each tool.
 const RELATED_TOOLS = {
@@ -473,6 +603,12 @@ const RELATED_TOOLS = {
   'case-convert': ['char-count', 'line-cleanup', 'dedupe-lines'],
   'line-cleanup': ['dedupe-lines', 'char-count', 'case-convert'],
   'dedupe-lines': ['line-cleanup', 'char-count', 'case-convert'],
+  'ladder-game': ['roulette', 'qr-code', 'date-add'],
+  roulette: ['ladder-game', 'percent', 'date-add'],
+  'special-characters': ['char-count', 'keyboard-convert', 'case-convert'],
+  'keyboard-convert': ['special-characters', 'char-count', 'case-convert'],
+  'qr-code': ['image-compress', 'char-count', 'ladder-game'],
+  'image-compress': ['qr-code', 'pyeong', 'char-count'],
 };
 
 module.exports.RELATED_TOOLS = RELATED_TOOLS;

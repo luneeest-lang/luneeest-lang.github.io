@@ -1,0 +1,47 @@
+{
+  "slug": "special-characters",
+  "title": "Special Characters | Click to Copy Symbols (★ ♥ → ① ™)",
+  "description": "Click stars, hearts, arrows, brackets, units, circled numbers, math symbols and text emoticons to copy them. Collect several and copy them at once.",
+  "h1": "Special characters",
+  "intro": "Common special characters, grouped by type. Click a character to copy it, and it is also added to the 'Collected' box below. To paste several at once, use the copy button on the collected box.\n\nUse it for social media bios, blog titles, chat messages or list markers in documents, whenever a symbol is hard to type on your keyboard. The set includes characters used in Korean writing, such as circled Hangul and the ㈜ company mark.",
+  "howTo": [
+    "Click the character you need. It is copied right away.",
+    "Keep clicking to collect more. They line up in the 'Collected' box.",
+    "Copy the collected characters at once, or press 'Clear' to start again."
+  ],
+  "faq": [
+    {
+      "q": "Why does a copied character show as a box or question mark?",
+      "a": "If the font where you paste it has no glyph for that character, it may show as a box. The set was chosen to display on most phones and computers, but older devices may miss a few."
+    },
+    {
+      "q": "Can I type these with my keyboard?",
+      "a": "On Windows, press Win + . to open the emoji and symbol panel. On a Mac, press Control + Command + Space. On phones, look in the symbols page of the keyboard."
+    },
+    {
+      "q": "How do these count toward a character limit?",
+      "a": "Most count as one character, but some use more bytes. If a form has a byte limit, check the text with the character counter."
+    }
+  ],
+  "labels": {
+    "collectedLabel": "Collected",
+    "clearLabel": "Clear",
+    "copiedToast": "Copied",
+    "charGroup_popular": "Popular symbols",
+    "charGroup_arrows": "Arrows",
+    "charGroup_brackets": "Brackets and punctuation",
+    "charGroup_units": "Units, currency and marks",
+    "charGroup_numbers": "Circled, Roman numerals and fractions",
+    "charGroup_hangul": "Circled Hangul",
+    "charGroup_math": "Math and Greek",
+    "charGroup_emoticons": "Text emoticons"
+  },
+  "formula": "Every character on this page is a Unicode character. Unicode is the international standard that gives each character in the world a number, so a copied character arrives as the same character wherever you paste it. How it looks on screen depends on the font of the device.\n\nClicking a character copies it to the clipboard with your browser and appends it to the collected box. The collected box is cleared when you close the page.",
+  "example": "To style a blog title as '【Review】 Seoul trip ★★★', click 【 and 】 in brackets and punctuation, then ★ three times in popular symbols. When '【】★★★' appears in the collected box, copy it once and paste it where you need it.\n\nUnit signs such as ℃ and ㎡ and the ™ and © marks are in the units, currency and marks group.",
+  "notes": [
+    "Some sites do not allow special characters in usernames, passwords or nicknames. Check the sign-up rules first.",
+    "Search engines may ignore or treat special characters differently in titles, so use them sparingly in blog titles.",
+    "Collected characters are not saved. Copy them before closing the page."
+  ],
+  "updated": "2026-11-30"
+}

@@ -1,0 +1,137 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="naver-site-verification" content="039452e4a2ed6ef92166e9a02eaa07735279ac95" />
+  <link rel="preconnect" href="https://cdn.jsdelivr.net" crossorigin>
+  <link rel="preload" as="style" href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/variable/pretendardvariable-dynamic-subset.min.css">
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/variable/pretendardvariable-dynamic-subset.min.css" media="print" onload="this.media='all'">
+  <noscript><link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/variable/pretendardvariable-dynamic-subset.min.css"></noscript>
+  <title>Free QR Code Generator | No Sign-up, No Expiry, PNG</title>
+  <meta name="description" content="Enter a link or text to make a QR code and save it as a PNG. Free, no sign-up, no expiry, and your text never leaves your browser.">
+  <link rel="canonical" href="https://moatool.com/en/qr-code/">
+    <link rel="alternate" hreflang="ko" href="https://moatool.com/ko/qr-code/">
+    <link rel="alternate" hreflang="en" href="https://moatool.com/en/qr-code/">
+    <link rel="alternate" hreflang="x-default" href="https://moatool.com/ko/qr-code/">
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="moatool">
+  <meta property="og:title" content="Free QR Code Generator | No Sign-up, No Expiry, PNG">
+  <meta property="og:description" content="Enter a link or text to make a QR code and save it as a PNG. Free, no sign-up, no expiry, and your text never leaves your browser.">
+  <meta property="og:url" content="https://moatool.com/en/qr-code/">
+  <meta property="og:image" content="https://moatool.com/assets/og-en.png">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta property="og:locale" content="en_US">
+  <meta name="twitter:card" content="summary_large_image">
+  <script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"WebApplication","name":"QR code generator","description":"Enter a link or text to make a QR code and save it as a PNG. Free, no sign-up, no expiry, and your text never leaves your browser.","url":"https://moatool.com/en/qr-code/","inLanguage":"en","applicationCategory":"UtilitiesApplication","operatingSystem":"Any","browserRequirements":"Requires JavaScript","isAccessibleForFree":true,"offers":{"@type":"Offer","price":"0","priceCurrency":"KRW"},"dateModified":"2026-11-30","publisher":{"@id":"https://moatool.com/#organization"}},{"@type":"Organization","@id":"https://moatool.com/#organization","name":"모아툴","alternateName":["moatool","moatool.com"],"url":"https://moatool.com/","logo":"https://moatool.com/assets/apple-touch-icon.png"},{"@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Home","item":"https://moatool.com/en/"},{"@type":"ListItem","position":2,"name":"QR code generator","item":"https://moatool.com/en/qr-code/"}]}]}</script>
+  <link rel="stylesheet" href="/assets/style.css?v=910c09b0">
+  <link rel="icon" href="/assets/favicon.svg?v=910c09b0" type="image/svg+xml">
+  <link rel="icon" href="/favicon.ico" sizes="48x48">
+  <link rel="apple-touch-icon" href="/assets/apple-touch-icon.png?v=910c09b0">
+  <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-4375672351563367" crossorigin="anonymous"></script>
+</head>
+<body>
+<header class="site-header">
+  <a class="site-name" href="/en/">moatool</a>
+  <nav class="site-nav" aria-label="Main menu"><a href="/en/">Tools</a><a href="/en/guides/">Guides</a><a href="/en/about/">About</a></nav>
+  <a class="lang-switch" href="/ko/qr-code/" hreflang="ko" lang="ko">한국어</a>
+</header>
+<main class="tool" data-category="text">
+  <h1>QR code generator</h1>
+  <form class="tool-form" id="tool-form">
+    <div class="input-card">
+    <p class="example-hint">Example values are filled in. Replace them with your own and the result updates right away.</p>
+    <div class="field">
+  <label for="text">Link or text</label>
+  <textarea id="text" name="text" rows="3" data-example>https://moatool.com</textarea>
+</div>
+<div class="field">
+  <label for="size">Image size</label>
+  <select id="size" name="size"><option value="256">Small (256px, screens)</option><option value="512" selected>Medium (512px)</option><option value="1024">Large (1024px, print)</option></select>
+</div>
+    
+    
+    <div class="tool-actions"><button type="button" class="action-btn action-primary" id="download">Save as PNG</button></div>
+    </div>
+    <div class="results" aria-live="polite">
+      <div class="output output-primary">
+  <span class="output-label">QR code</span>
+  <output id="info"></output>
+</div>
+<div class="output">
+  <span class="output-label">Content size</span>
+  <output id="bytes"></output>
+</div>
+      
+      <div class="tool-widget" id="tool-widget"></div>
+    </div>
+    <p class="error" data-error="errorEmpty" role="alert" hidden>Enter a link or text for the QR code.</p>
+<p class="error" data-error="errorTooLong" role="alert" hidden>The text is too long. Keep it under 213 English characters or about 71 Korean characters.</p>
+  </form>
+  
+  
+  
+  
+  
+  <div class="intro"><p>Make a QR code for a flyer, menu, invitation, slide or business card. Enter a web address or short text, the QR code is drawn instantly, and &#39;Save as PNG&#39; downloads it as an image.</p>
+<p>These are static QR codes: the content is stored in the code itself rather than behind a redirect from another company, so they never expire and have no scan limits. The code is generated in your browser and the text is never sent anywhere.</p></div>
+  <section class="howto">
+    <h2>How to use</h2>
+    <ol><li>Enter the link or text to put in the QR code.</li><li>Choose an image size. Pick large for print.</li><li>Scan the code on screen with your phone camera, then press &#39;Save as PNG&#39;.</li></ol>
+  </section>
+  <section class="formula">
+    <h2>How it works</h2>
+    <p>The code follows the international QR code standard, ISO/IEC 18004. Your text is converted to UTF-8 bytes and the smallest version that fits is chosen. Version 1 is 21×21 modules, and each version adds 4 modules per side.</p>
+<p>Error correction level M (about 15%) is used, which means the code can still be read with roughly 15% of it dirty or covered. Reed-Solomon error correction data is added, and the mask pattern that is easiest for cameras to read is chosen from the eight defined by the standard.</p>
+  </section>
+  <section class="example">
+    <h2>Example</h2>
+    <p>Entering &#39;https://moatool.com&#39; (19 characters) gives a version 2 code with 25×25 modules. Point a phone camera at it and the moatool home page opens.</p>
+<p>For a printed flyer, save it at 1024px and print it at least 2 cm wide. Codes printed too small are hard for older phone cameras to read.</p>
+  </section>
+  <section class="notes">
+    <h2>Good to know</h2>
+    <ul><li>Do not crop the white margin (quiet zone) around the code. Without it the code may not scan.</li><li>Changing colors or placing a logo in the middle can stop the code from scanning. This tool uses plain black on white for the best results.</li><li>Before printing, scan the code with two or three different phones to make sure the right page opens.</li></ul>
+  </section>
+  
+  <section class="related-tools">
+    <h2>Related tools</h2>
+    <div class="grid"><a class="tool-card" data-category="text" href="/en/image-compress/">
+  <span class="tool-card-icon"><svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M15 8h.01"/><path d="M12.5 21h-6.5a3 3 0 0 1 -3 -3v-12a3 3 0 0 1 3 -3h12a3 3 0 0 1 3 3v6.5"/><path d="M3 16l5 -5c.928 -.893 2.072 -.893 3 0l4 4"/><path d="M14 14l1 -1c.653 -.629 1.413 -.815 2.13 -.559"/><path d="M19 16v6"/><path d="M22 19l-3 3l-3 -3"/></svg></span>
+  <span class="tool-card-title">Compress image size</span>
+  <span class="tool-card-desc">Pick a photo and reduce its file size by resizing and lowering quality. The photo never leaves your phone or computer. Save as JPG or WebP.</span>
+</a>
+<a class="tool-card" data-category="text" href="/en/char-count/">
+  <span class="tool-card-icon"><svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M17.5 15.5m-3.5 0a3.5 3.5 0 1 0 7 0a3.5 3.5 0 1 0 -7 0"/><path d="M3 19v-10.5a3.5 3.5 0 0 1 7 0v10.5"/><path d="M3 13h7"/><path d="M21 12v7"/></svg></span>
+  <span class="tool-card-title">Character counter</span>
+  <span class="tool-card-desc">Paste your text to count characters with and without spaces, words, and lines instantly.</span>
+</a>
+<a class="tool-card" data-category="text" href="/en/ladder-game/">
+  <span class="tool-card-icon"><svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M8 3v18"/><path d="M16 3v18"/><path d="M8 14h8"/><path d="M8 10h8"/><path d="M8 6h8"/><path d="M8 18h8"/></svg></span>
+  <span class="tool-card-title">Ladder game</span>
+  <span class="tool-card-desc">Enter players and outcomes to build a random ladder (Korean sadari game). Tap a name to trace its path, or reveal every result at once.</span>
+</a></div>
+  </section>
+  <section class="faq">
+    <h2>Frequently asked questions</h2>
+    <details><summary>Do these QR codes expire?</summary><p>No. The link is stored in the code itself, so it works as long as the link does. To change the destination later, make a new code.</p></details>
+<details><summary>How much text fits?</summary><p>Up to 213 English letters or digits, or about 71 Korean characters, because each Korean character takes 3 bytes. Shorter content gives bigger dots that read better when printed small.</p></details>
+<details><summary>Can I use the QR code commercially?</summary><p>Yes, the image is yours to use. Scan it with several phones before printing. QR Code is a registered trademark of DENSO WAVE.</p></details>
+  </section>
+  <section class="sources">
+    <h2>Sources</h2>
+    <ul><li><a href="https://www.iso.org/standard/83389.html" target="_blank" rel="noopener noreferrer">ISO/IEC 18004:2024 QR Code bar code symbology specification</a></li><li><a href="https://www.qrcode.com/en/" target="_blank" rel="noopener noreferrer">QRcode.com by DENSO WAVE</a></li></ul>
+  </section>
+  <p class="updated">Last updated: 2026-11-30</p>
+</main>
+<footer class="site-footer">
+  <p>Values you enter are never stored or sent to a server. Advertising partners may use cookies.</p>
+  <p><a href="/en/guides/">Guides</a> · <a href="/en/about/">About this site</a> · <a href="/en/contact/">Contact</a> · <a href="/en/privacy/">Privacy policy</a></p>
+</footer>
+<script type="application/json" id="tool-labels">{"inputLabel":"Link or text","sizeLabel":"Image size","sizeSmall":"Small (256px, screens)","sizeMedium":"Medium (512px)","sizeLarge":"Large (1024px, print)","downloadLabel":"Save as PNG","infoLabel":"QR code","infoFormat":"Version {version} · {size}×{size} modules","bytesLabel":"Content size","bytesFormat":"{bytes} / {max} bytes","qrAlt":"Generated QR code","fileName":"qrcode","errorEmpty":"Enter a link or text for the QR code.","errorTooLong":"The text is too long. Keep it under 213 English characters or about 71 Korean characters."}</script>
+<script src="/assets/logic/qr.js?v=910c09b0"></script>
+<script src="/assets/common.js?v=910c09b0"></script>
+<script src="/assets/tools/qr-code.js?v=910c09b0" defer></script>
+</body>
+</html>

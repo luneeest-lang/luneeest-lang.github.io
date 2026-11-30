@@ -1,0 +1,149 @@
+<!doctype html>
+<html lang="ko">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="naver-site-verification" content="039452e4a2ed6ef92166e9a02eaa07735279ac95" />
+  <link rel="preconnect" href="https://cdn.jsdelivr.net" crossorigin>
+  <link rel="preload" as="style" href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/variable/pretendardvariable-dynamic-subset.min.css">
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/variable/pretendardvariable-dynamic-subset.min.css" media="print" onload="this.media='all'">
+  <noscript><link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/variable/pretendardvariable-dynamic-subset.min.css"></noscript>
+  <title>이미지 용량 줄이기 | 사진 크기 줄이기 (서버 전송 없음)</title>
+  <meta name="description" content="사진을 고르면 크기와 화질을 조절해 용량을 줄여 줍니다. 사진은 서버로 올라가지 않고 내 휴대폰이나 PC 안에서만 처리됩니다. JPG, WebP로 저장할 수 있습니다.">
+  <link rel="canonical" href="https://moatool.com/ko/image-compress/">
+    <link rel="alternate" hreflang="ko" href="https://moatool.com/ko/image-compress/">
+    <link rel="alternate" hreflang="en" href="https://moatool.com/en/image-compress/">
+    <link rel="alternate" hreflang="x-default" href="https://moatool.com/ko/image-compress/">
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="모아툴">
+  <meta property="og:title" content="이미지 용량 줄이기 | 사진 크기 줄이기 (서버 전송 없음)">
+  <meta property="og:description" content="사진을 고르면 크기와 화질을 조절해 용량을 줄여 줍니다. 사진은 서버로 올라가지 않고 내 휴대폰이나 PC 안에서만 처리됩니다. JPG, WebP로 저장할 수 있습니다.">
+  <meta property="og:url" content="https://moatool.com/ko/image-compress/">
+  <meta property="og:image" content="https://moatool.com/assets/og-ko.png">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta property="og:locale" content="ko_KR">
+  <meta name="twitter:card" content="summary_large_image">
+  <script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"WebApplication","name":"이미지 용량 줄이기","description":"사진을 고르면 크기와 화질을 조절해 용량을 줄여 줍니다. 사진은 서버로 올라가지 않고 내 휴대폰이나 PC 안에서만 처리됩니다. JPG, WebP로 저장할 수 있습니다.","url":"https://moatool.com/ko/image-compress/","inLanguage":"ko","applicationCategory":"UtilitiesApplication","operatingSystem":"Any","browserRequirements":"Requires JavaScript","isAccessibleForFree":true,"offers":{"@type":"Offer","price":"0","priceCurrency":"KRW"},"dateModified":"2026-11-30","publisher":{"@id":"https://moatool.com/#organization"}},{"@type":"Organization","@id":"https://moatool.com/#organization","name":"모아툴","alternateName":["moatool","moatool.com"],"url":"https://moatool.com/","logo":"https://moatool.com/assets/apple-touch-icon.png"},{"@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"홈","item":"https://moatool.com/ko/"},{"@type":"ListItem","position":2,"name":"이미지 용량 줄이기","item":"https://moatool.com/ko/image-compress/"}]}]}</script>
+  <link rel="stylesheet" href="/assets/style.css?v=910c09b0">
+  <link rel="icon" href="/assets/favicon.svg?v=910c09b0" type="image/svg+xml">
+  <link rel="icon" href="/favicon.ico" sizes="48x48">
+  <link rel="apple-touch-icon" href="/assets/apple-touch-icon.png?v=910c09b0">
+  <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-4375672351563367" crossorigin="anonymous"></script>
+</head>
+<body>
+<header class="site-header">
+  <a class="site-name" href="/ko/">모아툴</a>
+  <nav class="site-nav" aria-label="주 메뉴"><a href="/ko/">도구</a><a href="/ko/guides/">가이드</a><a href="/ko/about/">소개</a></nav>
+  <a class="lang-switch" href="/en/image-compress/" hreflang="en" lang="en">English</a>
+</header>
+<main class="tool" data-category="text">
+  <h1>이미지 용량 줄이기</h1>
+  <form class="tool-form" id="tool-form">
+    <div class="input-card">
+    
+    <div class="field field-file">
+  <label for="file">사진 고르기</label>
+  <input id="file" name="file" type="file" accept="image/*">
+</div>
+<div class="field">
+  <label for="maxSide">긴 변 크기</label>
+  <select id="maxSide" name="maxSide"><option value="0">원본 크기 유지</option><option value="2560">2560px (고화질)</option><option value="1920" selected>1920px (보통, 추천)</option><option value="1280">1280px (블로그·메신저)</option><option value="800">800px (작게)</option></select>
+</div>
+<div class="field">
+  <label for="quality">화질</label>
+  <select id="quality" name="quality"><option value="0.9">90% (용량 조금 줄임)</option><option value="0.8" selected>80% (추천)</option><option value="0.7">70%</option><option value="0.6">60%</option><option value="0.5">50% (용량 많이 줄임)</option></select>
+</div>
+<div class="field">
+  <label for="format">저장 형식</label>
+  <select id="format" name="format"><option value="image/jpeg">JPG (어디서나 열림)</option><option value="image/webp">WebP (더 작음, 투명 배경 유지)</option></select>
+</div>
+    
+    
+    <div class="tool-actions"><button type="button" class="action-btn action-primary" id="download">이미지 저장</button></div>
+    </div>
+    <div class="results" aria-live="polite">
+      <div class="output output-primary">
+  <span class="output-label">줄어든 용량</span>
+  <output id="newSize"></output>
+</div>
+<div class="output">
+  <span class="output-label">원본 용량</span>
+  <output id="oldSize"></output>
+</div>
+<div class="output">
+  <span class="output-label">줄어든 비율</span>
+  <output id="saved"></output>
+</div>
+<div class="output">
+  <span class="output-label">가로 × 세로</span>
+  <output id="dimensions"></output>
+</div>
+      
+      <div class="tool-widget" id="tool-widget"></div>
+    </div>
+    <p class="error" data-error="errorNotImage" role="alert" hidden>이미지 파일을 골라 주세요. 이 브라우저에서 열 수 없는 형식(HEIC 등)일 수도 있습니다.</p>
+<p class="error" data-error="errorFailed" role="alert" hidden>이미지를 처리하지 못했습니다. 사진이 너무 크면 긴 변 크기를 줄여서 다시 해 보세요.</p>
+  </form>
+  
+  
+  
+  
+  
+  <div class="intro"><p>제출 서류, 이력서 사진, 중고거래 글, 블로그에 올릴 사진이 용량 제한에 걸릴 때 쓰는 도구입니다. 사진을 고르면 가로세로 크기와 화질을 줄여 용량을 낮추고, 줄어든 용량과 크기를 바로 보여 줍니다.</p>
+<p>다른 사이트의 이미지 압축 서비스는 대부분 사진을 서버에 올린 뒤 처리하지만, 이 도구는 사진을 어디에도 올리지 않습니다. 브라우저 안에서 다시 그려서 저장하므로 개인 사진이나 신분증 사본처럼 민감한 이미지도 안심하고 줄일 수 있습니다.</p></div>
+  <section class="howto">
+    <h2>사용 방법</h2>
+    <ol><li>&#39;사진 고르기&#39;를 눌러 줄일 이미지를 고릅니다.</li><li>긴 변 크기와 화질을 고릅니다. 보통은 1920px, 화질 80%면 충분합니다.</li><li>줄어든 용량을 확인하고 &#39;이미지 저장&#39;을 누릅니다.</li></ol>
+  </section>
+  <section class="formula">
+    <h2>계산·처리 방식</h2>
+    <p>고른 사진을 브라우저 안에서 열고, 긴 변이 고른 크기보다 크면 가로세로 비율을 그대로 둔 채 줄입니다. 예를 들어 4000×3000 사진을 1920px로 줄이면 1920×1440이 됩니다. 이렇게 줄인 그림을 캔버스(브라우저의 그림판 기능)에 다시 그린 뒤, 고른 화질로 JPG나 WebP 파일을 만듭니다.</p>
+<p>사진 용량은 대략 &#39;가로 × 세로&#39;에 비례하므로 긴 변을 절반으로 줄이면 용량은 약 4분의 1로 줄어듭니다. 화질을 낮추면 눈에 잘 띄지 않는 세부 정보를 덜어 내서 용량이 더 줄어듭니다.</p>
+  </section>
+  <section class="example">
+    <h2>예시</h2>
+    <p>휴대폰으로 찍은 4032×3024, 3.2MB 사진을 긴 변 1920px, 화질 80%, JPG로 저장하면 1920×1440, 약 400~600KB가 됩니다. 원본보다 80% 이상 줄어드는 셈입니다.</p>
+<p>정부 사이트나 입사 지원서처럼 &#39;1MB 이하&#39;를 요구하는 곳이라면 이 정도로 충분합니다. 그래도 크면 1280px, 화질 70%로 낮춰 보세요.</p>
+  </section>
+  <section class="notes">
+    <h2>알아 두세요</h2>
+    <ul><li>아이폰의 HEIC 사진은 브라우저에 따라 열리지 않을 수 있습니다. 그럴 때는 사진 앱에서 JPG로 내보낸 뒤 넣어 주세요.</li><li>다시 저장하면 사진에 들어 있던 촬영 위치, 기기 정보 같은 메타데이터가 빠집니다. 개인 정보 보호에는 오히려 도움이 됩니다.</li><li>이미 많이 압축된 사진은 더 줄지 않거나 오히려 커질 수 있습니다. 그럴 때는 원본 파일을 쓰세요.</li></ul>
+  </section>
+  
+  <section class="related-tools">
+    <h2>함께 쓰면 좋은 도구</h2>
+    <div class="grid"><a class="tool-card" data-category="text" href="/ko/qr-code/">
+  <span class="tool-card-icon"><svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M4 4m0 1a1 1 0 0 1 1 -1h4a1 1 0 0 1 1 1v4a1 1 0 0 1 -1 1h-4a1 1 0 0 1 -1 -1z"/><path d="M7 17l0 .01"/><path d="M14 4m0 1a1 1 0 0 1 1 -1h4a1 1 0 0 1 1 1v4a1 1 0 0 1 -1 1h-4a1 1 0 0 1 -1 -1z"/><path d="M7 7l0 .01"/><path d="M4 14m0 1a1 1 0 0 1 1 -1h4a1 1 0 0 1 1 1v4a1 1 0 0 1 -1 1h-4a1 1 0 0 1 -1 -1z"/><path d="M17 7l0 .01"/><path d="M14 14l3 0"/><path d="M20 14l0 .01"/><path d="M14 14l0 3"/><path d="M14 20l3 0"/><path d="M17 17l3 0"/><path d="M20 17l0 3"/></svg></span>
+  <span class="tool-card-title">QR코드 만들기</span>
+  <span class="tool-card-desc">주소나 글을 넣으면 QR코드를 바로 만들어 PNG 이미지로 저장할 수 있습니다. 회원가입 없이 무료이고, 기간 제한도 없으며 입력한 내용은 서버로 보내지 않습니다.</span>
+</a>
+<a class="tool-card" data-category="calc" href="/ko/pyeong/">
+  <span class="tool-card-icon"><svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M17 3l4 4l-14 14l-4 -4z"/><path d="M16 7l-1.5 -1.5"/><path d="M13 10l-1.5 -1.5"/><path d="M10 13l-1.5 -1.5"/><path d="M7 16l-1.5 -1.5"/></svg></span>
+  <span class="tool-card-title">평수 계산기</span>
+  <span class="tool-card-desc">평을 제곱미터로, 제곱미터를 평으로 바꿉니다. 1평은 약 3.3058㎡입니다. 아파트 전용면적 84㎡가 몇 평인지 바로 확인하세요.</span>
+</a>
+<a class="tool-card" data-category="text" href="/ko/char-count/">
+  <span class="tool-card-icon"><svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M17.5 15.5m-3.5 0a3.5 3.5 0 1 0 7 0a3.5 3.5 0 1 0 -7 0"/><path d="M3 19v-10.5a3.5 3.5 0 0 1 7 0v10.5"/><path d="M3 13h7"/><path d="M21 12v7"/></svg></span>
+  <span class="tool-card-title">글자수 세기</span>
+  <span class="tool-card-desc">붙여 넣으면 공백 포함·제외 글자수, 단어수, 줄 수, 바이트(한글 2바이트·UTF-8)를 바로 셉니다. 자기소개서 글자수 확인에 쓰세요.</span>
+</a></div>
+  </section>
+  <section class="faq">
+    <h2>자주 묻는 질문</h2>
+    <details><summary>사진이 서버로 올라가지 않나요?</summary><p>올라가지 않습니다. 사진은 내 브라우저 안에서만 열리고 다시 그려지며, 인터넷으로 전송되지 않습니다. 사진을 고른 뒤 인터넷 연결을 끊어도 그대로 동작합니다.</p></details>
+<details><summary>화질은 얼마로 하면 되나요?</summary><p>화면으로 볼 사진은 80%면 원본과 거의 차이가 없으면서 용량이 크게 줄어듭니다. 용량 제한이 아주 빡빡하면 60~70%로 낮추거나 긴 변 크기를 1280px로 줄여 보세요.</p></details>
+<details><summary>PNG나 투명한 배경도 되나요?</summary><p>PNG, JPG, WebP 등 브라우저가 열 수 있는 사진은 모두 넣을 수 있습니다. 저장은 JPG나 WebP로 하며, JPG로 저장하면 투명한 부분은 흰색이 됩니다. 투명 배경을 지키려면 WebP를 고르세요.</p></details>
+  </section>
+  <p class="updated">최종 수정일: 2026-11-30</p>
+</main>
+<footer class="site-footer">
+  <p>입력하신 값은 저장되거나 서버로 전송되지 않습니다. 광고 서비스는 쿠키를 사용할 수 있습니다.</p>
+  <p><a href="/ko/guides/">가이드</a> · <a href="/ko/about/">사이트 소개</a> · <a href="/ko/contact/">문의</a> · <a href="/ko/privacy/">개인정보처리방침</a></p>
+</footer>
+<script type="application/json" id="tool-labels">{"fileLabel":"사진 고르기","maxSideLabel":"긴 변 크기","maxSideOriginal":"원본 크기 유지","maxSide2560":"2560px (고화질)","maxSide1920":"1920px (보통, 추천)","maxSide1280":"1280px (블로그·메신저)","maxSide800":"800px (작게)","qualityLabel":"화질","quality90":"90% (용량 조금 줄임)","quality80":"80% (추천)","quality70":"70%","quality60":"60%","quality50":"50% (용량 많이 줄임)","formatLabel":"저장 형식","formatJpeg":"JPG (어디서나 열림)","formatWebp":"WebP (더 작음, 투명 배경 유지)","downloadLabel":"이미지 저장","newSizeLabel":"줄어든 용량","oldSizeLabel":"원본 용량","savedLabel":"줄어든 비율","savedFormat":"{percent}% 줄어듦","savedNone":"줄지 않음 (화질이나 크기를 낮춰 보세요)","dimensionsLabel":"가로 × 세로","emptyText":"사진을 고르면 결과가 나옵니다","previewAlt":"줄인 이미지 미리 보기","errorNotImage":"이미지 파일을 골라 주세요. 이 브라우저에서 열 수 없는 형식(HEIC 등)일 수도 있습니다.","errorFailed":"이미지를 처리하지 못했습니다. 사진이 너무 크면 긴 변 크기를 줄여서 다시 해 보세요."}</script>
+<script src="/assets/logic/tools.js?v=910c09b0"></script>
+<script src="/assets/common.js?v=910c09b0"></script>
+<script src="/assets/tools/image-compress.js?v=910c09b0" defer></script>
+</body>
+</html>

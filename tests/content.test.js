@@ -27,6 +27,12 @@ const SLUGS = [
   'brokerage-fee',
   'car-tax',
   'military-savings',
+  'ladder-game',
+  'roulette',
+  'special-characters',
+  'keyboard-convert',
+  'qr-code',
+  'image-compress',
 ];
 const LANGS = ['ko', 'en'];
 const REQUIRED_KEYS = ['slug', 'title', 'description', 'h1', 'intro', 'howTo', 'faq', 'labels'];
@@ -61,7 +67,7 @@ function load(lang, slug) {
   return JSON.parse(fs.readFileSync(path.join(ROOT, lang, `${slug}.json`), 'utf8'));
 }
 
-test('22개 도구마다 한국어와 영어 파일이 있다', () => {
+test('28개 도구마다 한국어와 영어 파일이 있다', () => {
   for (const lang of LANGS) {
     for (const slug of SLUGS) {
       assert.ok(fs.existsSync(path.join(ROOT, lang, `${slug}.json`)), `${lang}/${slug}.json`);

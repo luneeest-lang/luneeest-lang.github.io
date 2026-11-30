@@ -1,0 +1,142 @@
+<!doctype html>
+<html lang="ko">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="naver-site-verification" content="039452e4a2ed6ef92166e9a02eaa07735279ac95" />
+  <link rel="preconnect" href="https://cdn.jsdelivr.net" crossorigin>
+  <link rel="preload" as="style" href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/variable/pretendardvariable-dynamic-subset.min.css">
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/variable/pretendardvariable-dynamic-subset.min.css" media="print" onload="this.media='all'">
+  <noscript><link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/variable/pretendardvariable-dynamic-subset.min.css"></noscript>
+  <title>룰렛 돌리기 | 제비뽑기·랜덤 뽑기 (점심 메뉴 정하기)</title>
+  <meta name="description" content="항목을 넣고 돌리기를 누르면 룰렛이 돌아가 하나를 뽑습니다. 여러 개를 겹치지 않게 뽑는 제비뽑기도 됩니다. 점심 메뉴, 발표 순서, 당첨자 추첨에 쓰세요.">
+  <link rel="canonical" href="https://moatool.com/ko/roulette/">
+    <link rel="alternate" hreflang="ko" href="https://moatool.com/ko/roulette/">
+    <link rel="alternate" hreflang="en" href="https://moatool.com/en/roulette/">
+    <link rel="alternate" hreflang="x-default" href="https://moatool.com/ko/roulette/">
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="모아툴">
+  <meta property="og:title" content="룰렛 돌리기 | 제비뽑기·랜덤 뽑기 (점심 메뉴 정하기)">
+  <meta property="og:description" content="항목을 넣고 돌리기를 누르면 룰렛이 돌아가 하나를 뽑습니다. 여러 개를 겹치지 않게 뽑는 제비뽑기도 됩니다. 점심 메뉴, 발표 순서, 당첨자 추첨에 쓰세요.">
+  <meta property="og:url" content="https://moatool.com/ko/roulette/">
+  <meta property="og:image" content="https://moatool.com/assets/og-ko.png">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta property="og:locale" content="ko_KR">
+  <meta name="twitter:card" content="summary_large_image">
+  <script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"WebApplication","name":"룰렛 돌리기","description":"항목을 넣고 돌리기를 누르면 룰렛이 돌아가 하나를 뽑습니다. 여러 개를 겹치지 않게 뽑는 제비뽑기도 됩니다. 점심 메뉴, 발표 순서, 당첨자 추첨에 쓰세요.","url":"https://moatool.com/ko/roulette/","inLanguage":"ko","applicationCategory":"UtilitiesApplication","operatingSystem":"Any","browserRequirements":"Requires JavaScript","isAccessibleForFree":true,"offers":{"@type":"Offer","price":"0","priceCurrency":"KRW"},"dateModified":"2026-11-30","publisher":{"@id":"https://moatool.com/#organization"}},{"@type":"Organization","@id":"https://moatool.com/#organization","name":"모아툴","alternateName":["moatool","moatool.com"],"url":"https://moatool.com/","logo":"https://moatool.com/assets/apple-touch-icon.png"},{"@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"홈","item":"https://moatool.com/ko/"},{"@type":"ListItem","position":2,"name":"룰렛 돌리기","item":"https://moatool.com/ko/roulette/"}]}]}</script>
+  <link rel="stylesheet" href="/assets/style.css?v=910c09b0">
+  <link rel="icon" href="/assets/favicon.svg?v=910c09b0" type="image/svg+xml">
+  <link rel="icon" href="/favicon.ico" sizes="48x48">
+  <link rel="apple-touch-icon" href="/assets/apple-touch-icon.png?v=910c09b0">
+  <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-4375672351563367" crossorigin="anonymous"></script>
+</head>
+<body>
+<header class="site-header">
+  <a class="site-name" href="/ko/">모아툴</a>
+  <nav class="site-nav" aria-label="주 메뉴"><a href="/ko/">도구</a><a href="/ko/guides/">가이드</a><a href="/ko/about/">소개</a></nav>
+  <a class="lang-switch" href="/en/roulette/" hreflang="en" lang="en">English</a>
+</header>
+<main class="tool" data-category="text">
+  <h1>룰렛 돌리기</h1>
+  <form class="tool-form" id="tool-form">
+    <div class="input-card">
+    <p class="example-hint">예시 값이 미리 들어 있습니다. 내 값으로 바꾸면 결과가 바로 다시 계산됩니다.</p>
+    <div class="field">
+  <label for="items">항목 (한 줄에 하나)</label>
+  <textarea id="items" name="items" rows="6" data-example>김치찌개
+돈가스
+짜장면
+비빔밥
+쌀국수
+샌드위치</textarea>
+</div>
+<div class="field">
+  <label for="count">뽑을 개수</label>
+  <div class="field-row">
+    <input id="count" name="count" type="text" inputmode="numeric" value="1">
+    <span class="unit">개</span>
+  </div>
+</div>
+    
+    
+    <div class="tool-actions"><button type="button" class="action-btn action-primary" id="spin">돌리기</button></div>
+    </div>
+    <div class="results" aria-live="polite">
+      <div class="output output-primary">
+  <span class="output-label">당첨</span>
+  <output id="winner"></output>
+</div>
+<div class="output">
+  <span class="output-label">뽑힌 순서</span>
+  <output id="picks"></output>
+  <button type="button" class="copy-btn" data-copy="picks" data-label="결과 복사" data-copied="복사했습니다">결과 복사</button>
+</div>
+      
+      <div class="tool-widget" id="tool-widget"></div>
+    </div>
+    <p class="error" data-error="errorItems" role="alert" hidden>항목은 2개 이상 30개 이하로 넣어 주세요.</p>
+<p class="error" data-error="errorCount" role="alert" hidden>뽑을 개수는 1개 이상, 항목 수 이하로 넣어 주세요.</p>
+  </form>
+  
+  
+  
+  
+  
+  <div class="intro"><p>점심 메뉴를 못 고를 때, 발표 순서나 당첨자를 정할 때 쓰는 온라인 룰렛입니다. 항목을 한 줄에 하나씩 넣고 &#39;돌리기&#39;를 누르면 룰렛이 돌아가다가 멈춘 칸이 당첨입니다.</p>
+<p>뽑을 개수를 2개 이상으로 바꾸면 제비뽑기처럼 겹치지 않게 여러 개를 뽑습니다. 첫 번째로 뽑힌 항목에 룰렛이 멈추고, 뽑힌 순서대로 목록이 나오므로 순서 정하기에도 쓸 수 있습니다.</p></div>
+  <section class="howto">
+    <h2>사용 방법</h2>
+    <ol><li>항목 칸에 후보를 한 줄에 하나씩(또는 쉼표로 나눠) 넣습니다. 2개 이상 30개 이하입니다.</li><li>여러 개를 뽑으려면 뽑을 개수를 바꿉니다.</li><li>&#39;돌리기&#39;를 누르고 룰렛이 멈추면 결과를 확인합니다.</li></ol>
+  </section>
+  <section class="formula">
+    <h2>계산·처리 방식</h2>
+    <p>항목 수만큼 원을 똑같은 크기로 나눕니다. &#39;돌리기&#39;를 누르면 먼저 브라우저의 난수로 당첨 항목을 고르고, 룰렛이 몇 바퀴 돈 뒤 그 칸이 위쪽 화살표 아래에 오도록 멈춥니다.</p>
+<p>여러 개를 뽑을 때는 피셔-예이츠 섞기 방식을 씁니다. 아직 뽑히지 않은 항목 가운데 하나를 같은 확률로 고르고, 고른 항목은 후보에서 빼는 일을 뽑을 개수만큼 되풀이합니다. 그래서 같은 항목이 두 번 나오지 않고, 어떤 순서가 나올 확률도 모두 같습니다.</p>
+  </section>
+  <section class="example">
+    <h2>예시</h2>
+    <p>항목에 김치찌개, 돈가스, 짜장면, 비빔밥, 쌀국수, 샌드위치를 넣고 &#39;돌리기&#39;를 누르면 룰렛이 돌다가 한 칸에서 멈춥니다. 예를 들어 &#39;짜장면&#39;에서 멈추면 당첨 칸에 짜장면이 나옵니다.</p>
+<p>발표 순서를 정하려면 발표자 5명을 넣고 뽑을 개수를 5로 바꾸세요. 뽑힌 순서 칸에 &#39;1. 민수, 2. 지영, ...&#39;처럼 5명 전체의 순서가 나옵니다.</p>
+  </section>
+  <section class="notes">
+    <h2>알아 두세요</h2>
+    <ul><li>결과가 마음에 들지 않는다고 여러 번 돌리면 공정하지 않습니다. 몇 번 돌릴지 먼저 정하세요.</li><li>항목이 많으면 룰렛 칸의 글자를 짧게 줄여서 보여 줍니다. 전체 이름은 결과 칸에 나옵니다.</li><li>경품 추첨처럼 기록이 필요한 경우에는 결과 화면을 캡처해 두세요. 이 페이지는 결과를 저장하지 않습니다.</li></ul>
+  </section>
+  
+  <section class="related-tools">
+    <h2>함께 쓰면 좋은 도구</h2>
+    <div class="grid"><a class="tool-card" data-category="text" href="/ko/ladder-game/">
+  <span class="tool-card-icon"><svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M8 3v18"/><path d="M16 3v18"/><path d="M8 14h8"/><path d="M8 10h8"/><path d="M8 6h8"/><path d="M8 18h8"/></svg></span>
+  <span class="tool-card-title">사다리타기</span>
+  <span class="tool-card-desc">참가자와 결과를 넣으면 사다리를 바로 만들어 줍니다. 이름을 누르면 길을 따라 내려가며 결과를 보여 주고, 전체 결과도 한 번에 볼 수 있습니다.</span>
+</a>
+<a class="tool-card" data-category="calc" href="/ko/percent/">
+  <span class="tool-card-icon"><svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M17 17m-1 0a1 1 0 1 0 2 0a1 1 0 1 0 -2 0"/><path d="M7 7m-1 0a1 1 0 1 0 2 0a1 1 0 1 0 -2 0"/><path d="M6 18l12 -12"/></svg></span>
+  <span class="tool-card-title">퍼센트 계산기</span>
+  <span class="tool-card-desc">A의 B%, A는 B의 몇 %, A에서 B로 몇 % 증감했는지, A에서 B% 늘리거나 줄인 값을 바로 계산합니다. 할인율, 상승률 계산에 쓰세요.</span>
+</a>
+<a class="tool-card" data-category="calc" href="/ko/date-add/">
+  <span class="tool-card-icon"><svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M12.5 21h-6.5a2 2 0 0 1 -2 -2v-12a2 2 0 0 1 2 -2h12a2 2 0 0 1 2 2v5"/><path d="M16 3v4"/><path d="M8 3v4"/><path d="M4 11h16"/><path d="M16 19h6"/><path d="M19 16v6"/></svg></span>
+  <span class="tool-card-title">날짜 더하기 계산기</span>
+  <span class="tool-card-desc">오늘부터 100일 후, 1000일 전처럼 기준 날짜에서 며칠 후·며칠 전 날짜와 요일을 계산합니다. 100일, 1000일 기념일처럼 시작일을 1일로 세는 방식도 지원합니다.</span>
+</a></div>
+  </section>
+  <section class="faq">
+    <h2>자주 묻는 질문</h2>
+    <details><summary>모든 항목이 뽑힐 확률이 같나요?</summary><p>네. 칸 크기가 모두 같고, 브라우저의 난수로 항목을 하나씩 고르기 때문에 각 항목이 뽑힐 확률은 같습니다. 같은 항목을 두 번 넣으면 그 항목이 뽑힐 확률이 두 배가 됩니다.</p></details>
+<details><summary>여러 개를 뽑으면 같은 항목이 또 나올 수 있나요?</summary><p>아니요. 한 번 뽑힌 항목은 빼고 다음 것을 뽑으므로 겹치지 않습니다. 순서 정하기는 뽑을 개수를 항목 수와 같게 하면 됩니다.</p></details>
+<details><summary>입력한 항목이 저장되나요?</summary><p>아니요. 룰렛은 내 브라우저 안에서만 돌아가고, 항목은 어디에도 저장되거나 전송되지 않습니다.</p></details>
+  </section>
+  <p class="updated">최종 수정일: 2026-11-30</p>
+</main>
+<footer class="site-footer">
+  <p>입력하신 값은 저장되거나 서버로 전송되지 않습니다. 광고 서비스는 쿠키를 사용할 수 있습니다.</p>
+  <p><a href="/ko/guides/">가이드</a> · <a href="/ko/about/">사이트 소개</a> · <a href="/ko/contact/">문의</a> · <a href="/ko/privacy/">개인정보처리방침</a></p>
+</footer>
+<script type="application/json" id="tool-labels">{"itemsLabel":"항목 (한 줄에 하나)","itemsExample":"김치찌개\n돈가스\n짜장면\n비빔밥\n쌀국수\n샌드위치","countLabel":"뽑을 개수","unitCount":"개","spinLabel":"돌리기","winnerLabel":"당첨","picksLabel":"뽑힌 순서","readyText":"돌리기를 눌러 보세요","errorItems":"항목은 2개 이상 30개 이하로 넣어 주세요.","errorCount":"뽑을 개수는 1개 이상, 항목 수 이하로 넣어 주세요."}</script>
+<script src="/assets/logic/tools.js?v=910c09b0"></script>
+<script src="/assets/common.js?v=910c09b0"></script>
+<script src="/assets/tools/roulette.js?v=910c09b0" defer></script>
+</body>
+</html>

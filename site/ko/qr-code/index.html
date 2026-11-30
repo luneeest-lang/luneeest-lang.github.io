@@ -1,0 +1,137 @@
+<!doctype html>
+<html lang="ko">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="naver-site-verification" content="039452e4a2ed6ef92166e9a02eaa07735279ac95" />
+  <link rel="preconnect" href="https://cdn.jsdelivr.net" crossorigin>
+  <link rel="preload" as="style" href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/variable/pretendardvariable-dynamic-subset.min.css">
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/variable/pretendardvariable-dynamic-subset.min.css" media="print" onload="this.media='all'">
+  <noscript><link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/variable/pretendardvariable-dynamic-subset.min.css"></noscript>
+  <title>QR코드 만들기 | 무료 QR코드 생성기 (PNG 저장)</title>
+  <meta name="description" content="주소나 글을 넣으면 QR코드를 바로 만들어 PNG 이미지로 저장할 수 있습니다. 회원가입 없이 무료이고, 기간 제한도 없으며 입력한 내용은 서버로 보내지 않습니다.">
+  <link rel="canonical" href="https://moatool.com/ko/qr-code/">
+    <link rel="alternate" hreflang="ko" href="https://moatool.com/ko/qr-code/">
+    <link rel="alternate" hreflang="en" href="https://moatool.com/en/qr-code/">
+    <link rel="alternate" hreflang="x-default" href="https://moatool.com/ko/qr-code/">
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="모아툴">
+  <meta property="og:title" content="QR코드 만들기 | 무료 QR코드 생성기 (PNG 저장)">
+  <meta property="og:description" content="주소나 글을 넣으면 QR코드를 바로 만들어 PNG 이미지로 저장할 수 있습니다. 회원가입 없이 무료이고, 기간 제한도 없으며 입력한 내용은 서버로 보내지 않습니다.">
+  <meta property="og:url" content="https://moatool.com/ko/qr-code/">
+  <meta property="og:image" content="https://moatool.com/assets/og-ko.png">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta property="og:locale" content="ko_KR">
+  <meta name="twitter:card" content="summary_large_image">
+  <script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"WebApplication","name":"QR코드 만들기","description":"주소나 글을 넣으면 QR코드를 바로 만들어 PNG 이미지로 저장할 수 있습니다. 회원가입 없이 무료이고, 기간 제한도 없으며 입력한 내용은 서버로 보내지 않습니다.","url":"https://moatool.com/ko/qr-code/","inLanguage":"ko","applicationCategory":"UtilitiesApplication","operatingSystem":"Any","browserRequirements":"Requires JavaScript","isAccessibleForFree":true,"offers":{"@type":"Offer","price":"0","priceCurrency":"KRW"},"dateModified":"2026-11-30","publisher":{"@id":"https://moatool.com/#organization"}},{"@type":"Organization","@id":"https://moatool.com/#organization","name":"모아툴","alternateName":["moatool","moatool.com"],"url":"https://moatool.com/","logo":"https://moatool.com/assets/apple-touch-icon.png"},{"@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"홈","item":"https://moatool.com/ko/"},{"@type":"ListItem","position":2,"name":"QR코드 만들기","item":"https://moatool.com/ko/qr-code/"}]}]}</script>
+  <link rel="stylesheet" href="/assets/style.css?v=910c09b0">
+  <link rel="icon" href="/assets/favicon.svg?v=910c09b0" type="image/svg+xml">
+  <link rel="icon" href="/favicon.ico" sizes="48x48">
+  <link rel="apple-touch-icon" href="/assets/apple-touch-icon.png?v=910c09b0">
+  <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-4375672351563367" crossorigin="anonymous"></script>
+</head>
+<body>
+<header class="site-header">
+  <a class="site-name" href="/ko/">모아툴</a>
+  <nav class="site-nav" aria-label="주 메뉴"><a href="/ko/">도구</a><a href="/ko/guides/">가이드</a><a href="/ko/about/">소개</a></nav>
+  <a class="lang-switch" href="/en/qr-code/" hreflang="en" lang="en">English</a>
+</header>
+<main class="tool" data-category="text">
+  <h1>QR코드 만들기</h1>
+  <form class="tool-form" id="tool-form">
+    <div class="input-card">
+    <p class="example-hint">예시 값이 미리 들어 있습니다. 내 값으로 바꾸면 결과가 바로 다시 계산됩니다.</p>
+    <div class="field">
+  <label for="text">담을 주소나 글</label>
+  <textarea id="text" name="text" rows="3" data-example>https://moatool.com</textarea>
+</div>
+<div class="field">
+  <label for="size">이미지 크기</label>
+  <select id="size" name="size"><option value="256">작게 (256px, 화면용)</option><option value="512" selected>보통 (512px)</option><option value="1024">크게 (1024px, 인쇄용)</option></select>
+</div>
+    
+    
+    <div class="tool-actions"><button type="button" class="action-btn action-primary" id="download">PNG로 저장</button></div>
+    </div>
+    <div class="results" aria-live="polite">
+      <div class="output output-primary">
+  <span class="output-label">QR코드</span>
+  <output id="info"></output>
+</div>
+<div class="output">
+  <span class="output-label">담긴 용량</span>
+  <output id="bytes"></output>
+</div>
+      
+      <div class="tool-widget" id="tool-widget"></div>
+    </div>
+    <p class="error" data-error="errorEmpty" role="alert" hidden>QR코드에 담을 주소나 글을 입력해 주세요.</p>
+<p class="error" data-error="errorTooLong" role="alert" hidden>내용이 너무 깁니다. 영문 213자, 한글 약 71자 이하로 줄여 주세요.</p>
+  </form>
+  
+  
+  
+  
+  
+  <div class="intro"><p>가게 홍보물, 청첩장, 발표 자료, 명함에 넣을 QR코드를 무료로 만드는 생성기입니다. 웹사이트 주소나 짧은 글을 넣으면 QR코드가 바로 그려지고, &#39;PNG로 저장&#39;을 누르면 이미지 파일로 내려받습니다.</p>
+<p>여기서 만든 QR코드는 입력한 내용을 그대로 담는 &#39;정적 QR코드&#39;입니다. 중간에 다른 회사의 주소를 거치지 않으므로 기간이 지나도 멈추지 않고, 스캔 횟수 제한도 없습니다. QR코드는 내 브라우저 안에서 만들어지며 입력한 내용은 어디에도 전송되지 않습니다.</p></div>
+  <section class="howto">
+    <h2>사용 방법</h2>
+    <ol><li>QR코드에 담을 주소나 글을 입력합니다.</li><li>이미지 크기를 고릅니다. 인쇄용이면 큰 크기를 고르세요.</li><li>휴대폰 카메라로 화면의 QR코드를 비춰 잘 열리는지 확인한 뒤 &#39;PNG로 저장&#39;을 누릅니다.</li></ol>
+  </section>
+  <section class="formula">
+    <h2>계산·처리 방식</h2>
+    <p>QR코드 국제 표준(ISO/IEC 18004)에 따라 만듭니다. 입력한 글을 UTF-8 바이트로 바꾼 뒤, 그 길이가 들어가는 가장 작은 버전(크기)을 고릅니다. 버전 1은 21×21칸이고, 버전이 하나 오를 때마다 가로세로 4칸씩 커집니다.</p>
+<p>오류 정정 수준은 M(약 15%)을 씁니다. QR코드 일부가 더럽혀지거나 가려져도 15% 정도까지는 읽을 수 있다는 뜻입니다. 이를 위해 리드-솔로몬 오류 정정 코드를 덧붙이고, 8가지 무늬(마스크) 가운데 카메라가 가장 읽기 쉬운 것을 골라 덮습니다.</p>
+  </section>
+  <section class="example">
+    <h2>예시</h2>
+    <p>&#39;https://moatool.com&#39;(19자)을 넣으면 버전 2, 25×25칸 QR코드가 만들어집니다. 휴대폰 카메라로 비추면 모아툴 첫 화면 주소가 뜹니다.</p>
+<p>가게 전단지에 넣을 QR코드라면 &#39;크게 (1024px)&#39;로 저장하세요. 인쇄 크기는 가로세로 2cm 이상을 권합니다. 너무 작게 인쇄하면 오래된 휴대폰 카메라로는 읽기 어렵습니다.</p>
+  </section>
+  <section class="notes">
+    <h2>알아 두세요</h2>
+    <ul><li>QR코드 주변의 흰 여백(콰이어트 존)을 자르지 마세요. 여백이 없으면 잘 읽히지 않습니다.</li><li>색을 바꾸거나 가운데에 로고를 넣으면 읽히지 않을 수 있습니다. 이 도구는 가장 잘 읽히는 검은색과 흰색으로 만듭니다.</li><li>인쇄하기 전에 서로 다른 휴대폰 두세 대로 스캔해서 바른 주소가 열리는지 꼭 확인하세요.</li></ul>
+  </section>
+  
+  <section class="related-tools">
+    <h2>함께 쓰면 좋은 도구</h2>
+    <div class="grid"><a class="tool-card" data-category="text" href="/ko/image-compress/">
+  <span class="tool-card-icon"><svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M15 8h.01"/><path d="M12.5 21h-6.5a3 3 0 0 1 -3 -3v-12a3 3 0 0 1 3 -3h12a3 3 0 0 1 3 3v6.5"/><path d="M3 16l5 -5c.928 -.893 2.072 -.893 3 0l4 4"/><path d="M14 14l1 -1c.653 -.629 1.413 -.815 2.13 -.559"/><path d="M19 16v6"/><path d="M22 19l-3 3l-3 -3"/></svg></span>
+  <span class="tool-card-title">이미지 용량 줄이기</span>
+  <span class="tool-card-desc">사진을 고르면 크기와 화질을 조절해 용량을 줄여 줍니다. 사진은 서버로 올라가지 않고 내 휴대폰이나 PC 안에서만 처리됩니다. JPG, WebP로 저장할 수 있습니다.</span>
+</a>
+<a class="tool-card" data-category="text" href="/ko/char-count/">
+  <span class="tool-card-icon"><svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M17.5 15.5m-3.5 0a3.5 3.5 0 1 0 7 0a3.5 3.5 0 1 0 -7 0"/><path d="M3 19v-10.5a3.5 3.5 0 0 1 7 0v10.5"/><path d="M3 13h7"/><path d="M21 12v7"/></svg></span>
+  <span class="tool-card-title">글자수 세기</span>
+  <span class="tool-card-desc">붙여 넣으면 공백 포함·제외 글자수, 단어수, 줄 수, 바이트(한글 2바이트·UTF-8)를 바로 셉니다. 자기소개서 글자수 확인에 쓰세요.</span>
+</a>
+<a class="tool-card" data-category="text" href="/ko/ladder-game/">
+  <span class="tool-card-icon"><svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M8 3v18"/><path d="M16 3v18"/><path d="M8 14h8"/><path d="M8 10h8"/><path d="M8 6h8"/><path d="M8 18h8"/></svg></span>
+  <span class="tool-card-title">사다리타기</span>
+  <span class="tool-card-desc">참가자와 결과를 넣으면 사다리를 바로 만들어 줍니다. 이름을 누르면 길을 따라 내려가며 결과를 보여 주고, 전체 결과도 한 번에 볼 수 있습니다.</span>
+</a></div>
+  </section>
+  <section class="faq">
+    <h2>자주 묻는 질문</h2>
+    <details><summary>만든 QR코드에 유효 기간이 있나요?</summary><p>없습니다. 입력한 주소가 QR코드 안에 그대로 들어가므로, 그 주소가 살아 있는 동안 계속 쓸 수 있습니다. 대신 나중에 주소를 바꾸려면 QR코드를 새로 만들어야 합니다.</p></details>
+<details><summary>얼마나 긴 내용까지 넣을 수 있나요?</summary><p>영문·숫자 기준 213자, 한글 기준 약 71자까지입니다. 한글은 한 글자가 3바이트라 더 적게 들어갑니다. 내용이 짧을수록 QR코드의 점이 커져서 작게 인쇄해도 잘 읽힙니다.</p></details>
+<details><summary>상업용 인쇄물에 써도 되나요?</summary><p>네. 이 페이지에서 만든 QR코드 이미지는 자유롭게 쓸 수 있습니다. 인쇄하기 전에는 여러 휴대폰으로 실제로 스캔해 보세요. &#39;QR Code&#39;는 덴소 웨이브의 등록 상표입니다.</p></details>
+  </section>
+  <section class="sources">
+    <h2>참고 자료</h2>
+    <ul><li><a href="https://www.iso.org/standard/83389.html" target="_blank" rel="noopener noreferrer">ISO/IEC 18004:2024 QR Code bar code symbology specification</a></li><li><a href="https://www.qrcode.com/ko/" target="_blank" rel="noopener noreferrer">덴소 웨이브 QR코드 공식 사이트 (QRcode.com)</a></li></ul>
+  </section>
+  <p class="updated">최종 수정일: 2026-11-30</p>
+</main>
+<footer class="site-footer">
+  <p>입력하신 값은 저장되거나 서버로 전송되지 않습니다. 광고 서비스는 쿠키를 사용할 수 있습니다.</p>
+  <p><a href="/ko/guides/">가이드</a> · <a href="/ko/about/">사이트 소개</a> · <a href="/ko/contact/">문의</a> · <a href="/ko/privacy/">개인정보처리방침</a></p>
+</footer>
+<script type="application/json" id="tool-labels">{"inputLabel":"담을 주소나 글","sizeLabel":"이미지 크기","sizeSmall":"작게 (256px, 화면용)","sizeMedium":"보통 (512px)","sizeLarge":"크게 (1024px, 인쇄용)","downloadLabel":"PNG로 저장","infoLabel":"QR코드","infoFormat":"버전 {version} · {size}×{size}칸","bytesLabel":"담긴 용량","bytesFormat":"{bytes} / {max}바이트","qrAlt":"만든 QR코드","fileName":"qrcode","errorEmpty":"QR코드에 담을 주소나 글을 입력해 주세요.","errorTooLong":"내용이 너무 깁니다. 영문 213자, 한글 약 71자 이하로 줄여 주세요."}</script>
+<script src="/assets/logic/qr.js?v=910c09b0"></script>
+<script src="/assets/common.js?v=910c09b0"></script>
+<script src="/assets/tools/qr-code.js?v=910c09b0" defer></script>
+</body>
+</html>

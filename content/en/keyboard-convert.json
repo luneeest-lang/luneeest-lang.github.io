@@ -1,0 +1,46 @@
+{
+  "slug": "keyboard-convert",
+  "title": "Korean Keyboard Converter | English Keys to Hangul",
+  "description": "Turn text typed in the wrong input mode, such as 'dkssud', into Hangul ('안녕'), or turn Hangul typed by mistake back into English keys.",
+  "h1": "Korean keyboard converter",
+  "intro": "On a Korean keyboard the same keys type English letters or Hangul, depending on the input mode. Forget to switch, and '안녕하세요' comes out as 'dkssudgktpdy'. This converter fixes that without retyping.\n\nIt also works the other way: if you typed an English address or username in Korean mode and got 'ㅡㅐㅁ새ㅐㅣ', convert it back to 'moatool'. Auto mode converts to English keys when the text contains Hangul, and to Hangul otherwise. It is also handy for learners who want to see which keys spell a Korean word.",
+  "howTo": [
+    "Paste the mistyped text into the input box.",
+    "Leave the direction on auto, or pick a direction.",
+    "Copy the converted text with the copy button."
+  ],
+  "faq": [
+    {
+      "q": "Which keyboard layout does it use?",
+      "a": "The standard Korean 2-set layout (dubeolsik), the one used on almost every keyboard in Korea. Text typed with other layouts will not convert correctly."
+    },
+    {
+      "q": "How are capital letters handled?",
+      "a": "Q, W, E, R, T, O and P are treated as shifted keys and become ㅃ, ㅉ, ㄸ, ㄲ, ㅆ, ㅒ and ㅖ. Other capitals become the same letter as lowercase, so text typed with Caps Lock on usually converts correctly."
+    },
+    {
+      "q": "Is it safe to paste a password?",
+      "a": "Conversion happens in your browser and nothing is sent or stored. On a shared computer, still clear the box afterwards."
+    }
+  ],
+  "labels": {
+    "inputLabel": "Mistyped text",
+    "inputExample": "dkssudgktpdy. qksrkqtmqslek!",
+    "modeLabel": "Direction",
+    "modeAuto": "Auto (Hangul becomes English keys)",
+    "modeToKo": "English keys → Hangul (dkssud → 안녕)",
+    "modeToEn": "Hangul → English keys (안녕 → dkssud)",
+    "outputLabel": "Converted text",
+    "directionLabel": "Direction used",
+    "directionToKo": "English keys → Hangul",
+    "directionToEn": "Hangul → English keys"
+  },
+  "formula": "Each English letter is mapped to the Hangul letter on the same key of the 2-set layout: r is ㄱ, k is ㅏ, s is ㄴ, and so on. The letters are then combined into syllables with the same rules your keyboard uses.\n\nA vowel after a consonant starts a syllable, and a consonant after a vowel becomes the final consonant. If another vowel follows, that final consonant moves to start the next syllable. Double vowels such as ㅗ + ㅏ = ㅘ and double finals such as ㄹ + ㄱ = ㄺ are combined as the keyboard does. For the other direction, syllables are split into letters and each letter is mapped back to its key.",
+  "example": "'dkssudgktpdy' maps to ㅇ ㅏ ㄴ ㄴ ㅕ ㅇ ... and becomes '안녕하세요' (hello). In 'ghkdlxld', ㅗ and ㅏ join into ㅘ, giving '화이팅' (fighting).\n\nIn the other direction, 'ㅡㅐㅁ새ㅐㅣ' typed by mistake converts back to 'moatool'.",
+  "notes": [
+    "Numbers, spaces and punctuation are left as they are.",
+    "If real English words are mixed in, they are converted too. Paste only the part you want to change.",
+    "Archaic Hangul letters that are not on the keyboard are not converted."
+  ],
+  "updated": "2026-11-30"
+}

@@ -40,6 +40,12 @@ const SLUGS = [
   'brokerage-fee',
   'car-tax',
   'military-savings',
+  'ladder-game',
+  'roulette',
+  'special-characters',
+  'keyboard-convert',
+  'qr-code',
+  'image-compress',
 ];
 const LANGS = ['ko', 'en'];
 const GUIDE_SLUGS = {

@@ -1,0 +1,47 @@
+{
+  "slug": "ladder-game",
+  "title": "Ladder Game Online | Random Ladder Draw (up to 12)",
+  "description": "Enter players and outcomes to build a random ladder (Korean sadari game). Tap a name to trace its path, or reveal every result at once.",
+  "h1": "Ladder game",
+  "intro": "The ladder game, called sadaritagi in Korea, is a fair way to decide who buys coffee, who cleans up, or who gets which prize. Enter one player per line and the same number of outcomes, and a random ladder is drawn for you.\n\nTap a name at the top to see that player's path traced in color down to an outcome. Use 'Reveal all results' to list everyone at once, or 'New ladder' to redraw the rungs. It works for 2 to 12 players.",
+  "howTo": [
+    "Enter player names, one per line or separated by commas.",
+    "Enter the outcomes, with as many outcomes as players.",
+    "Tap a name on the ladder, or press 'Reveal all results'."
+  ],
+  "faq": [
+    {
+      "q": "Is the result really random?",
+      "a": "Yes. The rung positions come from your browser's random number generator, so nobody can predict the outcome. Every pair of neighboring lines gets at least one rung."
+    },
+    {
+      "q": "Why must outcomes match the number of players?",
+      "a": "Each player ends at exactly one outcome, so the counts have to be equal. If most people should get nothing, repeat 'Pass' on several lines."
+    },
+    {
+      "q": "Are the names saved or sent anywhere?",
+      "a": "No. The ladder is built in your browser and the names are never stored or sent."
+    }
+  ],
+  "labels": {
+    "namesLabel": "Players (one per line)",
+    "prizesLabel": "Outcomes (same number as players)",
+    "namesExample": "Alex\nJamie\nSam\nTaylor",
+    "prizesExample": "Buys coffee\nPass\nPass\nCleans up",
+    "revealAllLabel": "Reveal all results",
+    "reshuffleLabel": "New ladder",
+    "pickedLabel": "Selected player's result",
+    "allLabel": "All results",
+    "pickHint": "Tap a name on the ladder",
+    "errorPlayers": "Enter between 2 and 12 players.",
+    "errorCount": "Enter the same number of outcomes as players."
+  },
+  "formula": "One vertical line is drawn per player, and rungs are placed at random across ten levels. Two rungs never touch at the same level, because a player could not tell which way to go, and every pair of neighboring lines gets at least one rung.\n\nEach player walks down from the top and crosses over whenever a rung appears. Because of this rule no two players can land on the same outcome, so everyone receives exactly one.",
+  "example": "With Alex, Jamie, Sam and Taylor as players and Buys coffee, Pass, Pass, Cleans up as outcomes, you get a ladder with four lines. Tap Alex to see the path drawn in blue and a result such as 'Alex → Pass'.\n\nTo play another round with the same people, press 'New ladder'. The rungs are redrawn, so the results change.",
+  "notes": [
+    "Redrawing until you like the result is not fair. Agree on the number of rounds before you start.",
+    "Long names are shortened on the drawing. The full names appear in the result list.",
+    "Use it for light group decisions rather than draws involving money."
+  ],
+  "updated": "2026-11-30"
+}

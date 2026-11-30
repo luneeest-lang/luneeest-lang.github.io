@@ -1,0 +1,63 @@
+{
+  "slug": "image-compress",
+  "title": "Compress Image Size | Private, No Upload",
+  "description": "Pick a photo and reduce its file size by resizing and lowering quality. The photo never leaves your phone or computer. Save as JPG or WebP.",
+  "h1": "Compress image size",
+  "intro": "Use this when a photo is too large for a form, a job application, a marketplace listing or a blog. Pick a photo, choose a size and quality, and see the new file size and dimensions right away.\n\nMost online compressors upload your photo to a server. This one does not: the photo is redrawn inside your browser and saved from there, so it is safe to use with personal photos or scans of ID documents.",
+  "howTo": [
+    "Press 'Choose a photo' and select an image.",
+    "Choose the long side size and the quality. 1920px at 80% suits most uses.",
+    "Check the new file size and press 'Save image'."
+  ],
+  "faq": [
+    {
+      "q": "Is my photo uploaded?",
+      "a": "No. The photo is opened and redrawn inside your browser and is never sent over the internet. It still works if you go offline after choosing the photo."
+    },
+    {
+      "q": "What quality should I pick?",
+      "a": "80% looks almost the same as the original on screen while cutting the size a lot. For strict limits, try 60 to 70% or a long side of 1280px."
+    },
+    {
+      "q": "Can I use PNG files or transparent backgrounds?",
+      "a": "Any image your browser can open works, including PNG, JPG and WebP. The result is saved as JPG or WebP. JPG turns transparent areas white, so choose WebP to keep transparency."
+    }
+  ],
+  "labels": {
+    "fileLabel": "Choose a photo",
+    "maxSideLabel": "Long side",
+    "maxSideOriginal": "Keep original size",
+    "maxSide2560": "2560px (high quality)",
+    "maxSide1920": "1920px (recommended)",
+    "maxSide1280": "1280px (blogs, chat)",
+    "maxSide800": "800px (small)",
+    "qualityLabel": "Quality",
+    "quality90": "90% (slightly smaller)",
+    "quality80": "80% (recommended)",
+    "quality70": "70%",
+    "quality60": "60%",
+    "quality50": "50% (much smaller)",
+    "formatLabel": "Format",
+    "formatJpeg": "JPG (opens everywhere)",
+    "formatWebp": "WebP (smaller, keeps transparency)",
+    "downloadLabel": "Save image",
+    "newSizeLabel": "New file size",
+    "oldSizeLabel": "Original size",
+    "savedLabel": "Reduced by",
+    "savedFormat": "{percent}% smaller",
+    "savedNone": "Not smaller (lower the quality or size)",
+    "dimensionsLabel": "Width × height",
+    "emptyText": "Choose a photo to see the result",
+    "previewAlt": "Preview of the compressed image",
+    "errorNotImage": "Choose an image file. Your browser may not open this format (for example HEIC).",
+    "errorFailed": "The image could not be processed. For very large photos, choose a smaller long side and try again."
+  },
+  "formula": "The photo is opened in your browser. If its long side is larger than the size you chose, it is scaled down with the same aspect ratio: a 4000×3000 photo at 1920px becomes 1920×1440. The scaled image is drawn on a canvas, the browser's built-in drawing surface, and saved as JPG or WebP at the chosen quality.\n\nFile size grows roughly with width × height, so halving the long side cuts the size to about a quarter. Lower quality removes fine detail that is hard to notice, shrinking the file further.",
+  "example": "A 4032×3024 phone photo of 3.2 MB saved at 1920px, 80% quality, JPG becomes 1920×1440 and roughly 400 to 600 KB, more than 80% smaller.\n\nThat is enough for most forms that ask for 'under 1 MB'. If it is still too large, try 1280px at 70%.",
+  "notes": [
+    "iPhone HEIC photos may not open in some browsers. Export them as JPG from the Photos app first.",
+    "Saving again removes metadata such as location and camera details, which is good for privacy.",
+    "Photos that are already heavily compressed may not get smaller, or may even grow. Use the original in that case."
+  ],
+  "updated": "2026-11-30"
+}

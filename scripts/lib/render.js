@@ -1,5 +1,6 @@
 const { TOOL_FORMS, CALC_SLUGS, TEXT_SLUGS, HOME_GROUPS, POPULAR } = require('./forms');
 const { TOOL_ICONS, icon } = require('./icons');
+const { CHAR_GROUPS } = require('./charsets');
 const { takeHomePay } = require('../../src/logic/salary');
 const { dischargeDate, koreanAge } = require('../../src/logic/date');
 const { severancePeriod, severancePay, unemploymentBenefit, weeklyHolidayPay, parentalLeavePay } = require('../../src/logic/finance');
@@ -32,6 +33,12 @@ const LOGIC_FILE = {
   'car-tax': 'living',
   'military-savings': 'living',
   'dedupe-lines': 'text',
+  'special-characters': 'text',
+  'keyboard-convert': 'text',
+  'ladder-game': 'tools',
+  roulette: 'tools',
+  'image-compress': 'tools',
+  'qr-code': 'qr',
 };
 
 let assetVersion = 'dev';
@@ -214,9 +221,17 @@ function renderField(field, labels) {
 </div>`;
   }
   if (field.type === 'textarea') {
+    // Example text can differ by language (valueKey), so it is read from the page labels.
+    const value = field.valueKey ? labels[field.valueKey] : field.value || '';
     return `<div class="field">
   <label for="${field.id}">${label}</label>
-  <textarea id="${field.id}" name="${field.id}" rows="8"></textarea>
+  <textarea id="${field.id}" name="${field.id}" rows="${field.rows || 8}"${field.example ? ' data-example' : ''}>${escapeHtml(value)}</textarea>
+</div>`;
+  }
+  if (field.type === 'file') {
+    return `<div class="field field-file">
+  <label for="${field.id}">${label}</label>
+  <input id="${field.id}" name="${field.id}" type="file" accept="${escapeHtml(field.accept)}">
 </div>`;
   }
   const unit = field.unitKey ? `<span class="unit">${escapeHtml(labels[field.unitKey])}</span>` : '';
@@ -240,6 +255,21 @@ function renderOutput(output, labels, ui) {
   <span class="output-label">${escapeHtml(labels[output.labelKey])}</span>
   <output id="${output.id}"></output>${copy}
 </div>`;
+}
+
+function renderActions(actions, labels) {
+  if (!actions || !actions.length) return '';
+  const buttons = actions
+    .map((action) => `<button type="button" class="action-btn${action.primary ? ' action-primary' : ''}" id="${action.id}">${escapeHtml(labels[action.labelKey])}</button>`)
+    .join('');
+  return `<div class="tool-actions">${buttons}</div>`;
+}
+
+function renderCharGrid(labels) {
+  return CHAR_GROUPS.map(([key, chars]) => `<section class="char-group">
+      <h2>${escapeHtml(labels[`charGroup_${key}`])}</h2>
+      <div class="char-grid">${chars.map((char) => `<button type="button" class="char-btn${[...char].length > 2 ? ' char-wide' : ''}" data-char="${escapeHtml(char)}">${escapeHtml(char)}</button>`).join('')}</div>
+    </section>`).join('\n    ');
 }
 
 function renderErrors(keys, labels) {
@@ -445,11 +475,14 @@ ${header({ lang, ui, alternates: alternates.paths })}
     <div class="input-card">
     ${exampleHint}
     ${inputs}
+    ${form.charGrid ? renderCharGrid(labels) : ''}
     ${form.presets ? renderPresets(form.presets, labels) : ''}
+    ${renderActions(form.actions, labels)}
     </div>
     <div class="results" aria-live="polite">
       ${outputs}
       ${form.deductionBars ? '<div class="deduction-bars" id="deduction-bars" hidden></div>' : ''}
+      ${form.widget ? '<div class="tool-widget" id="tool-widget"></div>' : ''}
     </div>
     ${renderErrors(form.errorKeys, labels)}
   </form>

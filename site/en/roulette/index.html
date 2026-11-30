@@ -1,0 +1,142 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="naver-site-verification" content="039452e4a2ed6ef92166e9a02eaa07735279ac95" />
+  <link rel="preconnect" href="https://cdn.jsdelivr.net" crossorigin>
+  <link rel="preload" as="style" href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/variable/pretendardvariable-dynamic-subset.min.css">
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/variable/pretendardvariable-dynamic-subset.min.css" media="print" onload="this.media='all'">
+  <noscript><link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/variable/pretendardvariable-dynamic-subset.min.css"></noscript>
+  <title>Spin the Wheel | Random Picker and Name Draw</title>
+  <meta name="description" content="Add options and spin the wheel to pick one at random, or draw several without repeats. Good for lunch choices, presentation order and giveaways.">
+  <link rel="canonical" href="https://moatool.com/en/roulette/">
+    <link rel="alternate" hreflang="ko" href="https://moatool.com/ko/roulette/">
+    <link rel="alternate" hreflang="en" href="https://moatool.com/en/roulette/">
+    <link rel="alternate" hreflang="x-default" href="https://moatool.com/ko/roulette/">
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="moatool">
+  <meta property="og:title" content="Spin the Wheel | Random Picker and Name Draw">
+  <meta property="og:description" content="Add options and spin the wheel to pick one at random, or draw several without repeats. Good for lunch choices, presentation order and giveaways.">
+  <meta property="og:url" content="https://moatool.com/en/roulette/">
+  <meta property="og:image" content="https://moatool.com/assets/og-en.png">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta property="og:locale" content="en_US">
+  <meta name="twitter:card" content="summary_large_image">
+  <script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"WebApplication","name":"Spin the wheel","description":"Add options and spin the wheel to pick one at random, or draw several without repeats. Good for lunch choices, presentation order and giveaways.","url":"https://moatool.com/en/roulette/","inLanguage":"en","applicationCategory":"UtilitiesApplication","operatingSystem":"Any","browserRequirements":"Requires JavaScript","isAccessibleForFree":true,"offers":{"@type":"Offer","price":"0","priceCurrency":"KRW"},"dateModified":"2026-11-30","publisher":{"@id":"https://moatool.com/#organization"}},{"@type":"Organization","@id":"https://moatool.com/#organization","name":"모아툴","alternateName":["moatool","moatool.com"],"url":"https://moatool.com/","logo":"https://moatool.com/assets/apple-touch-icon.png"},{"@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Home","item":"https://moatool.com/en/"},{"@type":"ListItem","position":2,"name":"Spin the wheel","item":"https://moatool.com/en/roulette/"}]}]}</script>
+  <link rel="stylesheet" href="/assets/style.css?v=910c09b0">
+  <link rel="icon" href="/assets/favicon.svg?v=910c09b0" type="image/svg+xml">
+  <link rel="icon" href="/favicon.ico" sizes="48x48">
+  <link rel="apple-touch-icon" href="/assets/apple-touch-icon.png?v=910c09b0">
+  <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-4375672351563367" crossorigin="anonymous"></script>
+</head>
+<body>
+<header class="site-header">
+  <a class="site-name" href="/en/">moatool</a>
+  <nav class="site-nav" aria-label="Main menu"><a href="/en/">Tools</a><a href="/en/guides/">Guides</a><a href="/en/about/">About</a></nav>
+  <a class="lang-switch" href="/ko/roulette/" hreflang="ko" lang="ko">한국어</a>
+</header>
+<main class="tool" data-category="text">
+  <h1>Spin the wheel</h1>
+  <form class="tool-form" id="tool-form">
+    <div class="input-card">
+    <p class="example-hint">Example values are filled in. Replace them with your own and the result updates right away.</p>
+    <div class="field">
+  <label for="items">Options (one per line)</label>
+  <textarea id="items" name="items" rows="6" data-example>Pizza
+Sushi
+Tacos
+Bibimbap
+Pho
+Sandwich</textarea>
+</div>
+<div class="field">
+  <label for="count">Number to pick</label>
+  <div class="field-row">
+    <input id="count" name="count" type="text" inputmode="numeric" value="1">
+    <span class="unit"></span>
+  </div>
+</div>
+    
+    
+    <div class="tool-actions"><button type="button" class="action-btn action-primary" id="spin">Spin</button></div>
+    </div>
+    <div class="results" aria-live="polite">
+      <div class="output output-primary">
+  <span class="output-label">Winner</span>
+  <output id="winner"></output>
+</div>
+<div class="output">
+  <span class="output-label">Order picked</span>
+  <output id="picks"></output>
+  <button type="button" class="copy-btn" data-copy="picks" data-label="Copy result" data-copied="Copied">Copy result</button>
+</div>
+      
+      <div class="tool-widget" id="tool-widget"></div>
+    </div>
+    <p class="error" data-error="errorItems" role="alert" hidden>Enter between 2 and 30 options.</p>
+<p class="error" data-error="errorCount" role="alert" hidden>Pick at least 1 and no more than the number of options.</p>
+  </form>
+  
+  
+  
+  
+  
+  <div class="intro"><p>A free online wheel for when you cannot decide on lunch or need to pick a presenter or a winner. Enter one option per line, press &#39;Spin&#39;, and the slice the wheel stops on wins.</p>
+<p>Set the number to pick to 2 or more and it works like drawing names from a hat: options are picked without repeats, in order. The wheel stops on the first pick, and the full order is listed, so you can also use it to set a running order.</p></div>
+  <section class="howto">
+    <h2>How to use</h2>
+    <ol><li>Enter options one per line, or separated by commas. Use 2 to 30 options.</li><li>Change the number to pick if you need more than one.</li><li>Press &#39;Spin&#39; and read the result when the wheel stops.</li></ol>
+  </section>
+  <section class="formula">
+    <h2>How it works</h2>
+    <p>The wheel is split into equal slices, one per option. When you press &#39;Spin&#39;, the winner is chosen first with your browser&#39;s random number generator, and the wheel turns a few times before stopping with that slice under the pointer at the top.</p>
+<p>For several picks the tool uses a Fisher-Yates shuffle: it picks one of the remaining options with equal probability, removes it, and repeats. No option appears twice and every order is equally likely.</p>
+  </section>
+  <section class="example">
+    <h2>Example</h2>
+    <p>Enter Pizza, Sushi, Tacos, Bibimbap, Pho and Sandwich, then press &#39;Spin&#39;. The wheel stops on one slice, for example Tacos, and the winner box shows Tacos.</p>
+<p>To set a presentation order for five people, enter their names and set the number to pick to 5. The order box lists all five, such as &#39;1. Sam, 2. Taylor, ...&#39;.</p>
+  </section>
+  <section class="notes">
+    <h2>Good to know</h2>
+    <ul><li>Spinning again until you like the result is not fair. Agree on the number of spins first.</li><li>With many options the slice labels are shortened. The full name appears in the result.</li><li>For giveaways that need a record, take a screenshot. This page does not keep results.</li></ul>
+  </section>
+  
+  <section class="related-tools">
+    <h2>Related tools</h2>
+    <div class="grid"><a class="tool-card" data-category="text" href="/en/ladder-game/">
+  <span class="tool-card-icon"><svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M8 3v18"/><path d="M16 3v18"/><path d="M8 14h8"/><path d="M8 10h8"/><path d="M8 6h8"/><path d="M8 18h8"/></svg></span>
+  <span class="tool-card-title">Ladder game</span>
+  <span class="tool-card-desc">Enter players and outcomes to build a random ladder (Korean sadari game). Tap a name to trace its path, or reveal every result at once.</span>
+</a>
+<a class="tool-card" data-category="calc" href="/en/percent/">
+  <span class="tool-card-icon"><svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M17 17m-1 0a1 1 0 1 0 2 0a1 1 0 1 0 -2 0"/><path d="M7 7m-1 0a1 1 0 1 0 2 0a1 1 0 1 0 -2 0"/><path d="M6 18l12 -12"/></svg></span>
+  <span class="tool-card-title">Percentage calculator</span>
+  <span class="tool-card-desc">Four percentage calculations in one place: B% of A, what percent A is of B, percent change from A to B, and A increased or decreased by B%.</span>
+</a>
+<a class="tool-card" data-category="calc" href="/en/date-add/">
+  <span class="tool-card-icon"><svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M12.5 21h-6.5a2 2 0 0 1 -2 -2v-12a2 2 0 0 1 2 -2h12a2 2 0 0 1 2 2v5"/><path d="M16 3v4"/><path d="M8 3v4"/><path d="M4 11h16"/><path d="M16 19h6"/><path d="M19 16v6"/></svg></span>
+  <span class="tool-card-title">Add days to a date</span>
+  <span class="tool-card-desc">Find the date and weekday N days from today or any date, or N days ago. See 100 to 1,000 days before and after at a glance, with anniversary counting.</span>
+</a></div>
+  </section>
+  <section class="faq">
+    <h2>Frequently asked questions</h2>
+    <details><summary>Does every option have the same chance?</summary><p>Yes. All slices are the same size and each pick uses your browser&#39;s random number generator, so every option is equally likely. Entering an option twice doubles its chance.</p></details>
+<details><summary>Can the same option come up twice when picking several?</summary><p>No. An option that has been picked is removed before the next pick. To shuffle a whole list, set the number to pick to the number of options.</p></details>
+<details><summary>Are my options saved?</summary><p>No. The wheel runs in your browser and nothing is stored or sent.</p></details>
+  </section>
+  <p class="updated">Last updated: 2026-11-30</p>
+</main>
+<footer class="site-footer">
+  <p>Values you enter are never stored or sent to a server. Advertising partners may use cookies.</p>
+  <p><a href="/en/guides/">Guides</a> · <a href="/en/about/">About this site</a> · <a href="/en/contact/">Contact</a> · <a href="/en/privacy/">Privacy policy</a></p>
+</footer>
+<script type="application/json" id="tool-labels">{"itemsLabel":"Options (one per line)","itemsExample":"Pizza\nSushi\nTacos\nBibimbap\nPho\nSandwich","countLabel":"Number to pick","unitCount":"","spinLabel":"Spin","winnerLabel":"Winner","picksLabel":"Order picked","readyText":"Press Spin","errorItems":"Enter between 2 and 30 options.","errorCount":"Pick at least 1 and no more than the number of options."}</script>
+<script src="/assets/logic/tools.js?v=910c09b0"></script>
+<script src="/assets/common.js?v=910c09b0"></script>
+<script src="/assets/tools/roulette.js?v=910c09b0" defer></script>
+</body>
+</html>

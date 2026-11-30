@@ -99,7 +99,7 @@
 
   function formFields() {
     const form = document.getElementById('tool-form');
-    return form ? [...form.querySelectorAll('input[id], select[id]')] : [];
+    return form ? [...form.querySelectorAll('input[id]:not([type="file"]), select[id]')] : [];
   }
 
   // Share links carry inputs after "#", so they are never sent to the server.

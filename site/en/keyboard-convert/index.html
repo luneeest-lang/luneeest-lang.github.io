@@ -1,0 +1,133 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="naver-site-verification" content="039452e4a2ed6ef92166e9a02eaa07735279ac95" />
+  <link rel="preconnect" href="https://cdn.jsdelivr.net" crossorigin>
+  <link rel="preload" as="style" href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/variable/pretendardvariable-dynamic-subset.min.css">
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/variable/pretendardvariable-dynamic-subset.min.css" media="print" onload="this.media='all'">
+  <noscript><link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/variable/pretendardvariable-dynamic-subset.min.css"></noscript>
+  <title>Korean Keyboard Converter | English Keys to Hangul</title>
+  <meta name="description" content="Turn text typed in the wrong input mode, such as &#39;dkssud&#39;, into Hangul (&#39;안녕&#39;), or turn Hangul typed by mistake back into English keys.">
+  <link rel="canonical" href="https://moatool.com/en/keyboard-convert/">
+    <link rel="alternate" hreflang="ko" href="https://moatool.com/ko/keyboard-convert/">
+    <link rel="alternate" hreflang="en" href="https://moatool.com/en/keyboard-convert/">
+    <link rel="alternate" hreflang="x-default" href="https://moatool.com/ko/keyboard-convert/">
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="moatool">
+  <meta property="og:title" content="Korean Keyboard Converter | English Keys to Hangul">
+  <meta property="og:description" content="Turn text typed in the wrong input mode, such as &#39;dkssud&#39;, into Hangul (&#39;안녕&#39;), or turn Hangul typed by mistake back into English keys.">
+  <meta property="og:url" content="https://moatool.com/en/keyboard-convert/">
+  <meta property="og:image" content="https://moatool.com/assets/og-en.png">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta property="og:locale" content="en_US">
+  <meta name="twitter:card" content="summary_large_image">
+  <script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"WebApplication","name":"Korean keyboard converter","description":"Turn text typed in the wrong input mode, such as 'dkssud', into Hangul ('안녕'), or turn Hangul typed by mistake back into English keys.","url":"https://moatool.com/en/keyboard-convert/","inLanguage":"en","applicationCategory":"UtilitiesApplication","operatingSystem":"Any","browserRequirements":"Requires JavaScript","isAccessibleForFree":true,"offers":{"@type":"Offer","price":"0","priceCurrency":"KRW"},"dateModified":"2026-11-30","publisher":{"@id":"https://moatool.com/#organization"}},{"@type":"Organization","@id":"https://moatool.com/#organization","name":"모아툴","alternateName":["moatool","moatool.com"],"url":"https://moatool.com/","logo":"https://moatool.com/assets/apple-touch-icon.png"},{"@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Home","item":"https://moatool.com/en/"},{"@type":"ListItem","position":2,"name":"Korean keyboard converter","item":"https://moatool.com/en/keyboard-convert/"}]}]}</script>
+  <link rel="stylesheet" href="/assets/style.css?v=910c09b0">
+  <link rel="icon" href="/assets/favicon.svg?v=910c09b0" type="image/svg+xml">
+  <link rel="icon" href="/favicon.ico" sizes="48x48">
+  <link rel="apple-touch-icon" href="/assets/apple-touch-icon.png?v=910c09b0">
+  <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-4375672351563367" crossorigin="anonymous"></script>
+</head>
+<body>
+<header class="site-header">
+  <a class="site-name" href="/en/">moatool</a>
+  <nav class="site-nav" aria-label="Main menu"><a href="/en/">Tools</a><a href="/en/guides/">Guides</a><a href="/en/about/">About</a></nav>
+  <a class="lang-switch" href="/ko/keyboard-convert/" hreflang="ko" lang="ko">한국어</a>
+</header>
+<main class="tool" data-category="text">
+  <h1>Korean keyboard converter</h1>
+  <form class="tool-form" id="tool-form">
+    <div class="input-card">
+    <p class="example-hint">Example values are filled in. Replace them with your own and the result updates right away.</p>
+    <div class="field">
+  <label for="text">Mistyped text</label>
+  <textarea id="text" name="text" rows="8" data-example>dkssudgktpdy. qksrkqtmqslek!</textarea>
+</div>
+<div class="field">
+  <label for="mode">Direction</label>
+  <select id="mode" name="mode"><option value="auto">Auto (Hangul becomes English keys)</option><option value="toKo">English keys → Hangul (dkssud → 안녕)</option><option value="toEn">Hangul → English keys (안녕 → dkssud)</option></select>
+</div>
+    
+    
+    
+    </div>
+    <div class="results" aria-live="polite">
+      <div class="output output-primary">
+  <span class="output-label">Converted text</span>
+  <output id="output"></output>
+  <button type="button" class="copy-btn" data-copy="output" data-label="Copy result" data-copied="Copied">Copy result</button>
+</div>
+<div class="output">
+  <span class="output-label">Direction used</span>
+  <output id="direction"></output>
+</div>
+      
+      
+    </div>
+    
+  </form>
+  
+  
+  
+  
+  
+  <div class="intro"><p>On a Korean keyboard the same keys type English letters or Hangul, depending on the input mode. Forget to switch, and &#39;안녕하세요&#39; comes out as &#39;dkssudgktpdy&#39;. This converter fixes that without retyping.</p>
+<p>It also works the other way: if you typed an English address or username in Korean mode and got &#39;ㅡㅐㅁ새ㅐㅣ&#39;, convert it back to &#39;moatool&#39;. Auto mode converts to English keys when the text contains Hangul, and to Hangul otherwise. It is also handy for learners who want to see which keys spell a Korean word.</p></div>
+  <section class="howto">
+    <h2>How to use</h2>
+    <ol><li>Paste the mistyped text into the input box.</li><li>Leave the direction on auto, or pick a direction.</li><li>Copy the converted text with the copy button.</li></ol>
+  </section>
+  <section class="formula">
+    <h2>How it works</h2>
+    <p>Each English letter is mapped to the Hangul letter on the same key of the 2-set layout: r is ㄱ, k is ㅏ, s is ㄴ, and so on. The letters are then combined into syllables with the same rules your keyboard uses.</p>
+<p>A vowel after a consonant starts a syllable, and a consonant after a vowel becomes the final consonant. If another vowel follows, that final consonant moves to start the next syllable. Double vowels such as ㅗ + ㅏ = ㅘ and double finals such as ㄹ + ㄱ = ㄺ are combined as the keyboard does. For the other direction, syllables are split into letters and each letter is mapped back to its key.</p>
+  </section>
+  <section class="example">
+    <h2>Example</h2>
+    <p>&#39;dkssudgktpdy&#39; maps to ㅇ ㅏ ㄴ ㄴ ㅕ ㅇ ... and becomes &#39;안녕하세요&#39; (hello). In &#39;ghkdlxld&#39;, ㅗ and ㅏ join into ㅘ, giving &#39;화이팅&#39; (fighting).</p>
+<p>In the other direction, &#39;ㅡㅐㅁ새ㅐㅣ&#39; typed by mistake converts back to &#39;moatool&#39;.</p>
+  </section>
+  <section class="notes">
+    <h2>Good to know</h2>
+    <ul><li>Numbers, spaces and punctuation are left as they are.</li><li>If real English words are mixed in, they are converted too. Paste only the part you want to change.</li><li>Archaic Hangul letters that are not on the keyboard are not converted.</li></ul>
+  </section>
+  
+  <section class="related-tools">
+    <h2>Related tools</h2>
+    <div class="grid"><a class="tool-card" data-category="text" href="/en/special-characters/">
+  <span class="tool-card-icon"><svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M3 12l18 0"/><path d="M12 3l0 18"/><path d="M16.5 4.5l3 3"/><path d="M19.5 4.5l-3 3"/><path d="M6 4l0 4"/><path d="M4 6l4 0"/><path d="M18 16l.01 0"/><path d="M18 20l.01 0"/><path d="M4 18l4 0"/></svg></span>
+  <span class="tool-card-title">Special characters</span>
+  <span class="tool-card-desc">Click stars, hearts, arrows, brackets, units, circled numbers, math symbols and text emoticons to copy them. Collect several and copy them at once.</span>
+</a>
+<a class="tool-card" data-category="text" href="/en/char-count/">
+  <span class="tool-card-icon"><svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M17.5 15.5m-3.5 0a3.5 3.5 0 1 0 7 0a3.5 3.5 0 1 0 -7 0"/><path d="M3 19v-10.5a3.5 3.5 0 0 1 7 0v10.5"/><path d="M3 13h7"/><path d="M21 12v7"/></svg></span>
+  <span class="tool-card-title">Character counter</span>
+  <span class="tool-card-desc">Paste your text to count characters with and without spaces, words, and lines instantly.</span>
+</a>
+<a class="tool-card" data-category="text" href="/en/case-convert/">
+  <span class="tool-card-icon"><svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M3 7v-2h13v2"/><path d="M10 5v14"/><path d="M12 19h-4"/><path d="M15 13v-1h6v1"/><path d="M18 12v7"/><path d="M17 19h2"/></svg></span>
+  <span class="tool-card-title">Case converter</span>
+  <span class="tool-card-desc">Convert English text to uppercase, lowercase, title case, or sentence case in one click.</span>
+</a></div>
+  </section>
+  <section class="faq">
+    <h2>Frequently asked questions</h2>
+    <details><summary>Which keyboard layout does it use?</summary><p>The standard Korean 2-set layout (dubeolsik), the one used on almost every keyboard in Korea. Text typed with other layouts will not convert correctly.</p></details>
+<details><summary>How are capital letters handled?</summary><p>Q, W, E, R, T, O and P are treated as shifted keys and become ㅃ, ㅉ, ㄸ, ㄲ, ㅆ, ㅒ and ㅖ. Other capitals become the same letter as lowercase, so text typed with Caps Lock on usually converts correctly.</p></details>
+<details><summary>Is it safe to paste a password?</summary><p>Conversion happens in your browser and nothing is sent or stored. On a shared computer, still clear the box afterwards.</p></details>
+  </section>
+  <p class="updated">Last updated: 2026-11-30</p>
+</main>
+<footer class="site-footer">
+  <p>Values you enter are never stored or sent to a server. Advertising partners may use cookies.</p>
+  <p><a href="/en/guides/">Guides</a> · <a href="/en/about/">About this site</a> · <a href="/en/contact/">Contact</a> · <a href="/en/privacy/">Privacy policy</a></p>
+</footer>
+<script type="application/json" id="tool-labels">{"inputLabel":"Mistyped text","inputExample":"dkssudgktpdy. qksrkqtmqslek!","modeLabel":"Direction","modeAuto":"Auto (Hangul becomes English keys)","modeToKo":"English keys → Hangul (dkssud → 안녕)","modeToEn":"Hangul → English keys (안녕 → dkssud)","outputLabel":"Converted text","directionLabel":"Direction used","directionToKo":"English keys → Hangul","directionToEn":"Hangul → English keys"}</script>
+<script src="/assets/logic/text.js?v=910c09b0"></script>
+<script src="/assets/common.js?v=910c09b0"></script>
+<script src="/assets/tools/keyboard-convert.js?v=910c09b0" defer></script>
+</body>
+</html>

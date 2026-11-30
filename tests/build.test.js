@@ -58,9 +58,9 @@ test('계산기 페이지에 폼 입력 칸이 있다', () => {
   assert.match(page, /id="months"/);
 });
 
-test('페이지 수는 73 (루트 1, 404 1, 언어 홈 2, 도구 44, 개인정보 2, 소개 2, 연락처 2, 가이드 목록 2, 가이드 16)', () => {
+test('페이지 수는 85 (루트 1, 404 1, 언어 홈 2, 도구 56, 개인정보 2, 소개 2, 연락처 2, 가이드 목록 2, 가이드 16)', () => {
   const result = buildSite({ rootDir: ROOT, outDir: fs.mkdtempSync(path.join(os.tmpdir(), 'site-count-')) });
-  assert.equal(result.pages, 73);
+  assert.equal(result.pages, 85);
 });
 
 test('로직 파일이 site/assets/logic에 복사된다', () => {
@@ -116,13 +116,13 @@ test('홈에 검색창, 분야 버튼, 많이 찾는 계산기, 분야별 묶음
   for (const lang of ['ko', 'en']) {
     const home = read(`${lang}/index.html`);
     assert.match(home, /<input[^>]* id="tool-search"[^>]* type="search"/, `${lang} search`);
-    for (const filter of ['all', 'money', 'date', 'life', 'text']) {
+    for (const filter of ['all', 'money', 'date', 'life', 'handy', 'text']) {
       assert.match(home, new RegExp(`<button[^>]* data-filter="${filter}"`), `${lang} filter ${filter}`);
     }
     const popular = home.match(/<section class="popular"[\s\S]*?<\/section>/);
     assert.ok(popular, `${lang} popular`);
     assert.equal((popular[0].match(/class="tool-card"/g) || []).length, 8, `${lang} popular count`);
-    for (const group of ['money', 'date', 'life', 'text']) {
+    for (const group of ['money', 'date', 'life', 'handy', 'text']) {
       assert.match(home, new RegExp(`<section class="category" data-group="${group}"`), `${lang} group ${group}`);
     }
     assert.match(home, /<p id="search-empty"[^>]*hidden/, `${lang} empty message`);
@@ -134,9 +134,9 @@ test('홈의 모든 계산기 카드는 분야, 검색어, 아이콘을 가진�
   const home = read('ko/index.html');
   const groups = home.match(/<section class="category" data-group[\s\S]*?<\/section>/g);
   const cards = groups.join('').match(/<a class="tool-card"[^>]*>[\s\S]*?<\/a>/g);
-  assert.equal(cards.length, 22);
+  assert.equal(cards.length, 28);
   for (const card of cards) {
-    assert.match(card, /data-group="(money|date|life|text)"/);
+    assert.match(card, /data-group="(money|date|life|handy|text)"/);
     assert.match(card, /data-search="[^"]+"/);
     assert.match(card, /<svg class="icon"/);
   }
@@ -1016,4 +1016,32 @@ test('홈 큰 제목과 소개 문장에 브랜드명이 들어간다', () => {
   assert.match(read('ko/index.html'), /<h1>[^<]*모아툴[^<]*<\/h1>/);
   assert.match(read('ko/index.html'), /<p class="lead">모아툴은 [^<]+<\/p>/);
   assert.match(read('en/index.html'), /<h1>[^<]*moatool[^<]*<\/h1>/);
+});
+
+test('편의 도구 페이지는 버튼, 그림 칸, 알맞은 로직 파일을 가진다', () => {
+  const ladder = read('ko/ladder-game/index.html');
+  assert.match(ladder, /<button type="button" class="action-btn action-primary" id="reveal-all">/);
+  assert.match(ladder, /<div class="tool-widget" id="tool-widget"><\/div>/);
+  assert.match(ladder, /<textarea id="names" name="names" rows="5" data-example>철수\n영희/);
+  assert.match(ladder, /src="\/assets\/logic\/tools\.js\?v=/);
+  assert.match(read('en/ladder-game/index.html'), /<textarea id="names"[^>]*>Alex\nJamie/);
+  assert.match(read('ko/qr-code/index.html'), /src="\/assets\/logic\/qr\.js\?v=/);
+  assert.match(read('ko/keyboard-convert/index.html'), /src="\/assets\/logic\/text\.js\?v=/);
+  assert.match(read('ko/image-compress/index.html'), /<input id="file" name="file" type="file" accept="image\/\*">/);
+});
+
+test('특수문자 페이지는 문자 버튼을 HTML에 미리 그린다', () => {
+  const page = read('ko/special-characters/index.html');
+  assert.match(page, /<button type="button" class="char-btn" data-char="★">★<\/button>/);
+  assert.match(page, /<h2>한글 원문자<\/h2>/);
+  assert.match(page, /class="char-btn char-wide" data-char="ʕ•ᴥ•ʔ"/);
+});
+
+test('편의 도구는 홈의 편의 도구 묶음에 있고 결과 링크 공유 버튼은 없다', () => {
+  const home = read('ko/index.html');
+  const handy = home.match(/<section class="category" data-group="handy">[\s\S]*?<\/section>/)[0];
+  for (const slug of ['ladder-game', 'roulette', 'qr-code', 'image-compress']) {
+    assert.match(handy, new RegExp(`href="/ko/${slug}/"`), slug);
+    assert.doesNotMatch(read(`ko/${slug}/index.html`), /data-share/, slug);
+  }
 });

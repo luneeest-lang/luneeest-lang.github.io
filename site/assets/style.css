@@ -1098,3 +1098,238 @@ textarea:focus {
     transform: none;
   }
 }
+
+/* Handy tools: action buttons, ladder, wheel, character grid, QR code, image preview. */
+.tool-actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+  margin-top: 16px;
+}
+
+.action-btn {
+  height: 46px;
+  padding: 0 20px;
+  border: 1px solid var(--line-strong);
+  border-radius: 12px;
+  background: var(--surface-2);
+  color: var(--text-primary);
+  font: inherit;
+  font-size: 15px;
+  font-weight: 600;
+  cursor: pointer;
+}
+
+.action-btn:hover {
+  border-color: var(--accent);
+  color: var(--accent);
+}
+
+.action-primary {
+  border-color: var(--accent);
+  background: var(--accent);
+  color: var(--on-accent);
+}
+
+.action-primary:hover {
+  background: var(--accent-hover);
+  color: var(--on-accent);
+}
+
+.action-btn:disabled {
+  opacity: 0.45;
+  cursor: not-allowed;
+}
+
+.field-file input {
+  width: 100%;
+  padding: 12px;
+  border: 1.5px dashed var(--line-strong);
+  border-radius: 12px;
+  background: var(--surface-1);
+  color: var(--text-secondary);
+  font: inherit;
+  font-size: 15px;
+}
+
+.tool-widget {
+  min-width: 0;
+}
+
+.tool-widget:not(:empty) {
+  margin: 4px 0 16px;
+  order: -1;
+}
+
+/* Ladder game */
+.ladder-names,
+.ladder-prizes {
+  display: grid;
+  gap: 4px;
+}
+
+.ladder-names button,
+.ladder-prizes span {
+  overflow: hidden;
+  padding: 6px 2px;
+  border-radius: 8px;
+  font: inherit;
+  font-size: 13px;
+  font-weight: 600;
+  text-align: center;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+
+.ladder-names button {
+  border: 1px solid var(--accent-line);
+  background: var(--surface-2);
+  color: var(--accent-ink);
+  cursor: pointer;
+}
+
+.ladder-names button.is-active,
+.ladder-names button:hover {
+  border-color: var(--accent);
+  background: var(--accent);
+  color: var(--on-accent);
+}
+
+.ladder-prizes span {
+  background: var(--surface-2);
+  color: var(--text-secondary);
+}
+
+.ladder-prizes span.is-active {
+  background: var(--accent);
+  color: var(--on-accent);
+}
+
+.ladder-svg {
+  display: block;
+  width: 100%;
+  height: auto;
+  margin: 4px 0;
+}
+
+.ladder-line {
+  stroke: var(--text-muted);
+  stroke-width: 4;
+  stroke-linecap: round;
+}
+
+.ladder-path {
+  fill: none;
+  stroke: var(--accent);
+  stroke-width: 9;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  transition: stroke-dashoffset 1.4s ease-in-out;
+}
+
+/* Roulette */
+.wheel-wrap {
+  position: relative;
+  max-width: 320px;
+  margin: 0 auto;
+}
+
+.wheel-pointer {
+  position: absolute;
+  top: -6px;
+  left: 50%;
+  z-index: 1;
+  width: 0;
+  height: 0;
+  border-left: 14px solid transparent;
+  border-right: 14px solid transparent;
+  border-top: 26px solid var(--text-primary);
+  transform: translateX(-50%);
+}
+
+.wheel-svg {
+  display: block;
+  width: 100%;
+  height: auto;
+}
+
+.wheel-rotor {
+  transform-origin: 150px 150px;
+  transition: transform 4.2s cubic-bezier(0.17, 0.85, 0.2, 1);
+}
+
+/* Special characters */
+.char-group h2 {
+  margin: 18px 0 8px;
+  font-size: 15px;
+  font-weight: 700;
+}
+
+.char-group:first-of-type h2 {
+  margin-top: 0;
+}
+
+.char-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(44px, 1fr));
+  gap: 6px;
+}
+
+.char-btn {
+  position: relative;
+  height: 44px;
+  border: 1px solid var(--line);
+  border-radius: 10px;
+  background: var(--surface-2);
+  color: var(--text-primary);
+  font: inherit;
+  font-size: 20px;
+  cursor: pointer;
+}
+
+.char-btn.char-wide {
+  grid-column: span 3;
+  font-size: 15px;
+}
+
+.char-btn:hover {
+  border-color: var(--accent);
+  background: var(--accent-soft);
+}
+
+.char-btn.is-copied::after {
+  content: attr(data-toast);
+  position: absolute;
+  left: 50%;
+  bottom: calc(100% + 4px);
+  z-index: 2;
+  padding: 3px 8px;
+  border-radius: 6px;
+  background: var(--text-primary);
+  color: var(--bg);
+  font-size: 12px;
+  white-space: nowrap;
+  transform: translateX(-50%);
+}
+
+/* QR code and image preview */
+.qr-canvas,
+.image-preview {
+  display: block;
+  width: 100%;
+  max-width: 280px;
+  height: auto;
+  margin: 0 auto;
+  border-radius: 12px;
+  background: #fff;
+}
+
+.qr-canvas {
+  image-rendering: pixelated;
+}
+
+.image-preview {
+  max-width: 100%;
+  max-height: 320px;
+  object-fit: contain;
+}

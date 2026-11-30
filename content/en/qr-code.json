@@ -1,0 +1,60 @@
+{
+  "slug": "qr-code",
+  "title": "Free QR Code Generator | No Sign-up, No Expiry, PNG",
+  "description": "Enter a link or text to make a QR code and save it as a PNG. Free, no sign-up, no expiry, and your text never leaves your browser.",
+  "h1": "QR code generator",
+  "intro": "Make a QR code for a flyer, menu, invitation, slide or business card. Enter a web address or short text, the QR code is drawn instantly, and 'Save as PNG' downloads it as an image.\n\nThese are static QR codes: the content is stored in the code itself rather than behind a redirect from another company, so they never expire and have no scan limits. The code is generated in your browser and the text is never sent anywhere.",
+  "howTo": [
+    "Enter the link or text to put in the QR code.",
+    "Choose an image size. Pick large for print.",
+    "Scan the code on screen with your phone camera, then press 'Save as PNG'."
+  ],
+  "faq": [
+    {
+      "q": "Do these QR codes expire?",
+      "a": "No. The link is stored in the code itself, so it works as long as the link does. To change the destination later, make a new code."
+    },
+    {
+      "q": "How much text fits?",
+      "a": "Up to 213 English letters or digits, or about 71 Korean characters, because each Korean character takes 3 bytes. Shorter content gives bigger dots that read better when printed small."
+    },
+    {
+      "q": "Can I use the QR code commercially?",
+      "a": "Yes, the image is yours to use. Scan it with several phones before printing. QR Code is a registered trademark of DENSO WAVE."
+    }
+  ],
+  "labels": {
+    "inputLabel": "Link or text",
+    "sizeLabel": "Image size",
+    "sizeSmall": "Small (256px, screens)",
+    "sizeMedium": "Medium (512px)",
+    "sizeLarge": "Large (1024px, print)",
+    "downloadLabel": "Save as PNG",
+    "infoLabel": "QR code",
+    "infoFormat": "Version {version} · {size}×{size} modules",
+    "bytesLabel": "Content size",
+    "bytesFormat": "{bytes} / {max} bytes",
+    "qrAlt": "Generated QR code",
+    "fileName": "qrcode",
+    "errorEmpty": "Enter a link or text for the QR code.",
+    "errorTooLong": "The text is too long. Keep it under 213 English characters or about 71 Korean characters."
+  },
+  "formula": "The code follows the international QR code standard, ISO/IEC 18004. Your text is converted to UTF-8 bytes and the smallest version that fits is chosen. Version 1 is 21×21 modules, and each version adds 4 modules per side.\n\nError correction level M (about 15%) is used, which means the code can still be read with roughly 15% of it dirty or covered. Reed-Solomon error correction data is added, and the mask pattern that is easiest for cameras to read is chosen from the eight defined by the standard.",
+  "example": "Entering 'https://moatool.com' (19 characters) gives a version 2 code with 25×25 modules. Point a phone camera at it and the moatool home page opens.\n\nFor a printed flyer, save it at 1024px and print it at least 2 cm wide. Codes printed too small are hard for older phone cameras to read.",
+  "notes": [
+    "Do not crop the white margin (quiet zone) around the code. Without it the code may not scan.",
+    "Changing colors or placing a logo in the middle can stop the code from scanning. This tool uses plain black on white for the best results.",
+    "Before printing, scan the code with two or three different phones to make sure the right page opens."
+  ],
+  "sources": [
+    {
+      "title": "ISO/IEC 18004:2024 QR Code bar code symbology specification",
+      "url": "https://www.iso.org/standard/83389.html"
+    },
+    {
+      "title": "QRcode.com by DENSO WAVE",
+      "url": "https://www.qrcode.com/en/"
+    }
+  ],
+  "updated": "2026-11-30"
+}

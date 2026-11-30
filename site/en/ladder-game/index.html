@@ -1,0 +1,140 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="naver-site-verification" content="039452e4a2ed6ef92166e9a02eaa07735279ac95" />
+  <link rel="preconnect" href="https://cdn.jsdelivr.net" crossorigin>
+  <link rel="preload" as="style" href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/variable/pretendardvariable-dynamic-subset.min.css">
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/variable/pretendardvariable-dynamic-subset.min.css" media="print" onload="this.media='all'">
+  <noscript><link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/variable/pretendardvariable-dynamic-subset.min.css"></noscript>
+  <title>Ladder Game Online | Random Ladder Draw (up to 12)</title>
+  <meta name="description" content="Enter players and outcomes to build a random ladder (Korean sadari game). Tap a name to trace its path, or reveal every result at once.">
+  <link rel="canonical" href="https://moatool.com/en/ladder-game/">
+    <link rel="alternate" hreflang="ko" href="https://moatool.com/ko/ladder-game/">
+    <link rel="alternate" hreflang="en" href="https://moatool.com/en/ladder-game/">
+    <link rel="alternate" hreflang="x-default" href="https://moatool.com/ko/ladder-game/">
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="moatool">
+  <meta property="og:title" content="Ladder Game Online | Random Ladder Draw (up to 12)">
+  <meta property="og:description" content="Enter players and outcomes to build a random ladder (Korean sadari game). Tap a name to trace its path, or reveal every result at once.">
+  <meta property="og:url" content="https://moatool.com/en/ladder-game/">
+  <meta property="og:image" content="https://moatool.com/assets/og-en.png">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta property="og:locale" content="en_US">
+  <meta name="twitter:card" content="summary_large_image">
+  <script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"WebApplication","name":"Ladder game","description":"Enter players and outcomes to build a random ladder (Korean sadari game). Tap a name to trace its path, or reveal every result at once.","url":"https://moatool.com/en/ladder-game/","inLanguage":"en","applicationCategory":"UtilitiesApplication","operatingSystem":"Any","browserRequirements":"Requires JavaScript","isAccessibleForFree":true,"offers":{"@type":"Offer","price":"0","priceCurrency":"KRW"},"dateModified":"2026-11-30","publisher":{"@id":"https://moatool.com/#organization"}},{"@type":"Organization","@id":"https://moatool.com/#organization","name":"모아툴","alternateName":["moatool","moatool.com"],"url":"https://moatool.com/","logo":"https://moatool.com/assets/apple-touch-icon.png"},{"@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Home","item":"https://moatool.com/en/"},{"@type":"ListItem","position":2,"name":"Ladder game","item":"https://moatool.com/en/ladder-game/"}]}]}</script>
+  <link rel="stylesheet" href="/assets/style.css?v=910c09b0">
+  <link rel="icon" href="/assets/favicon.svg?v=910c09b0" type="image/svg+xml">
+  <link rel="icon" href="/favicon.ico" sizes="48x48">
+  <link rel="apple-touch-icon" href="/assets/apple-touch-icon.png?v=910c09b0">
+  <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-4375672351563367" crossorigin="anonymous"></script>
+</head>
+<body>
+<header class="site-header">
+  <a class="site-name" href="/en/">moatool</a>
+  <nav class="site-nav" aria-label="Main menu"><a href="/en/">Tools</a><a href="/en/guides/">Guides</a><a href="/en/about/">About</a></nav>
+  <a class="lang-switch" href="/ko/ladder-game/" hreflang="ko" lang="ko">한국어</a>
+</header>
+<main class="tool" data-category="text">
+  <h1>Ladder game</h1>
+  <form class="tool-form" id="tool-form">
+    <div class="input-card">
+    <p class="example-hint">Example values are filled in. Replace them with your own and the result updates right away.</p>
+    <div class="field">
+  <label for="names">Players (one per line)</label>
+  <textarea id="names" name="names" rows="5" data-example>Alex
+Jamie
+Sam
+Taylor</textarea>
+</div>
+<div class="field">
+  <label for="prizes">Outcomes (same number as players)</label>
+  <textarea id="prizes" name="prizes" rows="5" data-example>Buys coffee
+Pass
+Pass
+Cleans up</textarea>
+</div>
+    
+    
+    <div class="tool-actions"><button type="button" class="action-btn action-primary" id="reveal-all">Reveal all results</button><button type="button" class="action-btn" id="reshuffle">New ladder</button></div>
+    </div>
+    <div class="results" aria-live="polite">
+      <div class="output output-primary">
+  <span class="output-label">Selected player&#39;s result</span>
+  <output id="picked"></output>
+</div>
+<div class="output">
+  <span class="output-label">All results</span>
+  <output id="all"></output>
+  <button type="button" class="copy-btn" data-copy="all" data-label="Copy result" data-copied="Copied">Copy result</button>
+</div>
+      
+      <div class="tool-widget" id="tool-widget"></div>
+    </div>
+    <p class="error" data-error="errorPlayers" role="alert" hidden>Enter between 2 and 12 players.</p>
+<p class="error" data-error="errorCount" role="alert" hidden>Enter the same number of outcomes as players.</p>
+  </form>
+  
+  
+  
+  
+  
+  <div class="intro"><p>The ladder game, called sadaritagi in Korea, is a fair way to decide who buys coffee, who cleans up, or who gets which prize. Enter one player per line and the same number of outcomes, and a random ladder is drawn for you.</p>
+<p>Tap a name at the top to see that player&#39;s path traced in color down to an outcome. Use &#39;Reveal all results&#39; to list everyone at once, or &#39;New ladder&#39; to redraw the rungs. It works for 2 to 12 players.</p></div>
+  <section class="howto">
+    <h2>How to use</h2>
+    <ol><li>Enter player names, one per line or separated by commas.</li><li>Enter the outcomes, with as many outcomes as players.</li><li>Tap a name on the ladder, or press &#39;Reveal all results&#39;.</li></ol>
+  </section>
+  <section class="formula">
+    <h2>How it works</h2>
+    <p>One vertical line is drawn per player, and rungs are placed at random across ten levels. Two rungs never touch at the same level, because a player could not tell which way to go, and every pair of neighboring lines gets at least one rung.</p>
+<p>Each player walks down from the top and crosses over whenever a rung appears. Because of this rule no two players can land on the same outcome, so everyone receives exactly one.</p>
+  </section>
+  <section class="example">
+    <h2>Example</h2>
+    <p>With Alex, Jamie, Sam and Taylor as players and Buys coffee, Pass, Pass, Cleans up as outcomes, you get a ladder with four lines. Tap Alex to see the path drawn in blue and a result such as &#39;Alex → Pass&#39;.</p>
+<p>To play another round with the same people, press &#39;New ladder&#39;. The rungs are redrawn, so the results change.</p>
+  </section>
+  <section class="notes">
+    <h2>Good to know</h2>
+    <ul><li>Redrawing until you like the result is not fair. Agree on the number of rounds before you start.</li><li>Long names are shortened on the drawing. The full names appear in the result list.</li><li>Use it for light group decisions rather than draws involving money.</li></ul>
+  </section>
+  
+  <section class="related-tools">
+    <h2>Related tools</h2>
+    <div class="grid"><a class="tool-card" data-category="text" href="/en/roulette/">
+  <span class="tool-card-icon"><svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M3 3m0 2a2 2 0 0 1 2 -2h14a2 2 0 0 1 2 2v14a2 2 0 0 1 -2 2h-14a2 2 0 0 1 -2 -2z"/><circle cx="8.5" cy="8.5" r=".5" fill="currentColor"/><circle cx="15.5" cy="8.5" r=".5" fill="currentColor"/><circle cx="15.5" cy="15.5" r=".5" fill="currentColor"/><circle cx="8.5" cy="15.5" r=".5" fill="currentColor"/><circle cx="12" cy="12" r=".5" fill="currentColor"/></svg></span>
+  <span class="tool-card-title">Spin the wheel</span>
+  <span class="tool-card-desc">Add options and spin the wheel to pick one at random, or draw several without repeats. Good for lunch choices, presentation order and giveaways.</span>
+</a>
+<a class="tool-card" data-category="text" href="/en/qr-code/">
+  <span class="tool-card-icon"><svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M4 4m0 1a1 1 0 0 1 1 -1h4a1 1 0 0 1 1 1v4a1 1 0 0 1 -1 1h-4a1 1 0 0 1 -1 -1z"/><path d="M7 17l0 .01"/><path d="M14 4m0 1a1 1 0 0 1 1 -1h4a1 1 0 0 1 1 1v4a1 1 0 0 1 -1 1h-4a1 1 0 0 1 -1 -1z"/><path d="M7 7l0 .01"/><path d="M4 14m0 1a1 1 0 0 1 1 -1h4a1 1 0 0 1 1 1v4a1 1 0 0 1 -1 1h-4a1 1 0 0 1 -1 -1z"/><path d="M17 7l0 .01"/><path d="M14 14l3 0"/><path d="M20 14l0 .01"/><path d="M14 14l0 3"/><path d="M14 20l3 0"/><path d="M17 17l3 0"/><path d="M20 17l0 3"/></svg></span>
+  <span class="tool-card-title">QR code generator</span>
+  <span class="tool-card-desc">Enter a link or text to make a QR code and save it as a PNG. Free, no sign-up, no expiry, and your text never leaves your browser.</span>
+</a>
+<a class="tool-card" data-category="calc" href="/en/date-add/">
+  <span class="tool-card-icon"><svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M12.5 21h-6.5a2 2 0 0 1 -2 -2v-12a2 2 0 0 1 2 -2h12a2 2 0 0 1 2 2v5"/><path d="M16 3v4"/><path d="M8 3v4"/><path d="M4 11h16"/><path d="M16 19h6"/><path d="M19 16v6"/></svg></span>
+  <span class="tool-card-title">Add days to a date</span>
+  <span class="tool-card-desc">Find the date and weekday N days from today or any date, or N days ago. See 100 to 1,000 days before and after at a glance, with anniversary counting.</span>
+</a></div>
+  </section>
+  <section class="faq">
+    <h2>Frequently asked questions</h2>
+    <details><summary>Is the result really random?</summary><p>Yes. The rung positions come from your browser&#39;s random number generator, so nobody can predict the outcome. Every pair of neighboring lines gets at least one rung.</p></details>
+<details><summary>Why must outcomes match the number of players?</summary><p>Each player ends at exactly one outcome, so the counts have to be equal. If most people should get nothing, repeat &#39;Pass&#39; on several lines.</p></details>
+<details><summary>Are the names saved or sent anywhere?</summary><p>No. The ladder is built in your browser and the names are never stored or sent.</p></details>
+  </section>
+  <p class="updated">Last updated: 2026-11-30</p>
+</main>
+<footer class="site-footer">
+  <p>Values you enter are never stored or sent to a server. Advertising partners may use cookies.</p>
+  <p><a href="/en/guides/">Guides</a> · <a href="/en/about/">About this site</a> · <a href="/en/contact/">Contact</a> · <a href="/en/privacy/">Privacy policy</a></p>
+</footer>
+<script type="application/json" id="tool-labels">{"namesLabel":"Players (one per line)","prizesLabel":"Outcomes (same number as players)","namesExample":"Alex\nJamie\nSam\nTaylor","prizesExample":"Buys coffee\nPass\nPass\nCleans up","revealAllLabel":"Reveal all results","reshuffleLabel":"New ladder","pickedLabel":"Selected player's result","allLabel":"All results","pickHint":"Tap a name on the ladder","errorPlayers":"Enter between 2 and 12 players.","errorCount":"Enter the same number of outcomes as players."}</script>
+<script src="/assets/logic/tools.js?v=910c09b0"></script>
+<script src="/assets/common.js?v=910c09b0"></script>
+<script src="/assets/tools/ladder-game.js?v=910c09b0" defer></script>
+</body>
+</html>
