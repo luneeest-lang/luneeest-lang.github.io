@@ -129,7 +129,8 @@ function jsonLdTag(data) {
   <script type="application/ld+json">${JSON.stringify(data).replace(/</g, '\\u003c')}</script>`;
 }
 
-const BRAND = { name: 'moatool', alternateName: '모아툴' };
+// Google shows the WebSite name as the site name in Korean results.
+const BRAND = { name: '모아툴', alternateName: ['moatool', 'moatool.com'] };
 
 function organizationNode(origin) {
   return {

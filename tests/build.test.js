@@ -410,6 +410,7 @@ test('모든 페이지 head에 파비콘 링크가 있다', () => {
 test('파비콘 파일이 올바른 형식으로 생성된다', () => {
   const svg = read('assets/favicon.svg');
   assert.match(svg, /<svg[^>]*viewBox="0 0 64 64"/);
+  assert.match(svg, /fill="#2563eb"/);
   const ico = fs.readFileSync(path.join(outDir, 'favicon.ico'));
   assert.deepEqual([...ico.subarray(0, 4)], [0, 0, 1, 0]);
   assert.equal(ico[6], 48);
@@ -725,7 +726,8 @@ test('홈에는 WebSite와 Organization 구조화 데이터가 있다', () => {
   assert.ok(types.includes('WebSite') && types.includes('Organization'), types.join(','));
   const graph = jsonLdOf(read('ko/index.html'))[0]['@graph'];
   const site = graph.find((n) => n['@type'] === 'WebSite');
-  assert.equal(site.name, 'moatool');
+  assert.equal(site.name, '모아툴');
+  assert.deepEqual(site.alternateName, ['moatool', 'moatool.com']);
   assert.equal(site.url, 'https://moatool.com/');
 });
 
@@ -783,7 +785,7 @@ test('사이트맵의 모든 주소에 수정일(lastmod)이 있다', () => {
 test('도구 페이지의 발행자는 같은 구조화 데이터 안에서 모아툴로 확인된다', () => {
   const graph = jsonLdOf(read('ko/take-home-pay/index.html'))[0]['@graph'];
   const org = graph.find((n) => n['@type'] === 'Organization');
-  assert.equal(org.name, 'moatool');
+  assert.equal(org.name, '모아툴');
   assert.equal(graph.find((n) => n['@type'] === 'WebApplication').publisher['@id'], org['@id']);
 });
 
@@ -1008,4 +1010,10 @@ test('새 계산기 5개에 법령 기준으로 계산한 참고 표가 있다',
 test('관련 도구에 새 계산기가 연결된다', () => {
   assert.match(read('ko/hourly-wage/index.html'), /<section class="related-tools">[\s\S]*href="\/ko\/weekly-holiday-pay\/"/);
   assert.match(read('ko/discharge-date/index.html'), /<section class="related-tools">[\s\S]*href="\/ko\/military-savings\/"/);
+});
+
+test('홈 큰 제목과 소개 문장에 브랜드명이 들어간다', () => {
+  assert.match(read('ko/index.html'), /<h1>[^<]*모아툴[^<]*<\/h1>/);
+  assert.match(read('ko/index.html'), /<p class="lead">모아툴은 [^<]+<\/p>/);
+  assert.match(read('en/index.html'), /<h1>[^<]*moatool[^<]*<\/h1>/);
 });
