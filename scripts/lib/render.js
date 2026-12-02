@@ -298,6 +298,9 @@ function renderExplanation(tool, ui) {
     <ul>${tool.notes.map((note) => `<li>${escapeHtml(note)}</li>`).join('')}</ul>
   </section>`);
   }
+  if (tool.sections && tool.sections.length) {
+    sections.push(renderTextSections(tool.sections, 'extra'));
+  }
   return sections.join('\n  ');
 }
 
@@ -742,14 +745,15 @@ function renderRefTable(name, tool, lang) {
   </section>`;
 }
 
-function renderTextSections(sections) {
+function renderTextSections(sections, className) {
+  const open = className ? `<section class="${className}">` : '<section>';
   return sections
     .map((section) => {
-      const paragraphsHtml = section.paragraphs.map((text) => `<p>${escapeHtml(text)}</p>`).join('\n    ');
+      const paragraphsHtml = (section.paragraphs || []).map((text) => `<p>${escapeHtml(text)}</p>`).join('\n    ');
       const items = section.items
         ? `<ul>${section.items.map((item) => `<li>${escapeHtml(item)}</li>`).join('')}</ul>`
         : '';
-      return `<section>
+      return `${open}
     <h2>${escapeHtml(section.heading)}</h2>
     ${paragraphsHtml}
     ${items}
@@ -833,6 +837,7 @@ ${header({ lang, ui, alternates: alternates.paths })}
   <section class="category category-guide" data-category="guide">
     <div class="grid">${guideCards(guides, lang)}</div>
   </section>
+  ${hub.sections ? renderTextSections(hub.sections, 'extra') : ''}
 </main>
 ${footer(ui, lang)}
 </body>

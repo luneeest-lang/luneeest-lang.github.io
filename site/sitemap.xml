@@ -2,7 +2,7 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:xhtml="http://www.w3.org/1999/xhtml">
   <url>
     <loc>https://moatool.com/ko/</loc>
-    <lastmod>2026-11-30</lastmod>
+    <lastmod>2026-12-02</lastmod>
     <xhtml:link rel="alternate" hreflang="ko" href="https://moatool.com/ko/"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://moatool.com/en/"/>
   </url>
@@ -20,7 +20,7 @@
   </url>
   <url>
     <loc>https://moatool.com/ko/date-diff/</loc>
-    <lastmod>2026-10-22</lastmod>
+    <lastmod>2026-12-02</lastmod>
     <xhtml:link rel="alternate" hreflang="ko" href="https://moatool.com/ko/date-diff/"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://moatool.com/en/date-diff/"/>
   </url>
@@ -44,25 +44,25 @@
   </url>
   <url>
     <loc>https://moatool.com/ko/char-count/</loc>
-    <lastmod>2026-10-29</lastmod>
+    <lastmod>2026-12-02</lastmod>
     <xhtml:link rel="alternate" hreflang="ko" href="https://moatool.com/ko/char-count/"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://moatool.com/en/char-count/"/>
   </url>
   <url>
     <loc>https://moatool.com/ko/case-convert/</loc>
-    <lastmod>2026-10-19</lastmod>
+    <lastmod>2026-12-02</lastmod>
     <xhtml:link rel="alternate" hreflang="ko" href="https://moatool.com/ko/case-convert/"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://moatool.com/en/case-convert/"/>
   </url>
   <url>
     <loc>https://moatool.com/ko/line-cleanup/</loc>
-    <lastmod>2026-10-19</lastmod>
+    <lastmod>2026-12-02</lastmod>
     <xhtml:link rel="alternate" hreflang="ko" href="https://moatool.com/ko/line-cleanup/"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://moatool.com/en/line-cleanup/"/>
   </url>
   <url>
     <loc>https://moatool.com/ko/dedupe-lines/</loc>
-    <lastmod>2026-10-19</lastmod>
+    <lastmod>2026-12-02</lastmod>
     <xhtml:link rel="alternate" hreflang="ko" href="https://moatool.com/ko/dedupe-lines/"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://moatool.com/en/dedupe-lines/"/>
   </url>
@@ -86,13 +86,13 @@
   </url>
   <url>
     <loc>https://moatool.com/ko/pyeong/</loc>
-    <lastmod>2026-10-29</lastmod>
+    <lastmod>2026-12-02</lastmod>
     <xhtml:link rel="alternate" hreflang="ko" href="https://moatool.com/ko/pyeong/"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://moatool.com/en/pyeong/"/>
   </url>
   <url>
     <loc>https://moatool.com/ko/percent/</loc>
-    <lastmod>2026-10-29</lastmod>
+    <lastmod>2026-12-02</lastmod>
     <xhtml:link rel="alternate" hreflang="ko" href="https://moatool.com/ko/percent/"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://moatool.com/en/percent/"/>
   </url>
@@ -457,13 +457,13 @@
   </url>
   <url>
     <loc>https://moatool.com/ko/about/</loc>
-    <lastmod>2026-11-15</lastmod>
+    <lastmod>2026-12-02</lastmod>
     <xhtml:link rel="alternate" hreflang="ko" href="https://moatool.com/ko/about/"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://moatool.com/en/about/"/>
   </url>
   <url>
     <loc>https://moatool.com/en/about/</loc>
-    <lastmod>2026-11-15</lastmod>
+    <lastmod>2026-12-02</lastmod>
     <xhtml:link rel="alternate" hreflang="ko" href="https://moatool.com/ko/about/"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://moatool.com/en/about/"/>
   </url>

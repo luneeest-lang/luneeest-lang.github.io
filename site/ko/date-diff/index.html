@@ -24,11 +24,11 @@
   <meta property="og:image:height" content="630">
   <meta property="og:locale" content="ko_KR">
   <meta name="twitter:card" content="summary_large_image">
-  <script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"WebApplication","name":"날짜 수 세기 (날짜 차이 계산기)","description":"시작일과 종료일을 넣으면 두 날짜 사이가 며칠인지, 몇 주인지 바로 셉니다. 사귄 날, 시험까지 남은 날 세기에 쓰세요. 윤년도 반영됩니다.","url":"https://moatool.com/ko/date-diff/","inLanguage":"ko","applicationCategory":"UtilitiesApplication","operatingSystem":"Any","browserRequirements":"Requires JavaScript","isAccessibleForFree":true,"offers":{"@type":"Offer","price":"0","priceCurrency":"KRW"},"dateModified":"2026-10-22","publisher":{"@id":"https://moatool.com/#organization"}},{"@type":"Organization","@id":"https://moatool.com/#organization","name":"모아툴","alternateName":["moatool","moatool.com"],"url":"https://moatool.com/","logo":"https://moatool.com/assets/apple-touch-icon.png"},{"@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"홈","item":"https://moatool.com/ko/"},{"@type":"ListItem","position":2,"name":"날짜 수 세기 (날짜 차이 계산기)","item":"https://moatool.com/ko/date-diff/"}]}]}</script>
-  <link rel="stylesheet" href="/assets/style.css?v=910c09b0">
-  <link rel="icon" href="/assets/favicon.svg?v=910c09b0" type="image/svg+xml">
+  <script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"WebApplication","name":"날짜 수 세기 (날짜 차이 계산기)","description":"시작일과 종료일을 넣으면 두 날짜 사이가 며칠인지, 몇 주인지 바로 셉니다. 사귄 날, 시험까지 남은 날 세기에 쓰세요. 윤년도 반영됩니다.","url":"https://moatool.com/ko/date-diff/","inLanguage":"ko","applicationCategory":"UtilitiesApplication","operatingSystem":"Any","browserRequirements":"Requires JavaScript","isAccessibleForFree":true,"offers":{"@type":"Offer","price":"0","priceCurrency":"KRW"},"dateModified":"2026-12-02","publisher":{"@id":"https://moatool.com/#organization"}},{"@type":"Organization","@id":"https://moatool.com/#organization","name":"모아툴","alternateName":["moatool","moatool.com"],"url":"https://moatool.com/","logo":"https://moatool.com/assets/apple-touch-icon.png"},{"@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"홈","item":"https://moatool.com/ko/"},{"@type":"ListItem","position":2,"name":"날짜 수 세기 (날짜 차이 계산기)","item":"https://moatool.com/ko/date-diff/"}]}]}</script>
+  <link rel="stylesheet" href="/assets/style.css?v=dd4cf74b">
+  <link rel="icon" href="/assets/favicon.svg?v=dd4cf74b" type="image/svg+xml">
   <link rel="icon" href="/favicon.ico" sizes="48x48">
-  <link rel="apple-touch-icon" href="/assets/apple-touch-icon.png?v=910c09b0">
+  <link rel="apple-touch-icon" href="/assets/apple-touch-icon.png?v=dd4cf74b">
   <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-4375672351563367" crossorigin="anonymous"></script>
 </head>
 <body>
@@ -108,6 +108,30 @@
     <h2>알아 두세요</h2>
     <ul><li>이 계산기는 종료일에서 시작일을 뺀 값을 보여 줍니다. 시작일과 종료일을 모두 세는 포함 계산이 필요하면 결과에 1을 더하세요. 예를 들어 1월 1일부터 1월 3일까지 모두 세면 3일입니다.</li><li>디데이(남은 날) 계산은 시작 날짜에 오늘 날짜를, 종료 날짜에 목표일을 넣으면 됩니다.</li><li>종료 날짜가 시작 날짜보다 앞서면 결과 대신 안내 문구가 나옵니다.</li></ul>
   </section>
+  <section class="extra">
+    <h2>법에서 기간을 세는 방법</h2>
+    <p>계약서나 법령에서 &quot;30일 이내&quot;, &quot;1개월 이내&quot;처럼 기간을 정하면 민법의 기간 계산 규칙을 따릅니다. 핵심은 네 가지입니다.</p>
+    <ul><li>첫날은 빼고 셉니다(민법 제157조). 다만 기간이 오전 0시부터 시작하면 첫날도 셉니다.</li><li>기간은 마지막 날이 끝날 때 끝납니다(제159조).</li><li>주·월·연으로 정한 기간은 달력으로 셉니다. 마지막 주·월·연에서 시작일에 해당하는 날의 전날에 끝나고, 마지막 달에 같은 날짜가 없으면 그 달 말일에 끝납니다(제160조).</li><li>마지막 날이 토요일이나 공휴일이면 그다음 날에 끝납니다(제161조).</li></ul>
+    
+  </section>
+  <section class="extra">
+    <h2>이 계산기 결과와 민법 계산 비교</h2>
+    <p>2026년 7월 1일(수)에 &quot;30일 이내&quot;로 정했다면 첫날을 빼고 7월 2일부터 세므로 7월 31일(금)이 마지막 날입니다. 이 계산기에 7월 1일과 7월 31일을 넣으면 30일이 나와, 첫날을 빼는 민법 방식과 같은 값이 됩니다.</p>
+    
+    <div class="table-wrap"><table class="data-table">
+      <thead><tr><th scope="col">세는 방식</th><th scope="col">첫날을 세나요</th><th scope="col">2026-07-01부터 30일</th></tr></thead>
+      <tbody><tr><td>이 계산기(날짜 차이)</td><td>세지 않음</td><td>2026-07-31에 30일</td></tr>
+<tr><td>민법 기간 계산</td><td>세지 않음(0시 시작이면 셈)</td><td>2026-07-31 끝날 때 만료</td></tr>
+<tr><td>양 끝 포함 계산</td><td>셈</td><td>2026-07-30이 30일째</td></tr></tbody>
+    </table></div>
+  </section>
+  <section class="extra">
+    <h2>기념일과 디데이는 세는 방식이 다릅니다</h2>
+    <p>연애 기념일이나 아기 백일은 흔히 시작한 날을 1일로 셉니다. 그래서 같은 &quot;100일&quot;이라도 날짜 차이로는 99일 뒤가 됩니다. 2026년 3월 14일(토)에 시작했다면 100일째는 6월 21일(일)이고, 날짜 차이로 100일 뒤는 6월 22일(월)입니다.</p>
+    <p>기념일 날짜를 바로 구하려면 날짜 더하기 계산기에서 &quot;시작일을 1일로 세기&quot;를 켜세요. 시험이나 마감까지 남은 날처럼 오늘을 빼고 세는 디데이는 이 계산기 결과를 그대로 쓰면 됩니다.</p>
+    
+    
+  </section>
   
   <section class="related-tools">
     <h2>함께 쓰면 좋은 도구</h2>
@@ -133,15 +157,19 @@
 <details><summary>윤년도 계산되나요?</summary><p>네. 2월 29일이 있는 해도 실제 달력을 기준으로 계산합니다.</p></details>
 <details><summary>몇 주 며칠은 어떻게 나오나요?</summary><p>총 일수를 7로 나눈 몫이 주수이고, 나머지가 나머지 일수입니다. 예를 들어 17일은 2주와 나머지 3일로 표시됩니다.</p></details>
   </section>
-  <p class="updated">최종 수정일: 2026-10-22</p>
+  <section class="sources">
+    <h2>참고 자료</h2>
+    <ul><li><a href="https://www.law.go.kr/법령/민법" target="_blank" rel="noopener noreferrer">국가법령정보센터: 민법 (제157조 기간의 기산점, 제159조 기간의 만료점, 제160조 역에 의한 계산, 제161조 공휴일 등과 기간의 만료점)</a></li></ul>
+  </section>
+  <p class="updated">최종 수정일: 2026-12-02</p>
 </main>
 <footer class="site-footer">
   <p>입력하신 값은 저장되거나 서버로 전송되지 않습니다. 광고 서비스는 쿠키를 사용할 수 있습니다.</p>
   <p><a href="/ko/guides/">가이드</a> · <a href="/ko/about/">사이트 소개</a> · <a href="/ko/contact/">문의</a> · <a href="/ko/privacy/">개인정보처리방침</a></p>
 </footer>
 <script type="application/json" id="tool-labels">{"startLabel":"시작 날짜","endLabel":"종료 날짜","daysLabel":"일수","weeksLabel":"주수","resultLabel":"결과","errorEndBeforeStart":"종료 날짜가 시작 날짜보다 앞서 있습니다.","errorInvalidDate":"올바른 날짜를 입력해 주세요.","remainderLabel":"나머지 일수"}</script>
-<script src="/assets/logic/date.js?v=910c09b0"></script>
-<script src="/assets/common.js?v=910c09b0"></script>
-<script src="/assets/tools/date-diff.js?v=910c09b0" defer></script>
+<script src="/assets/logic/date.js?v=dd4cf74b"></script>
+<script src="/assets/common.js?v=dd4cf74b"></script>
+<script src="/assets/tools/date-diff.js?v=dd4cf74b" defer></script>
 </body>
 </html>

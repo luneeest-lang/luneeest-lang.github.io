@@ -24,11 +24,11 @@
   <meta property="og:image:height" content="630">
   <meta property="og:locale" content="ko_KR">
   <meta name="twitter:card" content="summary_large_image">
-  <script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"WebApplication","name":"중복 줄 제거","description":"여러 줄 목록에서 같은 줄을 찾아 처음 나온 줄만 남깁니다. 대소문자 무시 옵션도 있습니다.","url":"https://moatool.com/ko/dedupe-lines/","inLanguage":"ko","applicationCategory":"UtilitiesApplication","operatingSystem":"Any","browserRequirements":"Requires JavaScript","isAccessibleForFree":true,"offers":{"@type":"Offer","price":"0","priceCurrency":"KRW"},"dateModified":"2026-10-19","publisher":{"@id":"https://moatool.com/#organization"}},{"@type":"Organization","@id":"https://moatool.com/#organization","name":"모아툴","alternateName":["moatool","moatool.com"],"url":"https://moatool.com/","logo":"https://moatool.com/assets/apple-touch-icon.png"},{"@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"홈","item":"https://moatool.com/ko/"},{"@type":"ListItem","position":2,"name":"중복 줄 제거","item":"https://moatool.com/ko/dedupe-lines/"}]}]}</script>
-  <link rel="stylesheet" href="/assets/style.css?v=910c09b0">
-  <link rel="icon" href="/assets/favicon.svg?v=910c09b0" type="image/svg+xml">
+  <script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"WebApplication","name":"중복 줄 제거","description":"여러 줄 목록에서 같은 줄을 찾아 처음 나온 줄만 남깁니다. 대소문자 무시 옵션도 있습니다.","url":"https://moatool.com/ko/dedupe-lines/","inLanguage":"ko","applicationCategory":"UtilitiesApplication","operatingSystem":"Any","browserRequirements":"Requires JavaScript","isAccessibleForFree":true,"offers":{"@type":"Offer","price":"0","priceCurrency":"KRW"},"dateModified":"2026-12-02","publisher":{"@id":"https://moatool.com/#organization"}},{"@type":"Organization","@id":"https://moatool.com/#organization","name":"모아툴","alternateName":["moatool","moatool.com"],"url":"https://moatool.com/","logo":"https://moatool.com/assets/apple-touch-icon.png"},{"@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"홈","item":"https://moatool.com/ko/"},{"@type":"ListItem","position":2,"name":"중복 줄 제거","item":"https://moatool.com/ko/dedupe-lines/"}]}]}</script>
+  <link rel="stylesheet" href="/assets/style.css?v=dd4cf74b">
+  <link rel="icon" href="/assets/favicon.svg?v=dd4cf74b" type="image/svg+xml">
   <link rel="icon" href="/favicon.ico" sizes="48x48">
-  <link rel="apple-touch-icon" href="/assets/apple-touch-icon.png?v=910c09b0">
+  <link rel="apple-touch-icon" href="/assets/apple-touch-icon.png?v=dd4cf74b">
   <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-4375672351563367" crossorigin="anonymous"></script>
 </head>
 <body>
@@ -93,6 +93,30 @@
     <h2>알아 두세요</h2>
     <ul><li>글자와 공백이 정확히 같아야 같은 줄입니다. 줄 끝에 공백이 있으면 다른 줄로 보므로, 먼저 줄바꿈·공백 정리 도구로 공백을 정리하면 도움이 됩니다.</li><li>원래 순서는 유지됩니다.</li><li>엑셀 같은 표 데이터는 줄 전체를 비교하므로, 열 하나만 비교하려면 그 열만 복사해서 넣으세요.</li></ul>
   </section>
+  <section class="extra">
+    <h2>같아 보이지만 다른 줄로 보는 경우</h2>
+    <p>이 도구는 글자와 공백이 정확히 같은 줄만 중복으로 봅니다. 눈으로는 같아 보여도 아래처럼 다르면 둘 다 남습니다.</p>
+    
+    <div class="table-wrap"><table class="data-table">
+      <thead><tr><th scope="col">예</th><th scope="col">다른 점</th><th scope="col">해결 방법</th></tr></thead>
+      <tbody><tr><td>&quot;사과&quot;와 &quot;사과 &quot;</td><td>끝에 공백</td><td>줄바꿈 제거·공백 정리 도구로 먼저 정리</td></tr>
+<tr><td>&quot;Apple&quot;과 &quot;apple&quot;</td><td>대소문자</td><td>대소문자 무시 켜기</td></tr>
+<tr><td>&quot;010-1234-5678&quot;과 &quot;01012345678&quot;</td><td>표기 형식</td><td>하이픈을 넣거나 빼서 한 형식으로 통일</td></tr>
+<tr><td>&quot;서울시&quot;와 &quot;서울특별시&quot;</td><td>줄임말</td><td>한 가지 이름으로 바꾼 뒤 다시 실행</td></tr></tbody>
+    </table></div>
+  </section>
+  <section class="extra">
+    <h2>엑셀의 중복 제거와 다른 점</h2>
+    <p>엑셀의 &quot;데이터 &gt; 중복된 항목 제거&quot;는 표에서 고른 열을 기준으로 행을 지웁니다. 이 도구는 줄 전체를 비교하고, 처음 나온 순서를 그대로 두며, 몇 줄을 지웠는지 숫자로 보여 줍니다. 엑셀이 없는 휴대폰에서도 바로 쓸 수 있습니다.</p>
+    
+    
+  </section>
+  <section class="extra">
+    <h2>이럴 때 쓰세요</h2>
+    
+    <ul><li>여러 사람에게 받은 이메일 목록을 하나로 합칠 때: 합친 목록을 넣으면 겹치는 주소가 한 번만 남습니다.</li><li>출석·신청 명단에서 겹친 이름 찾기: 제거된 줄 수가 곧 두 번 이상 적힌 줄의 수입니다.</li><li>블로그 해시태그나 키워드 목록 정리: 대소문자 무시를 켜면 #Tip과 #tip도 하나로 합쳐집니다.</li></ul>
+    
+  </section>
   
   <section class="related-tools">
     <h2>함께 쓰면 좋은 도구</h2>
@@ -118,15 +142,15 @@
 <details><summary>공백만 다른 줄도 같은 줄인가요?</summary><p>아닙니다. 글자와 공백이 정확히 같아야 같은 줄로 봅니다.</p></details>
 <details><summary>입력한 목록이 저장되나요?</summary><p>저장되지 않습니다. 모든 처리는 브라우저 안에서 이뤄집니다.</p></details>
   </section>
-  <p class="updated">최종 수정일: 2026-10-19</p>
+  <p class="updated">최종 수정일: 2026-12-02</p>
 </main>
 <footer class="site-footer">
   <p>입력하신 값은 저장되거나 서버로 전송되지 않습니다. 광고 서비스는 쿠키를 사용할 수 있습니다.</p>
   <p><a href="/ko/guides/">가이드</a> · <a href="/ko/about/">사이트 소개</a> · <a href="/ko/contact/">문의</a> · <a href="/ko/privacy/">개인정보처리방침</a></p>
 </footer>
 <script type="application/json" id="tool-labels">{"inputLabel":"원본 목록","outputLabel":"중복 제거 결과","ignoreCaseLabel":"대소문자 무시","removedLabel":"제거된 줄 수"}</script>
-<script src="/assets/logic/text.js?v=910c09b0"></script>
-<script src="/assets/common.js?v=910c09b0"></script>
-<script src="/assets/tools/dedupe-lines.js?v=910c09b0" defer></script>
+<script src="/assets/logic/text.js?v=dd4cf74b"></script>
+<script src="/assets/common.js?v=dd4cf74b"></script>
+<script src="/assets/tools/dedupe-lines.js?v=dd4cf74b" defer></script>
 </body>
 </html>

@@ -3,13 +3,21 @@
   "title": "About moatool and How We Check Our Tools",
   "description": "Why these free calculators and text tools exist, how your input is handled, how results and explanations are checked, and what to keep in mind.",
   "h1": "About this site",
-  "updated": "2026-11-15",
+  "updated": "2026-12-02",
   "intro": "moatool is a free collection of calculators and text tools for everyday and workplace tasks. Everything works right away, with no install or sign-up.\n\nThis page explains how the site is run and how we check the results and explanations.",
   "sections": [
     {
       "heading": "What we offer",
       "paragraphs": [
-        "Thirteen calculators, including Korean take-home pay, annual leave, loan interest, Korean severance pay, Korean unemployment benefits, hourly-to-monthly wages, Korean age, military discharge dates, date math, pyeong, percentages, and BMI, plus four text tools: a character counter, case converter, line cleanup, and duplicate line remover. Each tool explains how it calculates, with examples and notes on reading the result."
+        "There are 28 tools in all. Eighteen calculators cover Korean take-home pay, loan interest, Korean severance pay, Korean unemployment benefits, annual leave, hourly-to-monthly wages, weekly holiday pay, parental leave pay, real estate brokerage fees, car tax, soldier savings, date differences, date math, Korean age, military discharge dates, BMI, pyeong, and percentages. Six text tools count characters, convert case, clean up lines, remove duplicate lines, collect special characters, and fix text typed on the wrong Korean or English keyboard layout. Four handy tools run a ladder game, spin a roulette wheel, make QR codes, and shrink image files.",
+        "Each tool explains how it calculates, with examples and notes on reading the result. We also publish seven English guides for foreign workers in Korea and ten Korean guides."
+      ]
+    },
+    {
+      "heading": "About the operator",
+      "paragraphs": [
+        "moatool started from a simple frustration: everyday calculations meant hopping between several websites. The name means \"gathered tools\" in Korean, and the goal is to keep common calculations in one place and show only results checked against official sources.",
+        "New tools and guides go live only after the operator has checked the source material and verified the results. If you spot a mistake or want a tool we do not have, please email us using the address below."
       ]
     },
     {
@@ -45,6 +53,9 @@
         "Major changes to the site."
       ],
       "items": [
+        "2026-12-02: Added an operator section and the current tool list to this page. Expanded several Korean tool pages with legal rules, reference tables, and tips.",
+        "2026-11-30: Added six handy tools (ladder game, roulette, special characters, keyboard layout converter, QR code maker, image compressor) and five calculators (weekly holiday pay, parental leave pay, brokerage fees, car tax, soldier savings). Redesigned the home page with search and category filters.",
+        "2026-11-25: Calculators now open with example values so results show right away. Added reference tables to the discharge date, Korean age, unemployment benefit, and severance calculators.",
         "2026-11-15: Added English guides for foreign workers on take-home pay, unemployment benefits, annual leave, and weekly holiday pay.",
         "2026-11-15: Unified the moatool name, added structured data, guide bylines, a take-home pay table by salary, a contact page, and comparison tables in guides.",
         "2026-11-13: Added a Korean annual leave calculator and legal age information on the Korean age pages.",

@@ -1045,3 +1045,33 @@ test('편의 도구는 홈의 편의 도구 묶음에 있고 결과 링크 공�
     assert.doesNotMatch(read(`ko/${slug}/index.html`), /data-share/, slug);
   }
 });
+
+test('도구 페이지는 추가 설명 섹션(문단·목록·표)을 그린다', () => {
+  const page = read('ko/date-diff/index.html');
+  const extra = page.match(/<section class="extra">[\s\S]*?<\/section>/);
+  assert.ok(extra, 'extra section');
+  assert.match(page, /<h2>법에서 기간을 세는 방법<\/h2>/);
+  assert.match(page, /<section class="extra">[\s\S]*?<table class="data-table">[\s\S]*?<\/table>/);
+});
+
+test('얇았던 한국어 도구 페이지마다 추가 설명 섹션이 있다', () => {
+  for (const slug of ['date-diff', 'percent', 'pyeong', 'char-count', 'case-convert', 'line-cleanup', 'dedupe-lines']) {
+    const count = (read(`ko/${slug}/index.html`).match(/<section class="extra">/g) || []).length;
+    assert.ok(count >= 2, `${slug}: ${count}`);
+  }
+});
+
+test('가이드 목록 페이지에 가이드 고르는 법 안내가 있다', () => {
+  const hub = read('ko/guides/index.html');
+  assert.match(hub, /<section class="extra">[\s\S]*?<h2>[^<]+<\/h2>/);
+});
+
+test('소개 페이지에 운영자 소개와 최신 도구 수가 있다', () => {
+  const about = read('ko/about/index.html');
+  assert.match(about, /<h2>운영자 소개<\/h2>/);
+  assert.match(about, /28개/);
+  assert.doesNotMatch(about, /계산기 13개/);
+  const en = read('en/about/index.html');
+  assert.match(en, /<h2>About the operator<\/h2>/);
+  assert.doesNotMatch(en, /Thirteen calculators/);
+});
