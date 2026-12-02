@@ -48,11 +48,14 @@ function ladderGame(names, results, random = Math.random) {
   if (names.length < 2 || names.length > 12) throw new RangeError('invalid_players');
   if (results.length !== names.length) throw new RangeError('count_mismatch');
   const rungs = generateLadder(names.length, LADDER_ROWS, random);
+  // A short ladder tends to drop people near where they started, so the results
+  // are also shuffled along the bottom. That makes every outcome equally likely.
+  const slots = pickRandom(results, results.length, random);
   const pairs = names.map((name, i) => {
     const end = traceLadder(rungs, i);
-    return { name, result: results[end], end };
+    return { name, result: slots[end], end };
   });
-  return { rungs, pairs };
+  return { rungs, slots, pairs };
 }
 
 function pickRandom(items, count, random = Math.random) {

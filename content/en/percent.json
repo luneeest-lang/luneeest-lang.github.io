@@ -41,5 +41,62 @@
     "Percent change and percentage points are different. Use percentage points for the difference between two rates.",
     "Raising and then lowering by the same percentage does not return the original value. Up 10% then down 10% leaves you 1% below where you started."
   ],
-  "updated": "2026-10-29"
+  "updated": "2026-12-02",
+  "sections": [
+    {
+      "heading": "Percent and percentage points are different",
+      "paragraphs": [
+        "The gap between two rates is measured in percentage points. If an interest rate rises from 3% to 4%, it went up by 1 percentage point, which is a 33.3% increase in the rate itself. News reports on interest rates, unemployment and approval ratings mix the two, so check which one is meant."
+      ],
+      "table": {
+        "headers": [
+          "Expression",
+          "Calculation",
+          "Result (3% to 4%)"
+        ],
+        "rows": [
+          [
+            "Difference (percentage points)",
+            "4 − 3",
+            "1 point"
+          ],
+          [
+            "Percent change",
+            "(4 − 3) ÷ 3 × 100",
+            "about 33.3%"
+          ]
+        ]
+      }
+    },
+    {
+      "heading": "Percent mistakes that are easy to make",
+      "paragraphs": [
+        "Percentages depend on their base, so you cannot simply add or subtract them in these cases."
+      ],
+      "table": {
+        "headers": [
+          "Situation",
+          "Common guess",
+          "Actual result"
+        ],
+        "rows": [
+          [
+            "30% off, then another 20% off",
+            "50% off",
+            "44% off (0.7 × 0.8 = 0.56)"
+          ],
+          [
+            "Up 50%, then down 50%",
+            "Back to the start",
+            "75% of the start (1.5 × 0.5 = 0.75)"
+          ],
+          [
+            "Undoing a 20% drop",
+            "Add 20%",
+            "Add 25% (100 ÷ 80 = 1.25)"
+          ]
+        ]
+      }
+    }
+  ]
 }

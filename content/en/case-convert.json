@@ -39,5 +39,42 @@
     "Proper nouns and acronyms such as iPhone or NASA may need to be fixed by hand after converting.",
     "Sentence case changes only the first letter of the whole text, not the first letter of each sentence."
   ],
-  "updated": "2026-10-22"
+  "updated": "2026-12-02",
+  "sections": [
+    {
+      "heading": "Title case rules depend on the style guide",
+      "paragraphs": [
+        "This tool's title case capitalizes every word. Most style guides keep short articles, conjunctions and prepositions such as a, an, the, and, of and in lowercase unless they come first, so fix those words by hand after converting.",
+        "Watch acronyms and brand names too. Names with fixed capitalization, such as NASA or iPhone, need to be restored after conversion."
+      ],
+      "table": {
+        "headers": [
+          "Original",
+          "This tool",
+          "Typical headline style"
+        ],
+        "rows": [
+          [
+            "the lord of the rings",
+            "The Lord Of The Rings",
+            "The Lord of the Rings"
+          ],
+          [
+            "nasa and iphone",
+            "Nasa And Iphone",
+            "NASA and iPhone"
+          ]
+        ]
+      }
+    },
+    {
+      "heading": "Good uses for this tool",
+      "items": [
+        "Undo text typed with Caps Lock on: sentence case turns \"hELLO wORLD\" into \"Hello world.\"",
+        "Match name formats: Korean forms and passports often write names in all capitals, while emails and résumés use normal capitalization.",
+        "Tidy lists: convert a mixed-case list to lowercase, then paste it into the duplicate line remover to drop repeated entries.",
+        "Code and settings: create constant names that are written in all capitals."
+      ]
+    }
+  ]
 }

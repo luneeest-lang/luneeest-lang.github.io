@@ -24,11 +24,11 @@
   <meta property="og:image:height" content="630">
   <meta property="og:locale" content="en_US">
   <meta name="twitter:card" content="summary_large_image">
-  <script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"WebApplication","name":"Ladder game","description":"Enter players and outcomes to build a random ladder (Korean sadari game). Tap a name to trace its path, or reveal every result at once.","url":"https://moatool.com/en/ladder-game/","inLanguage":"en","applicationCategory":"UtilitiesApplication","operatingSystem":"Any","browserRequirements":"Requires JavaScript","isAccessibleForFree":true,"offers":{"@type":"Offer","price":"0","priceCurrency":"KRW"},"dateModified":"2026-11-30","publisher":{"@id":"https://moatool.com/#organization"}},{"@type":"Organization","@id":"https://moatool.com/#organization","name":"모아툴","alternateName":["moatool","moatool.com"],"url":"https://moatool.com/","logo":"https://moatool.com/assets/apple-touch-icon.png"},{"@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Home","item":"https://moatool.com/en/"},{"@type":"ListItem","position":2,"name":"Ladder game","item":"https://moatool.com/en/ladder-game/"}]}]}</script>
-  <link rel="stylesheet" href="/assets/style.css?v=dd4cf74b">
-  <link rel="icon" href="/assets/favicon.svg?v=dd4cf74b" type="image/svg+xml">
+  <script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"WebApplication","@id":"https://moatool.com/en/ladder-game/#app","name":"Ladder game","description":"Enter players and outcomes to build a random ladder (Korean sadari game). Tap a name to trace its path, or reveal every result at once.","url":"https://moatool.com/en/ladder-game/","inLanguage":"en","applicationCategory":"UtilitiesApplication","operatingSystem":"Any","browserRequirements":"Requires JavaScript","isAccessibleForFree":true,"offers":{"@type":"Offer","price":"0","priceCurrency":"USD"},"dateModified":"2026-12-02","publisher":{"@id":"https://moatool.com/#organization"}},{"@type":"Organization","@id":"https://moatool.com/#organization","name":"모아툴","alternateName":["moatool","moatool.com"],"description":"모아툴(moatool.com)은 연봉 실수령액, 날짜, 만 나이 같은 생활 계산기와 공식 자료를 바탕으로 쓴 가이드를 무료로 제공하는 사이트입니다.","url":"https://moatool.com/","logo":"https://moatool.com/assets/apple-touch-icon.png","sameAs":["https://blog.naver.com/dcvok"]},{"@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Home","item":"https://moatool.com/en/"},{"@type":"ListItem","position":2,"name":"Ladder game","item":"https://moatool.com/en/ladder-game/"}]}]}</script>
+  <link rel="stylesheet" href="/assets/style.css?v=b7014d76">
+  <link rel="icon" href="/assets/favicon.svg?v=b7014d76" type="image/svg+xml">
   <link rel="icon" href="/favicon.ico" sizes="48x48">
-  <link rel="apple-touch-icon" href="/assets/apple-touch-icon.png?v=dd4cf74b">
+  <link rel="apple-touch-icon" href="/assets/apple-touch-icon.png?v=b7014d76">
   <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-4375672351563367" crossorigin="anonymous"></script>
 </head>
 <body>
@@ -91,6 +91,7 @@ Cleans up</textarea>
     <h2>How it works</h2>
     <p>One vertical line is drawn per player, and rungs are placed at random across ten levels. Two rungs never touch at the same level, because a player could not tell which way to go, and every pair of neighboring lines gets at least one rung.</p>
 <p>Each player walks down from the top and crosses over whenever a rung appears. Because of this rule no two players can land on the same outcome, so everyone receives exactly one.</p>
+<p>With random rungs alone, players tend to end up near the column they started in. So each new ladder also shuffles the order of the outcomes along the bottom, which gives every player the same chance at every outcome.</p>
   </section>
   <section class="example">
     <h2>Example</h2>
@@ -100,6 +101,20 @@ Cleans up</textarea>
   <section class="notes">
     <h2>Good to know</h2>
     <ul><li>Redrawing until you like the result is not fair. Agree on the number of rounds before you start.</li><li>Long names are shortened on the drawing. The full names appear in the result list.</li><li>Use it for light group decisions rather than draws involving money.</li></ul>
+  </section>
+  <section class="extra">
+    <h2>Is the ladder game really fair? 100,000 test games</h2>
+    <p>We ran the same code that draws this ladder for 100,000 games with four players and counted how often player 1 received each outcome. In a fair game every cell would be 25%.</p>
+    <p>A ladder with random rungs alone lets a player drift only a few columns, so the outcome right below the starting point came up more often. With 12 players, player 1 received outcome 1 in 27.9% of games, more than three times the fair 8.3%.</p>
+    <p>Since December 2026 the outcomes are also shuffled along the bottom. In the same test all 16 cells for four players landed between 24.7% and 25.2%, and with 12 players the chance of player 1 getting outcome 1 dropped to 8.3%.</p>
+    
+    <div class="table-wrap"><table class="data-table">
+      <thead><tr><th scope="col">Outcome for player 1</th><th scope="col">Random rungs only</th><th scope="col">Outcomes also shuffled (now)</th></tr></thead>
+      <tbody><tr><td>Outcome 1</td><td>28.3%</td><td>25.0%</td></tr>
+<tr><td>Outcome 2</td><td>26.5%</td><td>25.0%</td></tr>
+<tr><td>Outcome 3</td><td>23.6%</td><td>24.9%</td></tr>
+<tr><td>Outcome 4</td><td>21.5%</td><td>25.1%</td></tr></tbody>
+    </table></div>
   </section>
   
   <section class="related-tools">
@@ -126,15 +141,15 @@ Cleans up</textarea>
 <details><summary>Why must outcomes match the number of players?</summary><p>Each player ends at exactly one outcome, so the counts have to be equal. If most people should get nothing, repeat &#39;Pass&#39; on several lines.</p></details>
 <details><summary>Are the names saved or sent anywhere?</summary><p>No. The ladder is built in your browser and the names are never stored or sent.</p></details>
   </section>
-  <p class="updated">Last updated: 2026-11-30</p>
+  <p class="updated">Last updated: 2026-12-02</p>
 </main>
 <footer class="site-footer">
   <p>Values you enter are never stored or sent to a server. Advertising partners may use cookies.</p>
   <p><a href="/en/guides/">Guides</a> · <a href="/en/about/">About this site</a> · <a href="/en/contact/">Contact</a> · <a href="/en/privacy/">Privacy policy</a></p>
 </footer>
 <script type="application/json" id="tool-labels">{"namesLabel":"Players (one per line)","prizesLabel":"Outcomes (same number as players)","namesExample":"Alex\nJamie\nSam\nTaylor","prizesExample":"Buys coffee\nPass\nPass\nCleans up","revealAllLabel":"Reveal all results","reshuffleLabel":"New ladder","pickedLabel":"Selected player's result","allLabel":"All results","pickHint":"Tap a name on the ladder","errorPlayers":"Enter between 2 and 12 players.","errorCount":"Enter the same number of outcomes as players."}</script>
-<script src="/assets/logic/tools.js?v=dd4cf74b"></script>
-<script src="/assets/common.js?v=dd4cf74b"></script>
-<script src="/assets/tools/ladder-game.js?v=dd4cf74b" defer></script>
+<script src="/assets/logic/tools.js?v=b7014d76"></script>
+<script src="/assets/common.js?v=b7014d76"></script>
+<script src="/assets/tools/ladder-game.js?v=b7014d76" defer></script>
 </body>
 </html>

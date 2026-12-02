@@ -2,7 +2,7 @@ const { TOOL_FORMS, CALC_SLUGS, TEXT_SLUGS, HOME_GROUPS, POPULAR } = require('./
 const { TOOL_ICONS, icon } = require('./icons');
 const { CHAR_GROUPS } = require('./charsets');
 const { takeHomePay } = require('../../src/logic/salary');
-const { dischargeDate, koreanAge } = require('../../src/logic/date');
+const { dischargeDate, koreanAge, milestones } = require('../../src/logic/date');
 const { severancePeriod, severancePay, unemploymentBenefit, weeklyHolidayPay, parentalLeavePay } = require('../../src/logic/finance');
 const { brokerageFee, carTax, militarySavings } = require('../../src/logic/living');
 
@@ -137,7 +137,12 @@ function jsonLdTag(data) {
 }
 
 // Google shows the WebSite name as the site name in Korean results.
-const BRAND = { name: '모아툴', alternateName: ['moatool', 'moatool.com'] };
+const BRAND = {
+  name: '모아툴',
+  alternateName: ['moatool', 'moatool.com'],
+  description: '모아툴(moatool.com)은 연봉 실수령액, 날짜, 만 나이 같은 생활 계산기와 공식 자료를 바탕으로 쓴 가이드를 무료로 제공하는 사이트입니다.',
+  sameAs: ['https://blog.naver.com/dcvok'],
+};
 
 function organizationNode(origin) {
   return {
@@ -145,8 +150,10 @@ function organizationNode(origin) {
     '@id': `${origin}/#organization`,
     name: BRAND.name,
     alternateName: BRAND.alternateName,
+    description: BRAND.description,
     url: `${origin}/`,
     logo: `${origin}/assets/apple-touch-icon.png`,
+    sameAs: BRAND.sameAs,
   };
 }
 
@@ -348,18 +355,34 @@ function renderPresets(presets, labels) {
     </div>`;
 }
 
-// Filled in the browser from the start date, so it always shows the visitor's own dates.
-function renderMilestones(labels) {
+// Prefilled at build time from the build date (Korea time) so the table is in the HTML;
+// the browser then redraws it from the visitor's own start date.
+function buildDateKst() {
+  return new Date(Date.now() + 9 * 3600 * 1000).toISOString().slice(0, 10);
+}
+
+function renderMilestones(labels, lang, start = buildDateKst()) {
   const columns = ['colPeriod', 'colBefore', 'colAfter']
     .map((key) => `<th scope="col">${escapeHtml(labels[key])}</th>`)
     .join('');
-  return `<section class="milestones" id="milestones" hidden>
+  const dateFormat = new Intl.DateTimeFormat(lang, { year: 'numeric', month: 'long', day: 'numeric', timeZone: 'UTC' });
+  const shortWeekday = new Intl.DateTimeFormat(lang, { weekday: 'short', timeZone: 'UTC' });
+  const show = (ymd) => {
+    const date = new Date(`${ymd}T00:00:00Z`);
+    return `${dateFormat.format(date)} (${shortWeekday.format(date)})`;
+  };
+  const gap = /^[a-z]/i.test(labels.unitDays) ? ' ' : '';
+  const rows = milestones({ start }).rows
+    .map((row) => `<tr><th scope="row">${row.days}${gap}${escapeHtml(labels.unitDays)}</th><td>${escapeHtml(show(row.before.date))}</td><td>${escapeHtml(show(row.after.date))}</td></tr>`)
+    .join('');
+  const caption = labels.milestonesCaption.replace('{date}', dateFormat.format(new Date(`${start}T00:00:00Z`)));
+  return `<section class="milestones" id="milestones">
     <h2>${escapeHtml(labels.milestonesHeading)}</h2>
     <div class="milestones-wrap">
       <table>
-        <caption id="milestones-caption"></caption>
+        <caption id="milestones-caption">${escapeHtml(caption)}</caption>
         <thead><tr>${columns}</tr></thead>
-        <tbody id="milestones-body"></tbody>
+        <tbody id="milestones-body">${rows}</tbody>
       </table>
     </div>
   </section>`;
@@ -451,6 +474,7 @@ function renderToolPage({ lang, tool, ui, alternates, origin, relatedGuide, rela
     jsonLd: graph([
       {
         '@type': 'WebApplication',
+        '@id': `${origin}${alternates.paths[lang]}#app`,
         name: tool.h1,
         description: tool.description,
         url: origin + alternates.paths[lang],
@@ -459,7 +483,7 @@ function renderToolPage({ lang, tool, ui, alternates, origin, relatedGuide, rela
         operatingSystem: 'Any',
         browserRequirements: 'Requires JavaScript',
         isAccessibleForFree: true,
-        offers: { '@type': 'Offer', price: '0', priceCurrency: 'KRW' },
+        offers: { '@type': 'Offer', price: '0', priceCurrency: lang === 'ko' ? 'KRW' : 'USD' },
         dateModified: tool.updated,
         publisher: { '@id': `${origin}/#organization` },
       },
@@ -491,7 +515,7 @@ ${header({ lang, ui, alternates: alternates.paths })}
   </form>
   ${CALC_SLUGS.includes(tool.slug) ? renderShare(ui) : ''}
   ${form.schedule ? renderSchedule(labels) : ''}
-  ${form.milestones ? renderMilestones(labels) : ''}
+  ${form.milestones ? renderMilestones(labels, lang) : ''}
   ${form.salaryTable ? renderSalaryTable(tool, lang) : ''}
   ${(form.refTables || []).map((name) => renderRefTable(name, tool, lang)).join('\n  ')}
   <div class="intro">${paragraphs(tool.intro)}</div>
@@ -763,7 +787,7 @@ function renderTextSections(sections, className) {
     .join('\n  ');
 }
 
-function renderGuidePage({ lang, guide, ui, alternates, origin }) {
+function renderGuidePage({ lang, guide, ui, alternates, origin, relatedTools = [] }) {
   const cta = `<p><a class="cta" href="/${lang}/${escapeHtml(guide.toolSlug)}/">${escapeHtml(guide.ctaText)}</a></p>`;
   return `${head({
     lang,
@@ -805,6 +829,7 @@ ${header({ lang, ui, alternates: alternates.paths, fallback: `/${lang === 'ko' ?
   ${cta}
   ${renderTextSections(guide.sections)}
   ${cta}
+  ${renderRelatedTools(relatedTools, ui, lang)}
   ${renderReferences(guide, ui)}
 </main>
 ${footer(ui, lang)}
@@ -927,6 +952,21 @@ function renderPrivacyPage({ lang, page, ui, alternates, origin }) {
     origin,
     alternates: alternates.paths,
     siteName: ui.siteName,
+    jsonLd: graph([
+      {
+        '@type': 'WebPage',
+        name: page.h1,
+        description: page.description,
+        url: origin + alternates.paths[lang],
+        inLanguage: lang,
+        dateModified: page.updated,
+        publisher: { '@id': `${origin}/#organization` },
+      },
+      breadcrumbNode([
+        [ui.home, `${origin}/${lang}/`],
+        [page.h1, origin + alternates.paths[lang]],
+      ]),
+    ]),
   })}
 <body>
 ${header({ lang, ui, alternates: alternates.paths })}

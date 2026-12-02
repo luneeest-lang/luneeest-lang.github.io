@@ -56,5 +56,91 @@
       "url": "https://www.qrcode.com/en/"
     }
   ],
-  "updated": "2026-11-30"
+  "updated": "2026-12-02",
+  "sections": [
+    {
+      "heading": "How much each QR code version holds (error correction M)",
+      "paragraphs": [
+        "Letters, digits and symbols take 1 byte each, while Korean characters take 3 bytes each in UTF-8. Longer content needs a larger version with smaller cells, which is harder to scan at the same print size. This tool goes up to version 10, which holds 213 bytes."
+      ],
+      "table": {
+        "headers": [
+          "Version",
+          "Size (cells)",
+          "Max bytes",
+          "Korean-only text"
+        ],
+        "rows": [
+          [
+            "1",
+            "21×21",
+            "14",
+            "4 characters"
+          ],
+          [
+            "2",
+            "25×25",
+            "26",
+            "8 characters"
+          ],
+          [
+            "3",
+            "29×29",
+            "42",
+            "14 characters"
+          ],
+          [
+            "4",
+            "33×33",
+            "62",
+            "20 characters"
+          ],
+          [
+            "5",
+            "37×37",
+            "84",
+            "28 characters"
+          ],
+          [
+            "6",
+            "41×41",
+            "106",
+            "35 characters"
+          ],
+          [
+            "7",
+            "45×45",
+            "122",
+            "40 characters"
+          ],
+          [
+            "8",
+            "49×49",
+            "152",
+            "50 characters"
+          ],
+          [
+            "9",
+            "53×53",
+            "180",
+            "60 characters"
+          ],
+          [
+            "10",
+            "57×57",
+            "213",
+            "71 characters"
+          ]
+        ]
+      }
+    },
+    {
+      "heading": "How we checked these QR codes",
+      "items": [
+        "A decoding script we wrote read back 10 codes made by this tool, and every one returned exactly the text that went in.",
+        "On November 30, 2026 a code from this tool was scanned with a phone camera and opened the right address.",
+        "Removing tracking parameters such as ?utm_source= from a long link lowers the version, so the code stays readable when printed small."
+      ]
+    }
+  ]
 }

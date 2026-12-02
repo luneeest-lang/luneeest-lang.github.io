@@ -36,5 +36,48 @@
     "The original order is kept.",
     "Spreadsheet data is compared by the whole line. To compare one column, copy only that column."
   ],
-  "updated": "2026-10-22"
+  "updated": "2026-12-02",
+  "sections": [
+    {
+      "heading": "Lines that look the same but are not",
+      "paragraphs": [
+        "This tool treats lines as duplicates only when every character and space matches. Lines like these stay separate:"
+      ],
+      "table": {
+        "headers": [
+          "Example",
+          "Difference",
+          "Fix"
+        ],
+        "rows": [
+          [
+            "\"apple\" and \"apple \"",
+            "Trailing space",
+            "Run the line cleanup tool first"
+          ],
+          [
+            "\"Apple\" and \"apple\"",
+            "Capitalization",
+            "Turn on \"Ignore case\""
+          ],
+          [
+            "\"010-1234-5678\" and \"01012345678\"",
+            "Format",
+            "Add or remove hyphens so all lines match"
+          ],
+          [
+            "\"Seoul\" and \"Seoul City\"",
+            "Different name",
+            "Use one name, then run again"
+          ]
+        ]
+      }
+    },
+    {
+      "heading": "How this differs from Excel's Remove Duplicates",
+      "paragraphs": [
+        "Excel's Data > Remove Duplicates deletes rows based on the columns you pick. This tool compares whole lines, keeps the order in which lines first appear, and tells you how many lines were removed. It also works on a phone without a spreadsheet app."
+      ]
+    }
+  ]
 }

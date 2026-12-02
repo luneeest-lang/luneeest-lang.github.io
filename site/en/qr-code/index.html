@@ -24,11 +24,11 @@
   <meta property="og:image:height" content="630">
   <meta property="og:locale" content="en_US">
   <meta name="twitter:card" content="summary_large_image">
-  <script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"WebApplication","name":"QR code generator","description":"Enter a link or text to make a QR code and save it as a PNG. Free, no sign-up, no expiry, and your text never leaves your browser.","url":"https://moatool.com/en/qr-code/","inLanguage":"en","applicationCategory":"UtilitiesApplication","operatingSystem":"Any","browserRequirements":"Requires JavaScript","isAccessibleForFree":true,"offers":{"@type":"Offer","price":"0","priceCurrency":"KRW"},"dateModified":"2026-11-30","publisher":{"@id":"https://moatool.com/#organization"}},{"@type":"Organization","@id":"https://moatool.com/#organization","name":"모아툴","alternateName":["moatool","moatool.com"],"url":"https://moatool.com/","logo":"https://moatool.com/assets/apple-touch-icon.png"},{"@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Home","item":"https://moatool.com/en/"},{"@type":"ListItem","position":2,"name":"QR code generator","item":"https://moatool.com/en/qr-code/"}]}]}</script>
-  <link rel="stylesheet" href="/assets/style.css?v=dd4cf74b">
-  <link rel="icon" href="/assets/favicon.svg?v=dd4cf74b" type="image/svg+xml">
+  <script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"WebApplication","@id":"https://moatool.com/en/qr-code/#app","name":"QR code generator","description":"Enter a link or text to make a QR code and save it as a PNG. Free, no sign-up, no expiry, and your text never leaves your browser.","url":"https://moatool.com/en/qr-code/","inLanguage":"en","applicationCategory":"UtilitiesApplication","operatingSystem":"Any","browserRequirements":"Requires JavaScript","isAccessibleForFree":true,"offers":{"@type":"Offer","price":"0","priceCurrency":"USD"},"dateModified":"2026-12-02","publisher":{"@id":"https://moatool.com/#organization"}},{"@type":"Organization","@id":"https://moatool.com/#organization","name":"모아툴","alternateName":["moatool","moatool.com"],"description":"모아툴(moatool.com)은 연봉 실수령액, 날짜, 만 나이 같은 생활 계산기와 공식 자료를 바탕으로 쓴 가이드를 무료로 제공하는 사이트입니다.","url":"https://moatool.com/","logo":"https://moatool.com/assets/apple-touch-icon.png","sameAs":["https://blog.naver.com/dcvok"]},{"@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Home","item":"https://moatool.com/en/"},{"@type":"ListItem","position":2,"name":"QR code generator","item":"https://moatool.com/en/qr-code/"}]}]}</script>
+  <link rel="stylesheet" href="/assets/style.css?v=b7014d76">
+  <link rel="icon" href="/assets/favicon.svg?v=b7014d76" type="image/svg+xml">
   <link rel="icon" href="/favicon.ico" sizes="48x48">
-  <link rel="apple-touch-icon" href="/assets/apple-touch-icon.png?v=dd4cf74b">
+  <link rel="apple-touch-icon" href="/assets/apple-touch-icon.png?v=b7014d76">
   <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-4375672351563367" crossorigin="anonymous"></script>
 </head>
 <body>
@@ -94,6 +94,30 @@
     <h2>Good to know</h2>
     <ul><li>Do not crop the white margin (quiet zone) around the code. Without it the code may not scan.</li><li>Changing colors or placing a logo in the middle can stop the code from scanning. This tool uses plain black on white for the best results.</li><li>Before printing, scan the code with two or three different phones to make sure the right page opens.</li></ul>
   </section>
+  <section class="extra">
+    <h2>How much each QR code version holds (error correction M)</h2>
+    <p>Letters, digits and symbols take 1 byte each, while Korean characters take 3 bytes each in UTF-8. Longer content needs a larger version with smaller cells, which is harder to scan at the same print size. This tool goes up to version 10, which holds 213 bytes.</p>
+    
+    <div class="table-wrap"><table class="data-table">
+      <thead><tr><th scope="col">Version</th><th scope="col">Size (cells)</th><th scope="col">Max bytes</th><th scope="col">Korean-only text</th></tr></thead>
+      <tbody><tr><td>1</td><td>21×21</td><td>14</td><td>4 characters</td></tr>
+<tr><td>2</td><td>25×25</td><td>26</td><td>8 characters</td></tr>
+<tr><td>3</td><td>29×29</td><td>42</td><td>14 characters</td></tr>
+<tr><td>4</td><td>33×33</td><td>62</td><td>20 characters</td></tr>
+<tr><td>5</td><td>37×37</td><td>84</td><td>28 characters</td></tr>
+<tr><td>6</td><td>41×41</td><td>106</td><td>35 characters</td></tr>
+<tr><td>7</td><td>45×45</td><td>122</td><td>40 characters</td></tr>
+<tr><td>8</td><td>49×49</td><td>152</td><td>50 characters</td></tr>
+<tr><td>9</td><td>53×53</td><td>180</td><td>60 characters</td></tr>
+<tr><td>10</td><td>57×57</td><td>213</td><td>71 characters</td></tr></tbody>
+    </table></div>
+  </section>
+  <section class="extra">
+    <h2>How we checked these QR codes</h2>
+    
+    <ul><li>A decoding script we wrote read back 10 codes made by this tool, and every one returned exactly the text that went in.</li><li>On November 30, 2026 a code from this tool was scanned with a phone camera and opened the right address.</li><li>Removing tracking parameters such as ?utm_source= from a long link lowers the version, so the code stays readable when printed small.</li></ul>
+    
+  </section>
   
   <section class="related-tools">
     <h2>Related tools</h2>
@@ -123,15 +147,15 @@
     <h2>Sources</h2>
     <ul><li><a href="https://www.iso.org/standard/83389.html" target="_blank" rel="noopener noreferrer">ISO/IEC 18004:2024 QR Code bar code symbology specification</a></li><li><a href="https://www.qrcode.com/en/" target="_blank" rel="noopener noreferrer">QRcode.com by DENSO WAVE</a></li></ul>
   </section>
-  <p class="updated">Last updated: 2026-11-30</p>
+  <p class="updated">Last updated: 2026-12-02</p>
 </main>
 <footer class="site-footer">
   <p>Values you enter are never stored or sent to a server. Advertising partners may use cookies.</p>
   <p><a href="/en/guides/">Guides</a> · <a href="/en/about/">About this site</a> · <a href="/en/contact/">Contact</a> · <a href="/en/privacy/">Privacy policy</a></p>
 </footer>
 <script type="application/json" id="tool-labels">{"inputLabel":"Link or text","sizeLabel":"Image size","sizeSmall":"Small (256px, screens)","sizeMedium":"Medium (512px)","sizeLarge":"Large (1024px, print)","downloadLabel":"Save as PNG","infoLabel":"QR code","infoFormat":"Version {version} · {size}×{size} modules","bytesLabel":"Content size","bytesFormat":"{bytes} / {max} bytes","qrAlt":"Generated QR code","fileName":"qrcode","errorEmpty":"Enter a link or text for the QR code.","errorTooLong":"The text is too long. Keep it under 213 English characters or about 71 Korean characters."}</script>
-<script src="/assets/logic/qr.js?v=dd4cf74b"></script>
-<script src="/assets/common.js?v=dd4cf74b"></script>
-<script src="/assets/tools/qr-code.js?v=dd4cf74b" defer></script>
+<script src="/assets/logic/qr.js?v=b7014d76"></script>
+<script src="/assets/common.js?v=b7014d76"></script>
+<script src="/assets/tools/qr-code.js?v=b7014d76" defer></script>
 </body>
 </html>

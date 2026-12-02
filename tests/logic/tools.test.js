@@ -51,7 +51,25 @@ test('사다리 게임은 참가자와 결과를 짝지어 준다', () => {
   assert.equal(game.pairs.length, 3);
   assert.deepEqual(game.pairs.map((pair) => pair.name), ['A', 'B', 'C']);
   assert.deepEqual(game.pairs.map((pair) => pair.result).sort(), ['1', '2', '3']);
-  game.pairs.forEach((pair, i) => assert.equal(pair.result, ['1', '2', '3'][traceLadder(game.rungs, i)]));
+  assert.deepEqual([...game.slots].sort(), ['1', '2', '3']);
+  game.pairs.forEach((pair, i) => assert.equal(pair.result, game.slots[traceLadder(game.rungs, i)]));
+});
+
+test('사다리 게임은 누구나 각 결과를 같은 확률로 받는다', () => {
+  for (const players of [4, 12]) {
+    const names = Array.from({ length: players }, (_, i) => `P${i}`);
+    const results = Array.from({ length: players }, (_, i) => `R${i}`);
+    const games = 60000;
+    const counts = names.map(() => results.map(() => 0));
+    const random = seeded(players);
+    for (let g = 0; g < games; g += 1) {
+      ladderGame(names, results, random).pairs.forEach((pair, i) => { counts[i][results.indexOf(pair.result)] += 1; });
+    }
+    const fair = games / players;
+    for (const row of counts) {
+      for (const count of row) assert.ok(Math.abs(count - fair) / fair < 0.06, `${players}명: ${count} vs ${fair}`);
+    }
+  }
 });
 
 test('사다리 게임은 2~12명이고 결과 수가 참가자 수와 같아야 한다', () => {

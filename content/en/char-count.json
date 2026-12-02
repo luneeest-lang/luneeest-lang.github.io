@@ -41,5 +41,74 @@
     "If a form has its own character limit, compare with the number shown on that form, because systems differ in how they count line breaks and special characters.",
     "Services with byte limits may count differently, for example counting a line break as 2 bytes. Check the rules of the service you are writing for."
   ],
-  "updated": "2026-10-29"
+  "updated": "2026-12-02",
+  "sections": [
+    {
+      "heading": "What each kind of character counts as",
+      "paragraphs": [
+        "The same text can give different numbers depending on what is counted. These are the values this tool shows for a single character."
+      ],
+      "table": {
+        "headers": [
+          "Character",
+          "Characters",
+          "Bytes (2 per non-ASCII)",
+          "Bytes (UTF-8)"
+        ],
+        "rows": [
+          [
+            "Korean (가)",
+            "1",
+            "2",
+            "3"
+          ],
+          [
+            "Letter (a)",
+            "1",
+            "1",
+            "1"
+          ],
+          [
+            "Digit (1)",
+            "1",
+            "1",
+            "1"
+          ],
+          [
+            "Space",
+            "1",
+            "1",
+            "1"
+          ],
+          [
+            "Line break",
+            "1",
+            "1",
+            "1"
+          ],
+          [
+            "Circled number (①)",
+            "1",
+            "2",
+            "3"
+          ],
+          [
+            "Emoji (😀)",
+            "2",
+            "2",
+            "4"
+          ]
+        ]
+      }
+    },
+    {
+      "heading": "Before you submit",
+      "items": [
+        "Blank lines or spaces at the end of pasted text raise the count with spaces. Clean them with the line cleanup tool and count again.",
+        "Curly quotes (“ ”), the ellipsis character (…) and the middle dot (·) are one character each, but 2 bytes in the \"2 per non-ASCII\" count. If a byte limit is tight, straight quotes (\") and three periods (...) are shorter.",
+        "Korean job applications often set a limit in characters or in bytes. If the site's own counter shows a different number from this tool, follow the site. Some count a line break as 2 bytes or skip spaces.",
+        "If the rule says \"1,000 characters including spaces,\" read the characters (with spaces) box. If it says \"excluding spaces,\" read the other one."
+      ]
+    }
+  ]
 }

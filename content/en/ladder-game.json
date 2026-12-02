@@ -36,12 +36,51 @@
     "errorPlayers": "Enter between 2 and 12 players.",
     "errorCount": "Enter the same number of outcomes as players."
   },
-  "formula": "One vertical line is drawn per player, and rungs are placed at random across ten levels. Two rungs never touch at the same level, because a player could not tell which way to go, and every pair of neighboring lines gets at least one rung.\n\nEach player walks down from the top and crosses over whenever a rung appears. Because of this rule no two players can land on the same outcome, so everyone receives exactly one.",
+  "formula": "One vertical line is drawn per player, and rungs are placed at random across ten levels. Two rungs never touch at the same level, because a player could not tell which way to go, and every pair of neighboring lines gets at least one rung.\n\nEach player walks down from the top and crosses over whenever a rung appears. Because of this rule no two players can land on the same outcome, so everyone receives exactly one.\n\nWith random rungs alone, players tend to end up near the column they started in. So each new ladder also shuffles the order of the outcomes along the bottom, which gives every player the same chance at every outcome.",
   "example": "With Alex, Jamie, Sam and Taylor as players and Buys coffee, Pass, Pass, Cleans up as outcomes, you get a ladder with four lines. Tap Alex to see the path drawn in blue and a result such as 'Alex → Pass'.\n\nTo play another round with the same people, press 'New ladder'. The rungs are redrawn, so the results change.",
   "notes": [
     "Redrawing until you like the result is not fair. Agree on the number of rounds before you start.",
     "Long names are shortened on the drawing. The full names appear in the result list.",
     "Use it for light group decisions rather than draws involving money."
   ],
-  "updated": "2026-11-30"
+  "updated": "2026-12-02",
+  "sections": [
+    {
+      "heading": "Is the ladder game really fair? 100,000 test games",
+      "paragraphs": [
+        "We ran the same code that draws this ladder for 100,000 games with four players and counted how often player 1 received each outcome. In a fair game every cell would be 25%.",
+        "A ladder with random rungs alone lets a player drift only a few columns, so the outcome right below the starting point came up more often. With 12 players, player 1 received outcome 1 in 27.9% of games, more than three times the fair 8.3%.",
+        "Since December 2026 the outcomes are also shuffled along the bottom. In the same test all 16 cells for four players landed between 24.7% and 25.2%, and with 12 players the chance of player 1 getting outcome 1 dropped to 8.3%."
+      ],
+      "table": {
+        "headers": [
+          "Outcome for player 1",
+          "Random rungs only",
+          "Outcomes also shuffled (now)"
+        ],
+        "rows": [
+          [
+            "Outcome 1",
+            "28.3%",
+            "25.0%"
+          ],
+          [
+            "Outcome 2",
+            "26.5%",
+            "25.0%"
+          ],
+          [
+            "Outcome 3",
+            "23.6%",
+            "24.9%"
+          ],
+          [
+            "Outcome 4",
+            "21.5%",
+            "25.1%"
+          ]
+        ]
+      }
+    }
+  ]
 }

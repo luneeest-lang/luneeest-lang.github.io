@@ -299,7 +299,14 @@ function buildSite({ rootDir, outDir, origin = SITE_ORIGIN, config = loadConfig(
       writePage(
         outDir,
         `${lang}/guides/${guide.slug}/index.html`,
-        renderGuidePage({ lang, guide, ui: ui[lang], alternates, origin })
+        renderGuidePage({
+          lang,
+          guide,
+          ui: ui[lang],
+          alternates,
+          origin,
+          relatedTools: (RELATED_TOOLS[guide.toolSlug] || []).map((other) => tools[lang][other]),
+        })
       );
       pages += 1;
       sitemapEntries.push({ lang, paths: alternates.paths, lastmod: guide.updated });

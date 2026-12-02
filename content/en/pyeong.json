@@ -39,5 +39,124 @@
     "Korean apartment \"pyeong types\" usually describe supply area, which includes shared spaces, so they are larger than the exclusive area converted to pyeong.",
     "Contracts and official records in Korea state area in square meters. Use those figures when signing anything."
   ],
-  "updated": "2026-10-29"
+  "updated": "2026-12-02",
+  "sections": [
+    {
+      "heading": "Common pyeong sizes in square meters",
+      "paragraphs": [
+        "Calculated with 1 pyeong = 400/121 m² and rounded to two decimals, the same as the converter."
+      ],
+      "table": {
+        "headers": [
+          "Pyeong",
+          "Square meters (m²)"
+        ],
+        "rows": [
+          [
+            "10",
+            "33.06"
+          ],
+          [
+            "15",
+            "49.59"
+          ],
+          [
+            "18",
+            "59.50"
+          ],
+          [
+            "20",
+            "66.12"
+          ],
+          [
+            "24",
+            "79.34"
+          ],
+          [
+            "25",
+            "82.64"
+          ],
+          [
+            "30",
+            "99.17"
+          ],
+          [
+            "32",
+            "105.79"
+          ],
+          [
+            "34",
+            "112.40"
+          ],
+          [
+            "40",
+            "132.23"
+          ],
+          [
+            "50",
+            "165.29"
+          ]
+        ]
+      }
+    },
+    {
+      "heading": "Sizes you will see in Korean listings",
+      "paragraphs": [
+        "Apartment listings and contracts state the exclusive area in square meters. Converted to pyeong, the most common sizes are:"
+      ],
+      "table": {
+        "headers": [
+          "Square meters (m²)",
+          "Pyeong"
+        ],
+        "rows": [
+          [
+            "33",
+            "9.98"
+          ],
+          [
+            "49",
+            "14.82"
+          ],
+          [
+            "59",
+            "17.85"
+          ],
+          [
+            "74",
+            "22.39"
+          ],
+          [
+            "84",
+            "25.41"
+          ],
+          [
+            "102",
+            "30.86"
+          ],
+          [
+            "114",
+            "34.48"
+          ],
+          [
+            "135",
+            "40.84"
+          ]
+        ]
+      }
+    },
+    {
+      "heading": "Why listings show square meters but people say pyeong",
+      "paragraphs": [
+        "The Measures Act bans units outside the legal system of measurement in measuring and advertising (Article 6, Paragraph 2), and allows them only alongside legal units under set conditions (Article 6, Paragraph 3). Pyeong is not an SI unit, so official documents and ads use square meters, and pyeong appears only as a reference.",
+        "When a sales ad says an apartment is \"a 34-pyeong type,\" that size usually includes shared areas such as hallways and stairs. It is larger than the exclusive floor area converted to pyeong. To compare real living space, convert the exclusive area in square meters from the contract or the property register."
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "title": "Korean Law Information Center: Measures Act (Articles 4 and 6)",
+      "url": "https://www.law.go.kr/법령/계량에관한법률"
+    }
+  ]
 }

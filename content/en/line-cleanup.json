@@ -35,5 +35,46 @@
     "The join option puts one space between the old lines. Check the result if the text had words split across lines.",
     "It works well for text copied from PDFs and web pages."
   ],
-  "updated": "2026-10-22"
+  "updated": "2026-12-02",
+  "sections": [
+    {
+      "heading": "Why text copied from a PDF breaks mid-sentence",
+      "paragraphs": [
+        "Many PDFs store text as the lines you see on the page. When you copy it, every visual line ends with a line break, even in the middle of a sentence.",
+        "Turn on \"Remove line breaks and join into one line\" to join those lines with single spaces into one paragraph. Paragraph breaks disappear too, so paste one paragraph at a time if the text has several."
+      ]
+    },
+    {
+      "heading": "Recommended settings",
+      "table": {
+        "headers": [
+          "Situation",
+          "Join into one line",
+          "Result"
+        ],
+        "rows": [
+          [
+            "One PDF paragraph into an email or document",
+            "On",
+            "Broken lines become one paragraph"
+          ],
+          [
+            "Text with several paragraphs",
+            "Off",
+            "Only one blank line stays between paragraphs"
+          ],
+          [
+            "A list copied from a spreadsheet or web page",
+            "Off",
+            "Spaces at the start and end of each line are removed"
+          ],
+          [
+            "A keyword list for a search box",
+            "On",
+            "One line separated by spaces"
+          ]
+        ]
+      }
+    }
+  ]
 }

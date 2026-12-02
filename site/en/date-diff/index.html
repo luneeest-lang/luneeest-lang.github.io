@@ -24,11 +24,11 @@
   <meta property="og:image:height" content="630">
   <meta property="og:locale" content="en_US">
   <meta name="twitter:card" content="summary_large_image">
-  <script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"WebApplication","name":"Date difference calculator","description":"Enter a start and end date to get the number of days and weeks between them. Leap years are included.","url":"https://moatool.com/en/date-diff/","inLanguage":"en","applicationCategory":"UtilitiesApplication","operatingSystem":"Any","browserRequirements":"Requires JavaScript","isAccessibleForFree":true,"offers":{"@type":"Offer","price":"0","priceCurrency":"KRW"},"dateModified":"2026-10-22","publisher":{"@id":"https://moatool.com/#organization"}},{"@type":"Organization","@id":"https://moatool.com/#organization","name":"모아툴","alternateName":["moatool","moatool.com"],"url":"https://moatool.com/","logo":"https://moatool.com/assets/apple-touch-icon.png"},{"@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Home","item":"https://moatool.com/en/"},{"@type":"ListItem","position":2,"name":"Date difference calculator","item":"https://moatool.com/en/date-diff/"}]}]}</script>
-  <link rel="stylesheet" href="/assets/style.css?v=dd4cf74b">
-  <link rel="icon" href="/assets/favicon.svg?v=dd4cf74b" type="image/svg+xml">
+  <script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"WebApplication","@id":"https://moatool.com/en/date-diff/#app","name":"Date difference calculator","description":"Enter a start and end date to get the number of days and weeks between them. Leap years are included.","url":"https://moatool.com/en/date-diff/","inLanguage":"en","applicationCategory":"UtilitiesApplication","operatingSystem":"Any","browserRequirements":"Requires JavaScript","isAccessibleForFree":true,"offers":{"@type":"Offer","price":"0","priceCurrency":"USD"},"dateModified":"2026-12-02","publisher":{"@id":"https://moatool.com/#organization"}},{"@type":"Organization","@id":"https://moatool.com/#organization","name":"모아툴","alternateName":["moatool","moatool.com"],"description":"모아툴(moatool.com)은 연봉 실수령액, 날짜, 만 나이 같은 생활 계산기와 공식 자료를 바탕으로 쓴 가이드를 무료로 제공하는 사이트입니다.","url":"https://moatool.com/","logo":"https://moatool.com/assets/apple-touch-icon.png","sameAs":["https://blog.naver.com/dcvok"]},{"@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Home","item":"https://moatool.com/en/"},{"@type":"ListItem","position":2,"name":"Date difference calculator","item":"https://moatool.com/en/date-diff/"}]}]}</script>
+  <link rel="stylesheet" href="/assets/style.css?v=b7014d76">
+  <link rel="icon" href="/assets/favicon.svg?v=b7014d76" type="image/svg+xml">
   <link rel="icon" href="/favicon.ico" sizes="48x48">
-  <link rel="apple-touch-icon" href="/assets/apple-touch-icon.png?v=dd4cf74b">
+  <link rel="apple-touch-icon" href="/assets/apple-touch-icon.png?v=b7014d76">
   <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-4375672351563367" crossorigin="anonymous"></script>
 </head>
 <body>
@@ -108,6 +108,30 @@
     <h2>Good to know</h2>
     <ul><li>The result is the end date minus the start date, so neither endpoint is counted as an extra day. For an inclusive count that includes both the first and the last day, add 1. For example, January 1 to January 3 inclusive is 3 days.</li><li>To count down to a deadline, enter today&#39;s date as the start date and the target date as the end date.</li><li>An end date earlier than the start date shows a message instead of a negative number.</li></ul>
   </section>
+  <section class="extra">
+    <h2>How Korean law counts a period of days</h2>
+    <p>When a Korean contract, notice or law says &quot;within 30 days&quot; or &quot;within one month,&quot; the period is counted under the Civil Act. Four rules cover most cases.</p>
+    <ul><li>The first day is not counted (Civil Act, Article 157), unless the period starts at midnight.</li><li>A period ends when its last day ends (Article 159).</li><li>Periods in weeks, months or years follow the calendar. They end on the day before the same date in the last week, month or year, and on the last day of that month if the date does not exist (Article 160).</li><li>If the last day is a Saturday or a public holiday, the period ends on the next day (Article 161).</li></ul>
+    
+  </section>
+  <section class="extra">
+    <h2>This calculator compared with the legal count</h2>
+    <p>Suppose you get a notice on Wednesday, July 1, 2026 that gives you &quot;30 days.&quot; Counting starts on July 2, so the last day is Friday, July 31. Entering July 1 and July 31 in this calculator also returns 30 days, which matches the Civil Act method.</p>
+    
+    <div class="table-wrap"><table class="data-table">
+      <thead><tr><th scope="col">Method</th><th scope="col">Is the first day counted?</th><th scope="col">30 days from 2026-07-01</th></tr></thead>
+      <tbody><tr><td>This calculator (date difference)</td><td>No</td><td>30 days on 2026-07-31</td></tr>
+<tr><td>Korean Civil Act</td><td>No (yes if it starts at midnight)</td><td>Expires at the end of 2026-07-31</td></tr>
+<tr><td>Inclusive count</td><td>Yes</td><td>Day 30 is 2026-07-30</td></tr></tbody>
+    </table></div>
+  </section>
+  <section class="extra">
+    <h2>Anniversaries in Korea count the first day</h2>
+    <p>Couples and parents in Korea usually count the first day as day 1, so a &quot;100th day&quot; falls 99 days after the start. If you started on Saturday, March 14, 2026, day 100 is Sunday, June 21, while 100 days later by date difference is Monday, June 22.</p>
+    <p>For anniversary dates, use the add days to a date calculator with &quot;Count the start date as day 1&quot; turned on. For a countdown to an exam or a deadline, use this calculator as is.</p>
+    
+    
+  </section>
   
   <section class="related-tools">
     <h2>Related tools</h2>
@@ -133,15 +157,19 @@
 <details><summary>Are leap years handled?</summary><p>Yes. Calculations use the real calendar, including February 29.</p></details>
 <details><summary>How are weeks and days calculated?</summary><p>Weeks are the total days divided by 7, and the remainder is the leftover days.</p></details>
   </section>
-  <p class="updated">Last updated: 2026-10-22</p>
+  <section class="sources">
+    <h2>Sources</h2>
+    <ul><li><a href="https://www.law.go.kr/법령/민법" target="_blank" rel="noopener noreferrer">Korean Law Information Center: Civil Act (Articles 157, 159, 160, 161)</a></li></ul>
+  </section>
+  <p class="updated">Last updated: 2026-12-02</p>
 </main>
 <footer class="site-footer">
   <p>Values you enter are never stored or sent to a server. Advertising partners may use cookies.</p>
   <p><a href="/en/guides/">Guides</a> · <a href="/en/about/">About this site</a> · <a href="/en/contact/">Contact</a> · <a href="/en/privacy/">Privacy policy</a></p>
 </footer>
 <script type="application/json" id="tool-labels">{"startLabel":"Start date","endLabel":"End date","daysLabel":"Days","weeksLabel":"Weeks","resultLabel":"Result","errorEndBeforeStart":"The end date is before the start date.","errorInvalidDate":"Enter a valid date.","remainderLabel":"Leftover days"}</script>
-<script src="/assets/logic/date.js?v=dd4cf74b"></script>
-<script src="/assets/common.js?v=dd4cf74b"></script>
-<script src="/assets/tools/date-diff.js?v=dd4cf74b" defer></script>
+<script src="/assets/logic/date.js?v=b7014d76"></script>
+<script src="/assets/common.js?v=b7014d76"></script>
+<script src="/assets/tools/date-diff.js?v=b7014d76" defer></script>
 </body>
 </html>

@@ -514,6 +514,17 @@ test('날짜 더하기 페이지에 빠른 입력 버튼과 주요 날짜 표가
   }
 });
 
+test('날짜 더하기 주요 날짜 표는 빌드할 때 미리 채워져 HTML에서도 보인다', () => {
+  for (const lang of ['ko', 'en']) {
+    const page = read(`${lang}/date-add/index.html`);
+    assert.doesNotMatch(page, /<section class="milestones" id="milestones" hidden>/, lang);
+    const body = page.match(/<tbody id="milestones-body">([\s\S]*?)<\/tbody>/)[1];
+    assert.equal((body.match(/<tr>/g) || []).length, 5, lang);
+    assert.match(body, /<th scope="row">1000\s?(일|days)<\/th>/, lang);
+    assert.match(page, /<caption id="milestones-caption">[^<]*\d{4}[^<]*<\/caption>/, lang);
+  }
+});
+
 test('글자수 세기 페이지에 바이트 결과 칸이 있다', () => {
   const page = read('ko/char-count/index.html');
   assert.match(page, /<output id="bytesKr">/);
@@ -1059,6 +1070,77 @@ test('얇았던 한국어 도구 페이지마다 추가 설명 섹션이 있다'
     const count = (read(`ko/${slug}/index.html`).match(/<section class="extra">/g) || []).length;
     assert.ok(count >= 2, `${slug}: ${count}`);
   }
+});
+
+test('편의 도구 한국어 페이지마다 표가 든 추가 설명 섹션이 있다', () => {
+  for (const slug of ['ladder-game', 'roulette', 'special-characters', 'keyboard-convert', 'qr-code', 'image-compress']) {
+    const page = read(`ko/${slug}/index.html`);
+    const count = (page.match(/<section class="extra">/g) || []).length;
+    assert.ok(count >= 2, `${slug}: ${count}`);
+    assert.match(page, /<section class="extra">[\s\S]*?<table class="data-table">/, slug);
+  }
+});
+
+test('이미지 용량 줄이기에는 실측 근거 없는 결과 용량 숫자를 쓰지 않는다', () => {
+  assert.doesNotMatch(read('ko/image-compress/index.html'), /400~600KB/);
+  assert.doesNotMatch(read('en/image-compress/index.html'), /400 to 600 KB/);
+});
+
+test('영어 사다리·QR 페이지에도 공정성 실험·용량 표가 있다', () => {
+  for (const slug of ['ladder-game', 'qr-code']) {
+    assert.match(read(`en/${slug}/index.html`), /<section class="extra">[\s\S]*?<table class="data-table">/, slug);
+  }
+});
+
+test('영어 텍스트·단위 도구와 가이드 목록에도 추가 설명 섹션이 있다', () => {
+  for (const slug of ['date-diff', 'percent', 'pyeong', 'char-count', 'case-convert', 'line-cleanup', 'dedupe-lines']) {
+    const count = (read(`en/${slug}/index.html`).match(/<section class="extra">/g) || []).length;
+    assert.ok(count >= 2, `en ${slug}: ${count}`);
+  }
+  assert.match(read('en/guides/index.html'), /<section class="extra">[\s\S]*?<h2>[^<]+<\/h2>/);
+});
+
+function jsonLdNodes(page) {
+  const match = page.match(/<script type="application\/ld\+json">([\s\S]*?)<\/script>/);
+  if (!match) return [];
+  const data = JSON.parse(match[1]);
+  return data['@graph'] || [data];
+}
+
+test('Organization 구조화 데이터에 소개 문장과 공식 채널 링크가 있다', () => {
+  const org = jsonLdNodes(read('ko/index.html')).find((node) => node['@type'] === 'Organization');
+  assert.ok(org.description && org.description.includes('moatool.com'));
+  assert.deepEqual(org.sameAs, ['https://blog.naver.com/dcvok']);
+});
+
+test('도구 구조화 데이터는 @id가 있고 영어 페이지 통화는 USD다', () => {
+  const ko = jsonLdNodes(read('ko/bmi/index.html')).find((node) => node['@type'] === 'WebApplication');
+  const en = jsonLdNodes(read('en/bmi/index.html')).find((node) => node['@type'] === 'WebApplication');
+  assert.equal(ko['@id'], 'https://moatool.com/ko/bmi/#app');
+  assert.equal(ko.offers.priceCurrency, 'KRW');
+  assert.equal(en.offers.priceCurrency, 'USD');
+});
+
+test('개인정보처리방침에도 구조화 데이터가 있다', () => {
+  for (const lang of ['ko', 'en']) {
+    const nodes = jsonLdNodes(read(`${lang}/privacy/index.html`));
+    assert.ok(nodes.some((node) => node['@type'] === 'WebPage'), lang);
+    assert.ok(nodes.some((node) => node['@type'] === 'BreadcrumbList'), lang);
+  }
+});
+
+test('가이드 아래에 함께 쓰면 좋은 도구 카드가 있다', () => {
+  for (const path of ['ko/guides/severance/index.html', 'en/guides/korean-severance-pay/index.html']) {
+    const section = read(path).match(/<section class="related-tools">[\s\S]*?<\/section>/);
+    assert.ok(section, path);
+    assert.ok((section[0].match(/class="tool-card"/g) || []).length >= 2, path);
+  }
+});
+
+test('영어 나이 가이드는 12월 31일생이 그날 19세가 된다고 바르게 쓴다', () => {
+  const page = read('en/guides/korean-age-explained/index.html');
+  assert.doesNotMatch(page, /still 18 until December 31, 2026/);
+  assert.match(page, /turn 19 on December 31, 2026/);
 });
 
 test('가이드 목록 페이지에 가이드 고르는 법 안내가 있다', () => {

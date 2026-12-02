@@ -53,11 +53,11 @@
     "errorFailed": "The image could not be processed. For very large photos, choose a smaller long side and try again."
   },
   "formula": "The photo is opened in your browser. If its long side is larger than the size you chose, it is scaled down with the same aspect ratio: a 4000×3000 photo at 1920px becomes 1920×1440. The scaled image is drawn on a canvas, the browser's built-in drawing surface, and saved as JPG or WebP at the chosen quality.\n\nFile size grows roughly with width × height, so halving the long side cuts the size to about a quarter. Lower quality removes fine detail that is hard to notice, shrinking the file further.",
-  "example": "A 4032×3024 phone photo of 3.2 MB saved at 1920px, 80% quality, JPG becomes 1920×1440 and roughly 400 to 600 KB, more than 80% smaller.\n\nThat is enough for most forms that ask for 'under 1 MB'. If it is still too large, try 1280px at 70%.",
+  "example": "A 4032×3024 phone photo saved at 1920px becomes 1920×1440, about 23% of the original pixel count, and saving at 80% quality usually shrinks the file further. The exact result depends on what is in the photo, so the new size and the saving compared with the original appear right after it is processed.\n\nFor forms that ask for 'under 1 MB', start with 1920px at 80%. If it is still too large, try 1280px at 70%.",
   "notes": [
     "iPhone HEIC photos may not open in some browsers. Export them as JPG from the Photos app first.",
     "Saving again removes metadata such as location and camera details, which is good for privacy.",
     "Photos that are already heavily compressed may not get smaller, or may even grow. Use the original in that case."
   ],
-  "updated": "2026-11-30"
+  "updated": "2026-12-02"
 }

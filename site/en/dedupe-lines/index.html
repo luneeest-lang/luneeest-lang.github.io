@@ -24,11 +24,11 @@
   <meta property="og:image:height" content="630">
   <meta property="og:locale" content="en_US">
   <meta name="twitter:card" content="summary_large_image">
-  <script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"WebApplication","name":"Remove duplicate lines","description":"Remove repeated lines from a list and keep only the first occurrence. Case-insensitive matching is available.","url":"https://moatool.com/en/dedupe-lines/","inLanguage":"en","applicationCategory":"UtilitiesApplication","operatingSystem":"Any","browserRequirements":"Requires JavaScript","isAccessibleForFree":true,"offers":{"@type":"Offer","price":"0","priceCurrency":"KRW"},"dateModified":"2026-10-22","publisher":{"@id":"https://moatool.com/#organization"}},{"@type":"Organization","@id":"https://moatool.com/#organization","name":"모아툴","alternateName":["moatool","moatool.com"],"url":"https://moatool.com/","logo":"https://moatool.com/assets/apple-touch-icon.png"},{"@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Home","item":"https://moatool.com/en/"},{"@type":"ListItem","position":2,"name":"Remove duplicate lines","item":"https://moatool.com/en/dedupe-lines/"}]}]}</script>
-  <link rel="stylesheet" href="/assets/style.css?v=dd4cf74b">
-  <link rel="icon" href="/assets/favicon.svg?v=dd4cf74b" type="image/svg+xml">
+  <script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"WebApplication","@id":"https://moatool.com/en/dedupe-lines/#app","name":"Remove duplicate lines","description":"Remove repeated lines from a list and keep only the first occurrence. Case-insensitive matching is available.","url":"https://moatool.com/en/dedupe-lines/","inLanguage":"en","applicationCategory":"UtilitiesApplication","operatingSystem":"Any","browserRequirements":"Requires JavaScript","isAccessibleForFree":true,"offers":{"@type":"Offer","price":"0","priceCurrency":"USD"},"dateModified":"2026-12-02","publisher":{"@id":"https://moatool.com/#organization"}},{"@type":"Organization","@id":"https://moatool.com/#organization","name":"모아툴","alternateName":["moatool","moatool.com"],"description":"모아툴(moatool.com)은 연봉 실수령액, 날짜, 만 나이 같은 생활 계산기와 공식 자료를 바탕으로 쓴 가이드를 무료로 제공하는 사이트입니다.","url":"https://moatool.com/","logo":"https://moatool.com/assets/apple-touch-icon.png","sameAs":["https://blog.naver.com/dcvok"]},{"@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Home","item":"https://moatool.com/en/"},{"@type":"ListItem","position":2,"name":"Remove duplicate lines","item":"https://moatool.com/en/dedupe-lines/"}]}]}</script>
+  <link rel="stylesheet" href="/assets/style.css?v=b7014d76">
+  <link rel="icon" href="/assets/favicon.svg?v=b7014d76" type="image/svg+xml">
   <link rel="icon" href="/favicon.ico" sizes="48x48">
-  <link rel="apple-touch-icon" href="/assets/apple-touch-icon.png?v=dd4cf74b">
+  <link rel="apple-touch-icon" href="/assets/apple-touch-icon.png?v=b7014d76">
   <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-4375672351563367" crossorigin="anonymous"></script>
 </head>
 <body>
@@ -92,6 +92,24 @@
     <h2>Good to know</h2>
     <ul><li>Lines must match exactly, including spaces, to count as duplicates. A trailing space makes a line different, so run the line cleanup tool first if needed.</li><li>The original order is kept.</li><li>Spreadsheet data is compared by the whole line. To compare one column, copy only that column.</li></ul>
   </section>
+  <section class="extra">
+    <h2>Lines that look the same but are not</h2>
+    <p>This tool treats lines as duplicates only when every character and space matches. Lines like these stay separate:</p>
+    
+    <div class="table-wrap"><table class="data-table">
+      <thead><tr><th scope="col">Example</th><th scope="col">Difference</th><th scope="col">Fix</th></tr></thead>
+      <tbody><tr><td>&quot;apple&quot; and &quot;apple &quot;</td><td>Trailing space</td><td>Run the line cleanup tool first</td></tr>
+<tr><td>&quot;Apple&quot; and &quot;apple&quot;</td><td>Capitalization</td><td>Turn on &quot;Ignore case&quot;</td></tr>
+<tr><td>&quot;010-1234-5678&quot; and &quot;01012345678&quot;</td><td>Format</td><td>Add or remove hyphens so all lines match</td></tr>
+<tr><td>&quot;Seoul&quot; and &quot;Seoul City&quot;</td><td>Different name</td><td>Use one name, then run again</td></tr></tbody>
+    </table></div>
+  </section>
+  <section class="extra">
+    <h2>How this differs from Excel&#39;s Remove Duplicates</h2>
+    <p>Excel&#39;s Data &gt; Remove Duplicates deletes rows based on the columns you pick. This tool compares whole lines, keeps the order in which lines first appear, and tells you how many lines were removed. It also works on a phone without a spreadsheet app.</p>
+    
+    
+  </section>
   
   <section class="related-tools">
     <h2>Related tools</h2>
@@ -117,15 +135,15 @@
 <details><summary>Are lines with different spaces duplicates?</summary><p>No. Lines must match exactly, including spaces, to count as duplicates.</p></details>
 <details><summary>Is my list saved?</summary><p>No. Everything runs in your browser.</p></details>
   </section>
-  <p class="updated">Last updated: 2026-10-22</p>
+  <p class="updated">Last updated: 2026-12-02</p>
 </main>
 <footer class="site-footer">
   <p>Values you enter are never stored or sent to a server. Advertising partners may use cookies.</p>
   <p><a href="/en/guides/">Guides</a> · <a href="/en/about/">About this site</a> · <a href="/en/contact/">Contact</a> · <a href="/en/privacy/">Privacy policy</a></p>
 </footer>
 <script type="application/json" id="tool-labels">{"inputLabel":"Original list","outputLabel":"Result without duplicates","ignoreCaseLabel":"Ignore case","removedLabel":"Lines removed"}</script>
-<script src="/assets/logic/text.js?v=dd4cf74b"></script>
-<script src="/assets/common.js?v=dd4cf74b"></script>
-<script src="/assets/tools/dedupe-lines.js?v=dd4cf74b" defer></script>
+<script src="/assets/logic/text.js?v=b7014d76"></script>
+<script src="/assets/common.js?v=b7014d76"></script>
+<script src="/assets/tools/dedupe-lines.js?v=b7014d76" defer></script>
 </body>
 </html>

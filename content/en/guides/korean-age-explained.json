@@ -60,7 +60,7 @@
     {
       "heading": "A worked example",
       "paragraphs": [
-        "Someone born on December 31, 2007 reaches year age 19 on January 1, 2026, so they can legally buy alcohol in Korea from that day. In international age they are still 18 until December 31, 2026. In counting age they are 20 for all of 2026.",
+        "Someone born on December 31, 2007 reaches year age 19 on January 1, 2026, so they can legally buy alcohol in Korea from that day. In international age they are 18 until December 30, 2026 and turn 19 on December 31, 2026. In counting age they are 20 for all of 2026.",
         "Someone born on February 29 has no birthday in common years. Under Article 160 of the Civil Act, a period whose final day does not exist ends on the last day of that month, so their year ends on February 28 and they can be treated as a year older from March 1. This site's calculator follows that rule."
       ]
     },

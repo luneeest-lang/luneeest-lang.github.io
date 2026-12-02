@@ -24,11 +24,11 @@
   <meta property="og:image:height" content="630">
   <meta property="og:locale" content="en_US">
   <meta name="twitter:card" content="summary_large_image">
-  <script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"WebApplication","name":"Character counter","description":"Paste your text to count characters with and without spaces, words, and lines instantly.","url":"https://moatool.com/en/char-count/","inLanguage":"en","applicationCategory":"UtilitiesApplication","operatingSystem":"Any","browserRequirements":"Requires JavaScript","isAccessibleForFree":true,"offers":{"@type":"Offer","price":"0","priceCurrency":"KRW"},"dateModified":"2026-10-29","publisher":{"@id":"https://moatool.com/#organization"}},{"@type":"Organization","@id":"https://moatool.com/#organization","name":"모아툴","alternateName":["moatool","moatool.com"],"url":"https://moatool.com/","logo":"https://moatool.com/assets/apple-touch-icon.png"},{"@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Home","item":"https://moatool.com/en/"},{"@type":"ListItem","position":2,"name":"Character counter","item":"https://moatool.com/en/char-count/"}]}]}</script>
-  <link rel="stylesheet" href="/assets/style.css?v=dd4cf74b">
-  <link rel="icon" href="/assets/favicon.svg?v=dd4cf74b" type="image/svg+xml">
+  <script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"WebApplication","@id":"https://moatool.com/en/char-count/#app","name":"Character counter","description":"Paste your text to count characters with and without spaces, words, and lines instantly.","url":"https://moatool.com/en/char-count/","inLanguage":"en","applicationCategory":"UtilitiesApplication","operatingSystem":"Any","browserRequirements":"Requires JavaScript","isAccessibleForFree":true,"offers":{"@type":"Offer","price":"0","priceCurrency":"USD"},"dateModified":"2026-12-02","publisher":{"@id":"https://moatool.com/#organization"}},{"@type":"Organization","@id":"https://moatool.com/#organization","name":"모아툴","alternateName":["moatool","moatool.com"],"description":"모아툴(moatool.com)은 연봉 실수령액, 날짜, 만 나이 같은 생활 계산기와 공식 자료를 바탕으로 쓴 가이드를 무료로 제공하는 사이트입니다.","url":"https://moatool.com/","logo":"https://moatool.com/assets/apple-touch-icon.png","sameAs":["https://blog.naver.com/dcvok"]},{"@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Home","item":"https://moatool.com/en/"},{"@type":"ListItem","position":2,"name":"Character counter","item":"https://moatool.com/en/char-count/"}]}]}</script>
+  <link rel="stylesheet" href="/assets/style.css?v=b7014d76">
+  <link rel="icon" href="/assets/favicon.svg?v=b7014d76" type="image/svg+xml">
   <link rel="icon" href="/favicon.ico" sizes="48x48">
-  <link rel="apple-touch-icon" href="/assets/apple-touch-icon.png?v=dd4cf74b">
+  <link rel="apple-touch-icon" href="/assets/apple-touch-icon.png?v=b7014d76">
   <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-4375672351563367" crossorigin="anonymous"></script>
 </head>
 <body>
@@ -105,6 +105,27 @@
     <h2>Good to know</h2>
     <ul><li>In the total with spaces, each line break counts as one character.</li><li>Some emoji and special characters are counted as two characters.</li><li>The tool counts characters, not bytes. Systems that limit text by bytes will give different numbers, because many non-English characters use more than one byte.</li><li>If a form has its own character limit, compare with the number shown on that form, because systems differ in how they count line breaks and special characters.</li><li>Services with byte limits may count differently, for example counting a line break as 2 bytes. Check the rules of the service you are writing for.</li></ul>
   </section>
+  <section class="extra">
+    <h2>What each kind of character counts as</h2>
+    <p>The same text can give different numbers depending on what is counted. These are the values this tool shows for a single character.</p>
+    
+    <div class="table-wrap"><table class="data-table">
+      <thead><tr><th scope="col">Character</th><th scope="col">Characters</th><th scope="col">Bytes (2 per non-ASCII)</th><th scope="col">Bytes (UTF-8)</th></tr></thead>
+      <tbody><tr><td>Korean (가)</td><td>1</td><td>2</td><td>3</td></tr>
+<tr><td>Letter (a)</td><td>1</td><td>1</td><td>1</td></tr>
+<tr><td>Digit (1)</td><td>1</td><td>1</td><td>1</td></tr>
+<tr><td>Space</td><td>1</td><td>1</td><td>1</td></tr>
+<tr><td>Line break</td><td>1</td><td>1</td><td>1</td></tr>
+<tr><td>Circled number (①)</td><td>1</td><td>2</td><td>3</td></tr>
+<tr><td>Emoji (😀)</td><td>2</td><td>2</td><td>4</td></tr></tbody>
+    </table></div>
+  </section>
+  <section class="extra">
+    <h2>Before you submit</h2>
+    
+    <ul><li>Blank lines or spaces at the end of pasted text raise the count with spaces. Clean them with the line cleanup tool and count again.</li><li>Curly quotes (“ ”), the ellipsis character (…) and the middle dot (·) are one character each, but 2 bytes in the &quot;2 per non-ASCII&quot; count. If a byte limit is tight, straight quotes (&quot;) and three periods (...) are shorter.</li><li>Korean job applications often set a limit in characters or in bytes. If the site&#39;s own counter shows a different number from this tool, follow the site. Some count a line break as 2 bytes or skip spaces.</li><li>If the rule says &quot;1,000 characters including spaces,&quot; read the characters (with spaces) box. If it says &quot;excluding spaces,&quot; read the other one.</li></ul>
+    
+  </section>
   
   <section class="related-tools">
     <h2>Related tools</h2>
@@ -130,15 +151,15 @@
 <details><summary>How are emoji counted?</summary><p>Counts are per code unit, so one emoji may count as two characters.</p></details>
 <details><summary>Is my text saved anywhere?</summary><p>No. Everything runs in your browser only.</p></details>
   </section>
-  <p class="updated">Last updated: 2026-10-29</p>
+  <p class="updated">Last updated: 2026-12-02</p>
 </main>
 <footer class="site-footer">
   <p>Values you enter are never stored or sent to a server. Advertising partners may use cookies.</p>
   <p><a href="/en/guides/">Guides</a> · <a href="/en/about/">About this site</a> · <a href="/en/contact/">Contact</a> · <a href="/en/privacy/">Privacy policy</a></p>
 </footer>
 <script type="application/json" id="tool-labels">{"inputLabel":"Your text","charsLabel":"Characters (with spaces)","charsNoSpacesLabel":"Characters (without spaces)","wordsLabel":"Words","linesLabel":"Lines","bytesKrLabel":"Bytes (2 per non-ASCII)","bytesUtf8Label":"Bytes (UTF-8)"}</script>
-<script src="/assets/logic/text.js?v=dd4cf74b"></script>
-<script src="/assets/common.js?v=dd4cf74b"></script>
-<script src="/assets/tools/char-count.js?v=dd4cf74b" defer></script>
+<script src="/assets/logic/text.js?v=b7014d76"></script>
+<script src="/assets/common.js?v=b7014d76"></script>
+<script src="/assets/tools/char-count.js?v=b7014d76" defer></script>
 </body>
 </html>
