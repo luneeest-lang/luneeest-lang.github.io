@@ -738,6 +738,12 @@ textarea:focus {
   border-bottom: 1px solid var(--line);
 }
 
+/* Numbers like 1,796,869원 stay whole; a wide table scrolls sideways instead. */
+.data-table th,
+.data-table td {
+  overflow-wrap: normal;
+}
+
 .data-table tr:last-child td {
   border-bottom: 0;
 }

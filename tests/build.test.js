@@ -1189,3 +1189,11 @@ test('가이드 작성자는 필명 툴지기(Toolkeeper)로 표시된다', () =
   assert.match(read('ko/about/index.html'), /툴지기/);
   assert.match(read('en/about/index.html'), /Toolkeeper/);
 });
+
+test('짧았던 한국어 가이드 3개에 계산 표가 있다', () => {
+  const expect = { 'loan-repayment-methods': 3, bmi: 2, 'char-count': 3 };
+  for (const [slug, min] of Object.entries(expect)) {
+    const count = (read(`ko/guides/${slug}/index.html`).match(/<table class="data-table">/g) || []).length;
+    assert.ok(count >= min, `${slug}: ${count}`);
+  }
+});
