@@ -1165,8 +1165,8 @@ test('영어 전역일 계산기에 복무기간 표와 날짜가 바뀌는 경�
   assert.match(page, /<h2>What can move the date<\/h2>/);
 });
 
-test('구글 2페이지 영어 가이드 3개는 맨 앞에 요약 표가 있다', () => {
-  for (const slug of ['korean-bmi-categories', 'korea-annual-leave', 'korea-unemployment-benefits']) {
+test('영어 가이드는 맨 앞에 요약 표가 있다', () => {
+  for (const slug of ['korean-bmi-categories', 'korea-annual-leave', 'korea-unemployment-benefits', 'korea-take-home-pay', 'korean-severance-pay', 'korea-weekly-holiday-pay']) {
     const page = read(`en/guides/${slug}/index.html`);
     const firstH2 = page.match(/<h2>([^<]+)<\/h2>/);
     assert.ok(firstH2 && /at a glance$/.test(firstH2[1]), slug);

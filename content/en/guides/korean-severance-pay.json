@@ -5,11 +5,53 @@
   "description": "How Korean severance pay works: who is eligible, the official formula, how average wage is calculated, and when it must be paid.",
   "h1": "How severance pay works in Korea",
   "published": "2026-10-29",
-  "updated": "2026-10-29",
+  "updated": "2026-12-06",
   "toolSlug": "severance",
   "ctaText": "Calculate your Korean severance pay",
   "intro": "In South Korea, most employees who leave a job after working there for at least a year are entitled to severance pay (퇴직금, toejikgeum). The rules come from Korean law, and they apply whether you are a Korean citizen or a foreign worker.\n\nThis guide explains the rules in plain English, based on guidance from Korea's Ministry of Employment and Labor (MOEL) and the text of the relevant laws. It is general information, not legal advice. Most official sources are in Korean, so each link below notes that.",
   "sections": [
+    {
+      "heading": "Severance pay in Korea at a glance",
+      "paragraphs": [
+        "The short answers, based on the Employee Retirement Benefit Security Act and Ministry of Employment and Labor guidance."
+      ],
+      "table": {
+        "headers": [
+          "Question",
+          "Answer"
+        ],
+        "rows": [
+          [
+            "Who gets it",
+            "1+ year of continuous service and 15+ contractual hours a week"
+          ],
+          [
+            "Formula",
+            "Average daily wage × 30 days × (days of service ÷ 365)"
+          ],
+          [
+            "Example",
+            "100,000 won average daily wage and 1 year: 3,000,000 won"
+          ],
+          [
+            "Payment deadline",
+            "Within 14 days of leaving, unless both sides agree to extend"
+          ],
+          [
+            "Claim period",
+            "3 years from the day after leaving"
+          ],
+          [
+            "Foreign workers",
+            "Same rules; nationality does not matter"
+          ],
+          [
+            "Tax",
+            "Taxed separately as retirement income, so you receive less"
+          ]
+        ]
+      }
+    },
     {
       "heading": "Who is eligible",
       "paragraphs": [

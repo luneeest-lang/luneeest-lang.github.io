@@ -211,6 +211,24 @@ main,
   text-decoration: none;
 }
 
+/* Tap areas reach 44px through padding, and the matching negative margin keeps the header height. */
+.site-nav a,
+.lang-switch,
+.site-name {
+  display: inline-block;
+  padding-top: 10px;
+  padding-bottom: 10px;
+  margin-top: -10px;
+  margin-bottom: -10px;
+}
+
+.site-name {
+  padding-top: 6px;
+  padding-bottom: 6px;
+  margin-top: -6px;
+  margin-bottom: -6px;
+}
+
 .site-nav a:hover,
 .lang-switch:hover {
   color: var(--text-primary);
@@ -284,7 +302,7 @@ main {
 }
 
 .filter {
-  height: 38px;
+  height: 44px;
   padding: 0 16px;
   border-radius: 999px;
   border: 1px solid var(--line);
@@ -633,7 +651,7 @@ textarea:focus {
 }
 
 .preset {
-  height: 36px;
+  height: 44px;
   padding: 0 14px;
   border: 1px solid var(--line);
   border-radius: 999px;
@@ -652,7 +670,7 @@ textarea:focus {
 
 .copy-btn {
   margin-top: 10px;
-  height: 40px;
+  height: 44px;
   padding: 0 16px;
   border: 1px solid var(--accent-line);
   border-radius: 10px;
@@ -918,7 +936,7 @@ textarea:focus {
 
 .faq details {
   border-top: 1px solid var(--line);
-  padding: 16px 0;
+  padding: 7px 0;
 }
 
 .faq details:last-child {
@@ -930,10 +948,12 @@ textarea:focus {
   color: var(--text-primary);
   font-weight: 600;
   list-style-position: outside;
+  padding: 9px 0;
 }
 
 .faq details p {
-  margin-top: 10px;
+  margin-top: 1px;
+  margin-bottom: 9px;
 }
 
 .site-footer {
@@ -950,6 +970,13 @@ textarea:focus {
 
 .site-footer a {
   color: var(--text-secondary);
+  display: inline-block;
+  padding: 14px 2px;
+  margin: -14px -2px;
+}
+
+.site-footer p + p {
+  line-height: 2.6;
 }
 
 @media (min-width: 768px) {
@@ -1074,8 +1101,13 @@ textarea:focus {
 
   .milestones th,
   .milestones td {
-    padding: 9px 8px;
+    padding: 10px 12px;
     font-size: 14px;
+    white-space: normal;
+  }
+
+  .milestones tbody th {
+    white-space: nowrap;
   }
 
   .schedule {
@@ -1175,6 +1207,7 @@ textarea:focus {
   border-radius: 8px;
   font: inherit;
   font-size: 13px;
+  line-height: 30px;
   font-weight: 600;
   text-align: center;
   text-overflow: ellipsis;

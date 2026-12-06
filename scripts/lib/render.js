@@ -534,8 +534,8 @@ ${header({ lang, ui, alternates: alternates.paths })}
 </main>
 ${footer(ui, lang)}
 <script type="application/json" id="tool-labels">${JSON.stringify(labels).replace(/</g, '\\u003c')}</script>
-<script src="${asset(`/assets/logic/${LOGIC_FILE[tool.slug]}.js`)}"></script>
-<script src="${asset('/assets/common.js')}"></script>
+<script src="${asset(`/assets/logic/${LOGIC_FILE[tool.slug]}.js`)}" defer></script>
+<script src="${asset('/assets/common.js')}" defer></script>
 <script src="${asset(`/assets/tools/${tool.slug}.js`)}" defer></script>
 </body>
 </html>

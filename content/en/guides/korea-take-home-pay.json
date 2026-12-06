@@ -4,11 +4,49 @@
   "description": "What comes out of a Korean salary: national pension, health and employment insurance, income tax, and rules for foreign workers such as the 19% flat tax.",
   "h1": "Take-home pay in Korea: what is deducted",
   "published": "2026-11-15",
-  "updated": "2026-11-15",
+  "updated": "2026-12-06",
   "toolSlug": "take-home-pay",
   "ctaText": "Calculate your Korean take-home pay",
   "intro": "A Korean salary offer is quoted before deductions. Each month your employer withholds four social insurance contributions and income tax, so the amount that reaches your bank account is noticeably lower.\n\nThis guide explains each deduction at 2026 rates, how income tax withholding works, and the rules that differ for foreign workers, based on Korean law and National Tax Service guidance. It is general information, not tax advice.",
   "sections": [
+    {
+      "heading": "Take-home pay in Korea at a glance",
+      "paragraphs": [
+        "The short answers at 2026 rates. Each row is explained below."
+      ],
+      "table": {
+        "headers": [
+          "Question",
+          "Answer"
+        ],
+        "rows": [
+          [
+            "Example",
+            "42,000,000 won salary, 1 person, 200,000 won meal allowance: 3,066,300 won a month"
+          ],
+          [
+            "Social insurance (your share)",
+            "Pension 4.75%, health 3.595%, long-term care about 13.14% of health, employment 0.9%"
+          ],
+          [
+            "Income tax",
+            "NTS withholding table each month, settled in the year-end tax settlement"
+          ],
+          [
+            "Local income tax",
+            "10% of income tax"
+          ],
+          [
+            "Foreign workers",
+            "Same deductions, with exceptions for national pension and employment insurance"
+          ],
+          [
+            "Flat 19% tax option",
+            "For foreign employees who first started work in Korea by December 31, 2026"
+          ]
+        ]
+      }
+    },
     {
       "heading": "The monthly deductions at 2026 rates",
       "paragraphs": [

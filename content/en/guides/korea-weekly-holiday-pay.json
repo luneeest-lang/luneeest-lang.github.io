@@ -5,11 +5,49 @@
   "description": "What juhyu sudang (weekly holiday pay) is, who gets it in Korea, how it is calculated for part-time work, and why a full-time monthly wage uses 209 hours.",
   "h1": "Weekly holiday pay in Korea (juhyu sudang)",
   "published": "2026-11-15",
-  "updated": "2026-11-15",
+  "updated": "2026-12-06",
   "toolSlug": "hourly-wage",
   "ctaText": "Convert your hourly wage with holiday pay",
   "intro": "Weekly holiday pay (주휴수당, juhyu sudang) is one paid day off per week for workers who meet the conditions. It is why a Korean monthly wage is based on 209 hours rather than the 174 hours you actually work, and it matters a lot for part-time jobs paid by the hour.\n\nIt applies to foreign workers the same way as to Korean workers. This guide explains the conditions, the formula, and examples at the 2026 and 2027 minimum wages, based on the Labor Standards Act and Ministry of Employment and Labor notices.",
   "sections": [
+    {
+      "heading": "Weekly holiday pay in Korea at a glance",
+      "paragraphs": [
+        "The short answers, based on Articles 18 and 55 of the Labor Standards Act."
+      ],
+      "table": {
+        "headers": [
+          "Question",
+          "Answer"
+        ],
+        "rows": [
+          [
+            "Who gets it",
+            "15+ contractual hours a week and full attendance that week"
+          ],
+          [
+            "How many hours",
+            "Weekly hours ÷ 40 × 8, up to 8 hours"
+          ],
+          [
+            "Full-time amount",
+            "82,560 won a week in 2026, 85,600 won in 2027 (minimum wage)"
+          ],
+          [
+            "Monthly salaries",
+            "Already included: the monthly minimum is based on 209 hours"
+          ],
+          [
+            "Monthly minimum wage",
+            "2,156,880 won in 2026, 2,236,300 won in 2027"
+          ],
+          [
+            "Quick check",
+            "Monthly pay ÷ 209 must be at least the hourly minimum wage"
+          ]
+        ]
+      }
+    },
     {
       "heading": "Who gets weekly holiday pay",
       "paragraphs": [
