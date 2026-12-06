@@ -1197,3 +1197,22 @@ test('짧았던 한국어 가이드 3개에 계산 표가 있다', () => {
     assert.ok(count >= min, `${slug}: ${count}`);
   }
 });
+
+test('넓은 참고 표는 휴대폰 폭에 맞게 두 개로 나뉘고 첫 열을 반복한다', () => {
+  for (const [page, id] of [['severance', 'severance-table'], ['parental-leave-pay', 'leave-table']]) {
+    for (const lang of ['ko', 'en']) {
+      const s = refSection(read(`${lang}/${page}/index.html`), id);
+      const tables = s.match(/<table class="data-table">[\s\S]*?<\/table>/g) || [];
+      assert.equal(tables.length, 2, `${lang}/${page}`);
+      for (const t of tables) {
+        const head = t.match(/<thead>[\s\S]*?<\/thead>/)[0];
+        assert.ok((head.match(/<th[ >]/g) || []).length <= 4, `${lang}/${page} columns`);
+      }
+    }
+  }
+  const loan = read('ko/guides/loan-repayment-methods/index.html');
+  for (const t of loan.match(/<table class="data-table">[\s\S]*?<\/table>/g)) {
+    const head = t.match(/<thead>[\s\S]*?<\/thead>/)[0];
+    assert.ok((head.match(/<th[ >]/g) || []).length <= 4, 'loan table columns');
+  }
+});

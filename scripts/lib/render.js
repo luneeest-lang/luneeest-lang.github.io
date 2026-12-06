@@ -711,6 +711,7 @@ const REF_TABLES = {
     const years = [1, 3, 5, 10];
     return {
       prefix: 'severanceTable',
+      groups: [[1, 2], [3, 4]],
       headers: [labels.colMonthlyWage, ...years.map((n) => labels.yearsFormat.replace('{n}', n))],
       rows: [2500000, 3000000, 3500000, 4000000, 5000000].map((monthly) => [
         numberFormat(lang).format(monthly),
@@ -737,6 +738,7 @@ const REF_TABLES = {
   }),
   'leave-table': (labels, lang) => ({
     prefix: 'leaveTable',
+    groups: [[1, 2, 3], [4]],
     headers: [labels.colMonthlyWage, labels.colMonths1to3, labels.colMonths4to6, labels.colMonths7plus, labels.colTotal12],
     rows: [1500000, 2000000, 2500000, 3000000, 4000000].map((monthlyWage) => {
       const r = parentalLeavePay({ monthlyWage, months: 12, type: 'standard' });
@@ -774,13 +776,21 @@ const REF_TABLES = {
   }),
 };
 
+// A wide table can be split into column groups so each part fits a phone screen.
+// Every part repeats the first column so its rows stay readable on their own.
+function splitColumns(table) {
+  if (!table.groups) return [[table.headers, table.rows]];
+  const pick = (cells, group) => [cells[0], ...group.map((i) => cells[i])];
+  return table.groups.map((group) => [pick(table.headers, group), table.rows.map((row) => pick(row, group))]);
+}
+
 function renderRefTable(name, tool, lang) {
   const labels = tool.labels;
   const table = REF_TABLES[name](labels, lang);
   return `<section class="ref-table" id="${name}">
     <h2>${escapeHtml(labels[`${table.prefix}Heading`])}</h2>
     <p>${escapeHtml(labels[`${table.prefix}Note`])}</p>
-    ${dataTable(table.headers, table.rows)}
+    ${splitColumns(table).map(([headers, rows]) => dataTable(headers, rows)).join('\n    ')}
   </section>`;
 }
 
