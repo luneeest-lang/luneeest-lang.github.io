@@ -5,11 +5,53 @@
   "description": "Who can get Korean unemployment benefits, including foreign workers by visa type, how the daily amount is calculated, and how many days it is paid.",
   "h1": "Unemployment benefits in Korea for foreign workers",
   "published": "2026-11-15",
-  "updated": "2026-11-15",
+  "updated": "2026-12-06",
   "toolSlug": "unemployment-benefit",
   "ctaText": "Estimate your Korean unemployment benefit",
   "intro": "Korea's Employment Insurance pays a job-seeking allowance (구직급여, often called unemployment benefit or 실업급여) to insured workers who lose their job involuntarily and are looking for work. Foreign workers can qualify too, but whether you are covered depends on your visa.\n\nThis guide explains coverage by visa type, the eligibility rules, the daily amount for 2026 and 2027, and how long it is paid, based on the Employment Insurance Act, its Enforcement Decree, and Ministry of Employment and Labor guidance. It is general information, not legal advice.",
   "sections": [
+    {
+      "heading": "Korean unemployment benefits at a glance",
+      "paragraphs": [
+        "The short answers for 2026. Each row is explained with its legal source below."
+      ],
+      "table": {
+        "headers": [
+          "Question",
+          "Answer"
+        ],
+        "rows": [
+          [
+            "Who qualifies",
+            "180+ insured days in the last 18 months and an involuntary job loss"
+          ],
+          [
+            "Foreign workers",
+            "Depends on the visa: automatic for F-5, opt-in for E-9, H-2, F-4 and E-7"
+          ],
+          [
+            "Daily amount",
+            "60% of average daily wage"
+          ],
+          [
+            "Maximum per day",
+            "68,100 won"
+          ],
+          [
+            "Minimum per day (8-hour day)",
+            "66,048 won in 2026, 68,480 won in 2027"
+          ],
+          [
+            "How many days",
+            "120 to 270 days, by age and insured period"
+          ],
+          [
+            "Waiting period",
+            "First 7 days after filing are unpaid"
+          ]
+        ]
+      }
+    },
     {
       "heading": "Are foreign workers covered?",
       "paragraphs": [

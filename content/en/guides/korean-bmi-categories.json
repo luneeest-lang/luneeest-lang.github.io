@@ -4,11 +4,61 @@
   "description": "Why a BMI of 24 is normal under WHO categories but pre-obese in Korea. Compare the two scales and the research behind lower Asian cut-offs.",
   "h1": "Korean vs WHO BMI categories",
   "published": "2026-10-29",
-  "updated": "2026-10-29",
+  "updated": "2026-12-06",
   "toolSlug": "bmi",
   "ctaText": "Check your BMI with the calculator",
   "intro": "Body mass index (BMI) is calculated the same way everywhere: weight in kilograms divided by height in meters squared. What changes from country to country is how the result is labeled. A BMI of 24 is in the normal range on the World Health Organization (WHO) scale but counts as pre-obese in South Korea.\n\nThis guide compares the two scales, explains the research behind the lower Asian cut-offs, and shows what that means for your result. It is general information, not medical advice.",
   "sections": [
+    {
+      "heading": "Korean and WHO BMI cut-offs at a glance",
+      "paragraphs": [
+        "Korea labels a lower BMI as overweight than the WHO does: pre-obese from 23 and obese from 25, against overweight from 25 and obese from 30 on the WHO scale."
+      ],
+      "table": {
+        "headers": [
+          "BMI",
+          "WHO category",
+          "Korean category"
+        ],
+        "rows": [
+          [
+            "Below 18.5",
+            "Underweight",
+            "Underweight"
+          ],
+          [
+            "18.5 to under 23",
+            "Healthy weight",
+            "Normal"
+          ],
+          [
+            "23 to under 25",
+            "Healthy weight",
+            "Pre-obese (overweight)"
+          ],
+          [
+            "25 to under 30",
+            "Overweight",
+            "Stage 1 obesity"
+          ],
+          [
+            "30 to under 35",
+            "Class 1 obesity",
+            "Stage 2 obesity"
+          ],
+          [
+            "35 to under 40",
+            "Class 2 obesity",
+            "Stage 3 (severe) obesity"
+          ],
+          [
+            "40 or higher",
+            "Class 3 obesity",
+            "Stage 3 (severe) obesity"
+          ]
+        ]
+      }
+    },
     {
       "heading": "The WHO international scale",
       "paragraphs": [

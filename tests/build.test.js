@@ -1157,3 +1157,19 @@ test('소개 페이지에 운영자 소개와 최신 도구 수가 있다', () =
   assert.match(en, /<h2>About the operator<\/h2>/);
   assert.doesNotMatch(en, /Thirteen calculators/);
 });
+
+test('영어 전역일 계산기에 복무기간 표와 날짜가 바뀌는 경우 섹션이 있다', () => {
+  const page = read('en/discharge-date/index.html');
+  assert.ok((page.match(/<section class="extra">/g) || []).length >= 3);
+  assert.match(page, /<h2>Service length by branch<\/h2>[\s\S]*?<table class="data-table">/);
+  assert.match(page, /<h2>What can move the date<\/h2>/);
+});
+
+test('구글 2페이지 영어 가이드 3개는 맨 앞에 요약 표가 있다', () => {
+  for (const slug of ['korean-bmi-categories', 'korea-annual-leave', 'korea-unemployment-benefits']) {
+    const page = read(`en/guides/${slug}/index.html`);
+    const firstH2 = page.match(/<h2>([^<]+)<\/h2>/);
+    assert.ok(firstH2 && /at a glance$/.test(firstH2[1]), slug);
+    assert.match(page, /at a glance<\/h2>[\s\S]*?<table class="data-table">/, slug);
+  }
+});

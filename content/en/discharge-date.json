@@ -63,7 +63,74 @@
     {
       "title": "National Law Information Center: Civil Act, Article 160 (in Korean)",
       "url": "https://www.law.go.kr/법령/민법"
+    },
+    {
+      "title": "National Law Information Center: Military Service Act, Articles 18, 19, 30, 62, 63 and 65 (in Korean)",
+      "url": "https://www.law.go.kr/법령/병역법"
     }
   ],
-  "updated": "2026-11-25"
+  "updated": "2026-12-06",
+  "sections": [
+    {
+      "heading": "Service length by branch",
+      "paragraphs": [
+        "Article 18 of the Military Service Act sets active-duty service at 2 years for the Army and Marine Corps, 2 years and 2 months for the Navy, and 2 years and 3 months for the Air Force. Article 19 lets the Minister of National Defense shorten service by up to six months, so conscripts now serve the shorter periods below.",
+        "Social service personnel are set at 2 years and 2 months in Article 30 of the Act, and currently serve 21 months under Military Manpower Administration guidance. These lengths can change, so check the Administration before relying on a date."
+      ],
+      "table": {
+        "headers": [
+          "Type of service",
+          "Length in the Act",
+          "Current length"
+        ],
+        "rows": [
+          [
+            "Army",
+            "2 years",
+            "18 months"
+          ],
+          [
+            "Marine Corps",
+            "2 years",
+            "18 months"
+          ],
+          [
+            "Navy",
+            "2 years 2 months",
+            "20 months"
+          ],
+          [
+            "Air Force",
+            "2 years 3 months",
+            "21 months"
+          ],
+          [
+            "Social service personnel",
+            "2 years 2 months",
+            "21 months"
+          ]
+        ]
+      }
+    },
+    {
+      "heading": "Working out someone else's discharge date",
+      "paragraphs": [
+        "If you know when someone enlisted and in which branch, the calculator gives the expected discharge date: pick the enlistment date, choose the branch, and read the result. This works the same for a friend, a family member, or a public figure whose enlistment date has been announced.",
+        "The result is the date service officially ends. Many soldiers use their remaining leave just before that date, and leave counts as service, so they often leave their unit days or weeks earlier. That is why the day someone is seen coming home and the official discharge date can differ.",
+        "Social service personnel work at public institutions and live at home rather than in barracks, but their 21 months end the same way: on the day before the matching date in the final month."
+      ]
+    },
+    {
+      "heading": "What can move the date",
+      "paragraphs": [
+        "The calculator assumes normal service. These cases make the real date later or earlier."
+      ],
+      "items": [
+        "Later: days spent serving a prison or detention sentence, under military disciplinary education, or absent without leave do not count toward service (Military Service Act, Article 18(3)).",
+        "Deferred discharge: discharge can be postponed while someone is detained in a criminal case, or, if they wish, while they need continued hospital treatment for a service-related illness or take part in an important operation or exercise (Article 18(4)).",
+        "Extended service: service can be extended by up to six months in situations close to war, a declared special disaster area, or when troops are hard to replace, and by up to three months for those at sea or deployed overseas (Article 19).",
+        "Earlier: medical discharge after a physical examination when someone can no longer serve (Article 65(1)), discharge when the family cannot make a living without them (Articles 62 and 63(1)), and shortened six-month service for one child of a family that lost a member in service (Article 63(2)). All of these go through a review; nobody can leave early just by asking."
+      ]
+    }
+  ]
 }

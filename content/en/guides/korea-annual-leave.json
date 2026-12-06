@@ -5,11 +5,53 @@
   "description": "Paid annual leave under Korean labor law: 11 days in the first year, 15 after, up to 25, what happens after exactly one year, and unused leave pay.",
   "h1": "Annual leave in Korea: days and unused leave pay",
   "published": "2026-11-15",
-  "updated": "2026-11-15",
+  "updated": "2026-12-06",
   "toolSlug": "annual-leave",
   "ctaText": "Calculate your annual leave days",
   "intro": "Paid annual leave (연차 유급휴가) is a legal minimum under Korea's Labor Standards Act, so your employer cannot give you less than the law sets. The rules apply to foreign workers too: Article 6 of the Act bans different working conditions because of nationality.\n\nThis guide explains how many days you get each year, what happens if you leave after exactly one year, and how unused leave pay is calculated, based on Article 60 of the Labor Standards Act and Supreme Court rulings.",
   "sections": [
+    {
+      "heading": "Annual leave in Korea at a glance",
+      "paragraphs": [
+        "The short answers, all from Article 60 of the Labor Standards Act unless noted."
+      ],
+      "table": {
+        "headers": [
+          "Question",
+          "Answer"
+        ],
+        "rows": [
+          [
+            "First year of work",
+            "1 paid day per full month worked, up to 11 days"
+          ],
+          [
+            "After one year (80% attendance)",
+            "15 days"
+          ],
+          [
+            "Long service",
+            "+1 day every two years from year 3, up to 25 days"
+          ],
+          [
+            "Leaving after exactly one year",
+            "Up to 11 days, not 26 (Supreme Court 2021Da227100)"
+          ],
+          [
+            "Unused leave pay",
+            "Unused days × daily ordinary wage"
+          ],
+          [
+            "Who is not covered",
+            "Workplaces with 4 or fewer employees; under 15 hours a week"
+          ],
+          [
+            "Foreign workers",
+            "Same rules (Article 6 bans discrimination by nationality)"
+          ]
+        ]
+      }
+    },
     {
       "heading": "Your first year: one day per month, up to 11",
       "paragraphs": [
