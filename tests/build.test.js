@@ -763,7 +763,7 @@ test('가이드에는 Article 구조화 데이터와 작성·게시·수정 정�
   assert.ok(article.citation.length >= 2);
   assert.equal(graph.find((n) => n['@type'] === 'BreadcrumbList').itemListElement.length, 3);
   assert.match(html, /<p class="byline">[^<]*모아툴[^<]*2026-11-13[^<]*<\/p>/);
-  assert.match(read('en/guides/korean-age-explained/index.html'), /<p class="byline">By moatool/);
+  assert.match(read('en/guides/korean-age-explained/index.html'), /<p class="byline">By Toolkeeper/);
 });
 
 test('소개 페이지는 AboutPage, 구조화 데이터 JSON은 </script>를 깨지 않게 이스케이프한다', () => {
@@ -1172,4 +1172,20 @@ test('영어 가이드는 맨 앞에 요약 표가 있다', () => {
     assert.ok(firstH2 && /at a glance$/.test(firstH2[1]), slug);
     assert.match(page, /at a glance<\/h2>[\s\S]*?<table class="data-table">/, slug);
   }
+});
+
+test('가이드 작성자는 필명 툴지기(Toolkeeper)로 표시된다', () => {
+  const ko = read('ko/guides/annual-leave/index.html');
+  assert.match(ko, /<p class="byline">글: 모아툴 운영자 툴지기 · /);
+  const author = jsonLdNodes(ko).find((n) => n['@type'] === 'Article').author;
+  assert.equal(author['@type'], 'Person');
+  assert.equal(author.name, '툴지기');
+  assert.equal(author.alternateName, 'Toolkeeper');
+  assert.ok(author.sameAs.includes('https://blog.naver.com/dcvok'));
+  assert.equal(author.url, 'https://moatool.com/ko/about/');
+  const en = read('en/guides/korean-age-explained/index.html');
+  assert.match(en, /<p class="byline">By Toolkeeper, moatool operator · /);
+  assert.equal(jsonLdNodes(en).find((n) => n['@type'] === 'Article').author.name, 'Toolkeeper');
+  assert.match(read('ko/about/index.html'), /툴지기/);
+  assert.match(read('en/about/index.html'), /Toolkeeper/);
 });

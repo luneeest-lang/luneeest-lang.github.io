@@ -3,7 +3,7 @@
   "title": "About moatool and How We Check Our Tools",
   "description": "Why these free calculators and text tools exist, how your input is handled, how results and explanations are checked, and what to keep in mind.",
   "h1": "About this site",
-  "updated": "2026-12-02",
+  "updated": "2026-12-06",
   "intro": "moatool is a free collection of calculators and text tools for everyday and workplace tasks. Everything works right away, with no install or sign-up.\n\nThis page explains how the site is run and how we check the results and explanations.",
   "sections": [
     {
@@ -17,7 +17,8 @@
       "heading": "About the operator",
       "paragraphs": [
         "moatool started from a simple frustration: everyday calculations meant hopping between several websites. The name means \"gathered tools\" in Korean, and the goal is to keep common calculations in one place and show only results checked against official sources.",
-        "New tools and guides go live only after the operator has checked the source material and verified the results. If you spot a mistake or want a tool we do not have, please email us using the address below."
+        "New tools and guides go live only after the operator has checked the source material and verified the results. If you spot a mistake or want a tool we do not have, please email us using the address below.",
+        "The operator writes the guides under the pen name Toolkeeper (툴지기 in Korean) and also posts calculation tips in Korean on a Naver blog (blog.naver.com/dcvok)."
       ]
     },
     {

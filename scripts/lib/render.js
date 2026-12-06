@@ -137,6 +137,21 @@ function jsonLdTag(data) {
 }
 
 // Google shows the WebSite name as the site name in Korean results.
+// The operator writes under a pen name, shown in guide bylines and as the Article author.
+const OPERATOR = { ko: '툴지기', en: 'Toolkeeper' };
+
+function operatorNode(origin, lang) {
+  return {
+    '@type': 'Person',
+    '@id': `${origin}/#operator`,
+    name: OPERATOR[lang],
+    alternateName: OPERATOR[lang === 'ko' ? 'en' : 'ko'],
+    url: `${origin}/${lang}/about/`,
+    sameAs: BRAND.sameAs,
+    worksFor: { '@id': `${origin}/#organization` },
+  };
+}
+
 const BRAND = {
   name: '모아툴',
   alternateName: ['moatool', 'moatool.com'],
@@ -809,7 +824,7 @@ function renderGuidePage({ lang, guide, ui, alternates, origin, relatedTools = [
         datePublished: guide.published,
         dateModified: guide.updated,
         image: `${origin}/assets/og-${lang}.png`,
-        author: { '@id': `${origin}/#organization` },
+        author: operatorNode(origin, lang),
         publisher: organizationNode(origin),
         citation: (guide.sources || []).map((source) => source.url),
       },
