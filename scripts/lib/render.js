@@ -930,6 +930,7 @@ ${header({ lang, ui, alternates: alternates.paths })}
 <main class="about">
   <h1>${escapeHtml(page.h1)}</h1>
   <div class="intro">${paragraphs(page.intro)}</div>
+  <p class="home-link"><a href="/${lang}/">${escapeHtml(ui.aboutHomeLink)} →</a></p>
   ${renderTextSections(page.sections)}
   ${contact}
   <p class="updated">${escapeHtml(ui.updatedLabel)}: ${escapeHtml(page.updated)}</p>

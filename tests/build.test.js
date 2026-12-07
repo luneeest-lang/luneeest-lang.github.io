@@ -1025,7 +1025,7 @@ test('관련 도구에 새 계산기가 연결된다', () => {
 
 test('홈 큰 제목과 소개 문장에 브랜드명이 들어간다', () => {
   assert.match(read('ko/index.html'), /<h1>[^<]*모아툴[^<]*<\/h1>/);
-  assert.match(read('ko/index.html'), /<p class="lead">모아툴은 [^<]+<\/p>/);
+  assert.match(read('ko/index.html'), /<p class="lead">모아툴\(moatool\.com\)은 [^<]+<\/p>/);
   assert.match(read('en/index.html'), /<h1>[^<]*moatool[^<]*<\/h1>/);
 });
 
@@ -1188,6 +1188,13 @@ test('가이드 작성자는 필명 툴지기(Toolkeeper)로 표시된다', () =
   assert.equal(jsonLdNodes(en).find((n) => n['@type'] === 'Article').author.name, 'Toolkeeper');
   assert.match(read('ko/about/index.html'), /툴지기/);
   assert.match(read('en/about/index.html'), /Toolkeeper/);
+});
+
+test('홈 첫 문장에 브랜드와 도메인이 있고 소개 페이지가 홈으로 연결된다', () => {
+  assert.match(read('ko/index.html'), /<p class="lead">모아툴\(moatool\.com\)은 /);
+  assert.match(read('en/index.html'), /<p class="lead">moatool \(moatool\.com\) is /);
+  assert.match(read('ko/about/index.html'), /<p class="home-link"><a href="\/ko\/">모아툴 전체 도구 28가지 보기 →<\/a><\/p>/);
+  assert.match(read('en/about/index.html'), /<p class="home-link"><a href="\/en\/">See all 28 moatool tools →<\/a><\/p>/);
 });
 
 test('짧았던 한국어 가이드 3개에 계산 표가 있다', () => {
