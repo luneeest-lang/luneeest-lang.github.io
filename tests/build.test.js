@@ -1197,6 +1197,19 @@ test('홈 첫 문장에 브랜드와 도메인이 있고 소개 페이지가 홈
   assert.match(read('en/about/index.html'), /<p class="home-link"><a href="\/en\/">See all 28 moatool tools →<\/a><\/p>/);
 });
 
+test('퇴직금·실업급여 계산기에 공식 계산기 대조표가 있다', () => {
+  const sev = read('ko/severance/index.html');
+  assert.match(sev, /<h2>고용노동부 퇴직금 계산기와 비교한 결과<\/h2>/);
+  assert.match(sev, /<td>7,868,434원<\/td><td>7,868,434원<\/td>/);
+  assert.match(sev, /<td>22,471,098원<\/td><td>22,471,097원<\/td>/);
+  const ub = read('ko/unemployment-benefit/index.html');
+  assert.match(ub, /<h2>고용24 실업급여 모의계산과 비교한 결과<\/h2>/);
+  assert.match(ub, /<td>180일 11,888,640원<\/td><td>180일 11,888,640원<\/td>/);
+  assert.match(ub, /<td>210일 14,279,958원<\/td><td>210일 14,280,000원<\/td>/);
+  assert.match(read('en/severance/index.html'), /<h2>Checked against the Ministry of Employment and Labor calculator<\/h2>/);
+  assert.match(read('en/unemployment-benefit/index.html'), /<h2>Checked against the official Work24 estimate<\/h2>/);
+});
+
 test('짧았던 한국어 가이드 3개에 계산 표가 있다', () => {
   const expect = { 'loan-repayment-methods': 3, bmi: 2, 'char-count': 3 };
   for (const [slug, min] of Object.entries(expect)) {

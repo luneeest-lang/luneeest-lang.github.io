@@ -24,7 +24,7 @@
   <meta property="og:image:height" content="630">
   <meta property="og:locale" content="ko_KR">
   <meta name="twitter:card" content="summary_large_image">
-  <script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"WebApplication","@id":"https://moatool.com/ko/unemployment-benefit/#app","name":"실업급여 계산기","description":"마지막 근무일과 퇴사 전 3개월 임금, 나이, 고용보험 가입기간을 넣으면 구직급여 하루 금액과 받을 수 있는 일수, 총액을 계산합니다. 2026·2027년 상한액과 하한액을 반영합니다.","url":"https://moatool.com/ko/unemployment-benefit/","inLanguage":"ko","applicationCategory":"UtilitiesApplication","operatingSystem":"Any","browserRequirements":"Requires JavaScript","isAccessibleForFree":true,"offers":{"@type":"Offer","price":"0","priceCurrency":"KRW"},"dateModified":"2026-11-25","publisher":{"@id":"https://moatool.com/#organization"}},{"@type":"Organization","@id":"https://moatool.com/#organization","name":"모아툴","alternateName":["moatool","moatool.com"],"description":"모아툴(moatool.com)은 연봉 실수령액, 날짜, 만 나이 같은 생활 계산기와 공식 자료를 바탕으로 쓴 가이드를 무료로 제공하는 사이트입니다.","url":"https://moatool.com/","logo":"https://moatool.com/assets/apple-touch-icon.png","sameAs":["https://blog.naver.com/dcvok"]},{"@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"홈","item":"https://moatool.com/ko/"},{"@type":"ListItem","position":2,"name":"실업급여 계산기","item":"https://moatool.com/ko/unemployment-benefit/"}]}]}</script>
+  <script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"WebApplication","@id":"https://moatool.com/ko/unemployment-benefit/#app","name":"실업급여 계산기","description":"마지막 근무일과 퇴사 전 3개월 임금, 나이, 고용보험 가입기간을 넣으면 구직급여 하루 금액과 받을 수 있는 일수, 총액을 계산합니다. 2026·2027년 상한액과 하한액을 반영합니다.","url":"https://moatool.com/ko/unemployment-benefit/","inLanguage":"ko","applicationCategory":"UtilitiesApplication","operatingSystem":"Any","browserRequirements":"Requires JavaScript","isAccessibleForFree":true,"offers":{"@type":"Offer","price":"0","priceCurrency":"KRW"},"dateModified":"2026-12-14","publisher":{"@id":"https://moatool.com/#organization"}},{"@type":"Organization","@id":"https://moatool.com/#organization","name":"모아툴","alternateName":["moatool","moatool.com"],"description":"모아툴(moatool.com)은 연봉 실수령액, 날짜, 만 나이 같은 생활 계산기와 공식 자료를 바탕으로 쓴 가이드를 무료로 제공하는 사이트입니다.","url":"https://moatool.com/","logo":"https://moatool.com/assets/apple-touch-icon.png","sameAs":["https://blog.naver.com/dcvok"]},{"@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"홈","item":"https://moatool.com/ko/"},{"@type":"ListItem","position":2,"name":"실업급여 계산기","item":"https://moatool.com/ko/unemployment-benefit/"}]}]}</script>
   <link rel="stylesheet" href="/assets/style.css?v=3621af47">
   <link rel="icon" href="/assets/favicon.svg?v=3621af47" type="image/svg+xml">
   <link rel="icon" href="/favicon.ico" sizes="48x48">
@@ -157,6 +157,27 @@
     <h2>알아 두세요</h2>
     <ul><li>실업급여를 받으려면 이직일 이전 18개월 동안 고용보험 피보험 단위기간이 180일 이상이어야 하고, 비자발적으로 이직했으며, 일할 의사와 능력이 있고 재취업 활동을 해야 합니다(고용보험법 제40조).</li><li>실업 신고 후 처음 7일은 대기기간으로 구직급여가 지급되지 않습니다.</li><li>한 달 기준 금액은 하루 금액 × 30일로 어림한 값입니다. 실제로는 실업 인정일마다 인정받은 날만큼 지급됩니다.</li><li>2026년 9월 고용노동부는 상한액을 하한액의 103%로 연동하고 지급을 주 6일 기준으로 바꾸는 개편안을 보고했습니다. 법 개정이 끝나면 이 계산기를 갱신합니다.</li><li>이 계산 결과는 참고용이며 실제 수급 자격과 금액은 고용센터에서 결정합니다.</li></ul>
   </section>
+  <section class="extra">
+    <h2>고용24 실업급여 모의계산과 비교한 결과</h2>
+    <p>모아툴 실업급여 계산이 맞는지 고용24의 공식 구직급여 간편 모의계산(상용근로자)에 같은 조건을 넣어 비교했습니다(2026년 12월 14일 확인, 2026년 최저임금 10,320원 기준). 모아툴은 마지막 근무일을 2026년 3월 31일(최근 3개월 90일)로, 3개월 임금은 월급의 3배로 넣었습니다.</p>
+    
+    <div class="table-wrap"><table class="data-table">
+      <thead><tr><th scope="col">조건</th><th scope="col">고용24 간편 모의계산</th><th scope="col">모아툴</th><th scope="col">차이</th></tr></thead>
+      <tbody><tr><td>35세, 가입 3년, 하루 8시간, 월 300만 원</td><td>180일 11,888,640원</td><td>180일 11,888,640원</td><td>같음(하한액)</td></tr>
+<tr><td>52세, 가입 7년, 하루 8시간, 월 500만 원</td><td>240일 16,344,000원</td><td>240일 16,344,000원</td><td>같음(상한액)</td></tr>
+<tr><td>28세, 가입 1년 6개월, 하루 8시간, 월 200만 원</td><td>150일 9,907,200원</td><td>150일 9,907,200원</td><td>같음(하한액)</td></tr>
+<tr><td>40세, 가입 2년 6개월, 하루 4시간, 월 150만 원</td><td>150일 4,953,600원</td><td>150일 4,953,600원</td><td>같음(4시간 하한액)</td></tr>
+<tr><td>33세, 가입 5년, 하루 8시간, 월 340만 원</td><td>210일 14,279,958원</td><td>210일 14,280,000원</td><td>42원</td></tr>
+<tr><td>45세 장애인, 가입 10년 10개월, 하루 8시간, 월 340만 원</td><td>270일 18,359,946원</td><td>270일 18,360,000원</td><td>54원</td></tr></tbody>
+    </table></div>
+  </section>
+  <section class="extra">
+    <h2>몇십 원 차이가 나는 이유</h2>
+    <p>상한액(하루 68,100원)이나 하한액(8시간 기준 66,048원)에 걸리는 경우는 두 계산이 같습니다. 그 사이 금액에서는 끝자리 처리가 다릅니다. 고용24 간편 계산은 월 340만 원을 30으로 나눈 평균임금에서 원 미만을 버린 113,333원의 60%인 67,999.8원을 하루 금액으로 씁니다. 모아툴은 113,333.33…원의 60%인 68,000원에서 원 미만을 버립니다.</p>
+    <p>또 모아툴은 퇴직 전 3개월의 실제 날짜 수(89~92일)로 나눕니다. 근로기준법의 평균임금 정의를 따른 것입니다. 그래서 최근 3개월이 91일이면 하루 금액이 67,252원처럼 조금 낮아질 수 있습니다. 실제 금액은 고용센터가 이직확인서의 임금과 근로시간으로 정하므로, 두 계산 모두 참고용으로 보세요.</p>
+    
+    
+  </section>
   <section class="related-guide">
     <h2>관련 가이드</h2>
     <p><a href="/ko/guides/unemployment-benefit/">실업급여 조건과 계산법</a></p>
@@ -187,9 +208,9 @@
   </section>
   <section class="sources">
     <h2>참고 자료</h2>
-    <ul><li><a href="https://www.moel.go.kr/faq/faqView.do?seqRepeat=204" target="_blank" rel="noopener noreferrer">고용노동부: 실업급여의 지급기간 및 지급금액 (소정급여일수표)</a></li><li><a href="https://www.law.go.kr/법령/고용보험법" target="_blank" rel="noopener noreferrer">국가법령정보센터: 고용보험법 (제40조 수급 요건, 제46조 구직급여일액, 별표 1)</a></li><li><a href="https://www.law.go.kr/법령/고용보험법시행령" target="_blank" rel="noopener noreferrer">국가법령정보센터: 고용보험법 시행령 (제68조 급여기초 임금일액의 상한액)</a></li><li><a href="https://www.moel.go.kr/news/enews/report/enewsView.do?news_seq=19744" target="_blank" rel="noopener noreferrer">고용노동부: 2027년도 적용 최저임금 시간급 10,700원 (보도자료)</a></li><li><a href="https://www.etoday.co.kr/news/view/2620387" target="_blank" rel="noopener noreferrer">이투데이: 구직급여 상한액 축소·지급기간 연장 개편안 보도 (2026년 9월)</a></li></ul>
+    <ul><li><a href="https://www.moel.go.kr/faq/faqView.do?seqRepeat=204" target="_blank" rel="noopener noreferrer">고용노동부: 실업급여의 지급기간 및 지급금액 (소정급여일수표)</a></li><li><a href="https://www.law.go.kr/법령/고용보험법" target="_blank" rel="noopener noreferrer">국가법령정보센터: 고용보험법 (제40조 수급 요건, 제46조 구직급여일액, 별표 1)</a></li><li><a href="https://www.law.go.kr/법령/고용보험법시행령" target="_blank" rel="noopener noreferrer">국가법령정보센터: 고용보험법 시행령 (제68조 급여기초 임금일액의 상한액)</a></li><li><a href="https://www.moel.go.kr/news/enews/report/enewsView.do?news_seq=19744" target="_blank" rel="noopener noreferrer">고용노동부: 2027년도 적용 최저임금 시간급 10,700원 (보도자료)</a></li><li><a href="https://www.etoday.co.kr/news/view/2620387" target="_blank" rel="noopener noreferrer">이투데이: 구직급여 상한액 축소·지급기간 연장 개편안 보도 (2026년 9월)</a></li><li><a href="https://m.work24.go.kr/cm/c/f/1100/selecSimulate.do?systId=SI00000411" target="_blank" rel="noopener noreferrer">고용24: 구직급여 지급액 모의계산</a></li></ul>
   </section>
-  <p class="updated">최종 수정일: 2026-11-25</p>
+  <p class="updated">최종 수정일: 2026-12-14</p>
 </main>
 <footer class="site-footer">
   <p>입력하신 값은 저장되거나 서버로 전송되지 않습니다. 광고 서비스는 쿠키를 사용할 수 있습니다.</p>

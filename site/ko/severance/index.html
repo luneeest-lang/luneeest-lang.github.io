@@ -24,7 +24,7 @@
   <meta property="og:image:height" content="630">
   <meta property="og:locale" content="ko_KR">
   <meta name="twitter:card" content="summary_large_image">
-  <script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"WebApplication","@id":"https://moatool.com/ko/severance/#app","name":"퇴직금 계산기","description":"입사일과 퇴직일, 3개월 임금, 상여금, 연차수당을 넣으면 고용노동부 계산 방식으로 퇴직금 개략액을 계산합니다.","url":"https://moatool.com/ko/severance/","inLanguage":"ko","applicationCategory":"UtilitiesApplication","operatingSystem":"Any","browserRequirements":"Requires JavaScript","isAccessibleForFree":true,"offers":{"@type":"Offer","price":"0","priceCurrency":"KRW"},"dateModified":"2026-11-25","publisher":{"@id":"https://moatool.com/#organization"}},{"@type":"Organization","@id":"https://moatool.com/#organization","name":"모아툴","alternateName":["moatool","moatool.com"],"description":"모아툴(moatool.com)은 연봉 실수령액, 날짜, 만 나이 같은 생활 계산기와 공식 자료를 바탕으로 쓴 가이드를 무료로 제공하는 사이트입니다.","url":"https://moatool.com/","logo":"https://moatool.com/assets/apple-touch-icon.png","sameAs":["https://blog.naver.com/dcvok"]},{"@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"홈","item":"https://moatool.com/ko/"},{"@type":"ListItem","position":2,"name":"퇴직금 계산기","item":"https://moatool.com/ko/severance/"}]}]}</script>
+  <script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"WebApplication","@id":"https://moatool.com/ko/severance/#app","name":"퇴직금 계산기","description":"입사일과 퇴직일, 3개월 임금, 상여금, 연차수당을 넣으면 고용노동부 계산 방식으로 퇴직금 개략액을 계산합니다.","url":"https://moatool.com/ko/severance/","inLanguage":"ko","applicationCategory":"UtilitiesApplication","operatingSystem":"Any","browserRequirements":"Requires JavaScript","isAccessibleForFree":true,"offers":{"@type":"Offer","price":"0","priceCurrency":"KRW"},"dateModified":"2026-12-14","publisher":{"@id":"https://moatool.com/#organization"}},{"@type":"Organization","@id":"https://moatool.com/#organization","name":"모아툴","alternateName":["moatool","moatool.com"],"description":"모아툴(moatool.com)은 연봉 실수령액, 날짜, 만 나이 같은 생활 계산기와 공식 자료를 바탕으로 쓴 가이드를 무료로 제공하는 사이트입니다.","url":"https://moatool.com/","logo":"https://moatool.com/assets/apple-touch-icon.png","sameAs":["https://blog.naver.com/dcvok"]},{"@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"홈","item":"https://moatool.com/ko/"},{"@type":"ListItem","position":2,"name":"퇴직금 계산기","item":"https://moatool.com/ko/severance/"}]}]}</script>
   <link rel="stylesheet" href="/assets/style.css?v=3621af47">
   <link rel="icon" href="/assets/favicon.svg?v=3621af47" type="image/svg+xml">
   <link rel="icon" href="/favicon.ico" sizes="48x48">
@@ -154,6 +154,23 @@
     <h2>알아 두세요</h2>
     <ul><li>퇴직일은 마지막으로 근무한 날의 다음 날입니다. 고용노동부 퇴직금 계산기도 같은 방식으로 입력하도록 안내합니다.</li><li>3개월 전 같은 날짜가 없는 경우(예: 5월 31일 퇴직)에는 그 달의 마지막 날부터 계산합니다. 이 처리 방식은 공식 자료에서 확인하지 못해서 고용노동부 계산기와 1~3일 차이가 날 수 있습니다. 화면에 표시되는 산정 기간을 확인하세요.</li><li>퇴직하면서 처음 지급 사유가 생긴 미사용 연차수당은 평균임금에 넣지 않습니다. 퇴직 전년도에 발생한 연차의 미사용 수당만 입력하세요.</li><li>육아휴직처럼 평균임금 산정에서 빼야 하는 기간이 있으면 이 계산기로는 정확히 계산할 수 없습니다. 고용노동부 계산기를 이용하세요.</li><li>주 소정근로시간이 15시간 미만인 경우도 지급 대상이 아니지만, 이 계산기는 근로시간을 확인하지 않습니다.</li><li>이 계산기는 통상임금과 비교하지 않습니다. 통상임금이 더 크다면 실제 퇴직금이 더 많을 수 있습니다.</li><li>퇴직소득세 등 세금은 반영하지 않은 세전 금액입니다. 퇴직연금에 가입한 경우 지급 방식이 다를 수 있습니다.</li></ul>
   </section>
+  <section class="extra">
+    <h2>고용노동부 퇴직금 계산기와 비교한 결과</h2>
+    <p>모아툴 퇴직금 계산이 맞는지 고용노동부 공식 퇴직금 계산기(moel.go.kr)에 같은 값을 넣어 비교했습니다(2026년 12월 14일 확인). 두 계산기 모두 퇴직일은 마지막으로 근무한 날의 다음 날로 넣습니다.</p>
+    
+    <div class="table-wrap"><table class="data-table">
+      <thead><tr><th scope="col">예시</th><th scope="col">고용노동부 계산기</th><th scope="col">모아툴</th><th scope="col">차이</th></tr></thead>
+      <tbody><tr><td>고용노동부 안내 예제: 2014.10.2 입사, 2017.9.16 퇴직, 3개월 임금 708만 원, 연간 상여금 400만 원, 연차수당 30만 원</td><td>7,868,434원</td><td>7,868,434원</td><td>같음</td></tr>
+<tr><td>모아툴 기본 예시: 2023.3.2 입사, 2026.3.1 퇴직, 3개월 임금 900만 원</td><td>9,000,000원</td><td>9,000,000원</td><td>같음</td></tr>
+<tr><td>2021.7.1 입사, 2026.7.1 퇴직, 월 400만 원, 연간 상여금 600만 원, 연차수당 50만 원</td><td>22,471,098원</td><td>22,471,097원</td><td>1원</td></tr></tbody>
+    </table></div>
+  </section>
+  <section class="extra">
+    <h2>1원 차이가 나는 이유</h2>
+    <p>세 번째 예시에서 1일 평균임금은 13,625,000원 ÷ 91일 = 149,725.274…원입니다. 고용노동부 계산기는 이 값을 전(0.01원) 단위로 올려 149,725.28원으로 계산하고, 모아툴은 끝자리를 자르지 않고 그대로 곱한 뒤 마지막에 원 단위로 반올림합니다. 그래서 1원이 차이 납니다. 실제 지급액은 회사의 계산 방식과 내규에 따라 이 정도 차이가 날 수 있습니다.</p>
+    
+    
+  </section>
   <section class="related-guide">
     <h2>관련 가이드</h2>
     <p><a href="/ko/guides/severance/">퇴직금 계산 방법 총정리</a></p>
@@ -186,7 +203,7 @@
     <h2>참고 자료</h2>
     <ul><li><a href="https://www.moel.go.kr/faq/faqView.do?seqRepeat=89" target="_blank" rel="noopener noreferrer">고용노동부: 퇴직금 및 평균임금 산정공식</a></li><li><a href="https://www.moel.go.kr/retirementpayCal.do" target="_blank" rel="noopener noreferrer">고용노동부: 퇴직금 계산기 (입력 방법 안내)</a></li><li><a href="https://www.moel.go.kr/minwon/fastcounsel/fastcounselView.do?inetDcssMngId=202104290955137991000" target="_blank" rel="noopener noreferrer">고용노동부 민원 답변: 퇴직금 산정 시 연차수당 3/12 포함</a></li><li><a href="https://www.law.go.kr/법령/근로자퇴직급여보장법" target="_blank" rel="noopener noreferrer">국가법령정보센터: 근로자퇴직급여 보장법</a></li></ul>
   </section>
-  <p class="updated">최종 수정일: 2026-11-25</p>
+  <p class="updated">최종 수정일: 2026-12-14</p>
 </main>
 <footer class="site-footer">
   <p>입력하신 값은 저장되거나 서버로 전송되지 않습니다. 광고 서비스는 쿠키를 사용할 수 있습니다.</p>

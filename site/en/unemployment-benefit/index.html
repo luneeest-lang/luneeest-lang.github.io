@@ -24,7 +24,7 @@
   <meta property="og:image:height" content="630">
   <meta property="og:locale" content="en_US">
   <meta name="twitter:card" content="summary_large_image">
-  <script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"WebApplication","@id":"https://moatool.com/en/unemployment-benefit/#app","name":"Korean unemployment benefit calculator","description":"Estimate Korean unemployment benefits: 60% of average daily wage, 66,048 to 68,100 won a day for full-time work in 2026, for 120 to 270 days. 2027 included.","url":"https://moatool.com/en/unemployment-benefit/","inLanguage":"en","applicationCategory":"UtilitiesApplication","operatingSystem":"Any","browserRequirements":"Requires JavaScript","isAccessibleForFree":true,"offers":{"@type":"Offer","price":"0","priceCurrency":"USD"},"dateModified":"2026-11-25","publisher":{"@id":"https://moatool.com/#organization"}},{"@type":"Organization","@id":"https://moatool.com/#organization","name":"모아툴","alternateName":["moatool","moatool.com"],"description":"모아툴(moatool.com)은 연봉 실수령액, 날짜, 만 나이 같은 생활 계산기와 공식 자료를 바탕으로 쓴 가이드를 무료로 제공하는 사이트입니다.","url":"https://moatool.com/","logo":"https://moatool.com/assets/apple-touch-icon.png","sameAs":["https://blog.naver.com/dcvok"]},{"@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Home","item":"https://moatool.com/en/"},{"@type":"ListItem","position":2,"name":"Korean unemployment benefit calculator","item":"https://moatool.com/en/unemployment-benefit/"}]}]}</script>
+  <script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"WebApplication","@id":"https://moatool.com/en/unemployment-benefit/#app","name":"Korean unemployment benefit calculator","description":"Estimate Korean unemployment benefits: 60% of average daily wage, 66,048 to 68,100 won a day for full-time work in 2026, for 120 to 270 days. 2027 included.","url":"https://moatool.com/en/unemployment-benefit/","inLanguage":"en","applicationCategory":"UtilitiesApplication","operatingSystem":"Any","browserRequirements":"Requires JavaScript","isAccessibleForFree":true,"offers":{"@type":"Offer","price":"0","priceCurrency":"USD"},"dateModified":"2026-12-14","publisher":{"@id":"https://moatool.com/#organization"}},{"@type":"Organization","@id":"https://moatool.com/#organization","name":"모아툴","alternateName":["moatool","moatool.com"],"description":"모아툴(moatool.com)은 연봉 실수령액, 날짜, 만 나이 같은 생활 계산기와 공식 자료를 바탕으로 쓴 가이드를 무료로 제공하는 사이트입니다.","url":"https://moatool.com/","logo":"https://moatool.com/assets/apple-touch-icon.png","sameAs":["https://blog.naver.com/dcvok"]},{"@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Home","item":"https://moatool.com/en/"},{"@type":"ListItem","position":2,"name":"Korean unemployment benefit calculator","item":"https://moatool.com/en/unemployment-benefit/"}]}]}</script>
   <link rel="stylesheet" href="/assets/style.css?v=3621af47">
   <link rel="icon" href="/assets/favicon.svg?v=3621af47" type="image/svg+xml">
   <link rel="icon" href="/favicon.ico" sizes="48x48">
@@ -157,6 +157,27 @@
     <h2>Good to know</h2>
     <ul><li>To qualify you generally need at least 180 insured days in the 18 months before leaving, an involuntary separation, the ability and willingness to work, and active job seeking (Employment Insurance Act Article 40).</li><li>The first 7 days after you file are a waiting period with no benefit.</li><li>The 30-day figure is an approximation. Benefits are paid for the days recognized at each unemployment check-in.</li><li>In September 2026 the Ministry of Employment and Labor reported a reform plan that would tie the cap to 103% of the floor and pay on a six-day-week basis. This calculator will be updated if the law changes.</li><li>Results are estimates. The employment center decides eligibility and the actual amount.</li></ul>
   </section>
+  <section class="extra">
+    <h2>Checked against the official Work24 estimate</h2>
+    <p>To check this calculator, the same cases were entered in Work24&#39;s official quick estimate for regular employees (in Korean) on 14 December 2026, using the 2026 minimum wage of 10,320 won. In moatool the last working day was 31 March 2026 (a 90-day three-month period) and the three-month wages were three times the monthly pay.</p>
+    
+    <div class="table-wrap"><table class="data-table">
+      <thead><tr><th scope="col">Case</th><th scope="col">Work24 estimate</th><th scope="col">moatool</th><th scope="col">Difference</th></tr></thead>
+      <tbody><tr><td>Age 35, 3 years insured, 8 hours a day, 3,000,000 a month</td><td>180 days, 11,888,640 won</td><td>180 days, 11,888,640 won</td><td>None (floor)</td></tr>
+<tr><td>Age 52, 7 years, 8 hours, 5,000,000 a month</td><td>240 days, 16,344,000 won</td><td>240 days, 16,344,000 won</td><td>None (cap)</td></tr>
+<tr><td>Age 28, 1.5 years, 8 hours, 2,000,000 a month</td><td>150 days, 9,907,200 won</td><td>150 days, 9,907,200 won</td><td>None (floor)</td></tr>
+<tr><td>Age 40, 2.5 years, 4 hours, 1,500,000 a month</td><td>150 days, 4,953,600 won</td><td>150 days, 4,953,600 won</td><td>None (4-hour floor)</td></tr>
+<tr><td>Age 33, 5 years, 8 hours, 3,400,000 a month</td><td>210 days, 14,279,958 won</td><td>210 days, 14,280,000 won</td><td>42 won</td></tr>
+<tr><td>Age 45 with a disability, 10 years 10 months, 8 hours, 3,400,000 a month</td><td>270 days, 18,359,946 won</td><td>270 days, 18,360,000 won</td><td>54 won</td></tr></tbody>
+    </table></div>
+  </section>
+  <section class="extra">
+    <h2>Why some results differ by a few dozen won</h2>
+    <p>When the cap (68,100 won a day) or the floor (66,048 won for 8 hours) applies, both give the same result. In between, rounding differs: the Work24 quick estimate divides monthly pay by 30, drops the fraction (113,333 won) and pays 60% of that, 67,999.8 won a day. moatool takes 60% of 113,333.33… won and drops the fraction, giving 68,000 won.</p>
+    <p>moatool also divides by the real number of days in the last three months (89 to 92), as the Labor Standards Act defines the average wage, so a 91-day period gives a slightly lower amount such as 67,252 won. The job center sets the actual amount from your separation certificate, so treat both as estimates.</p>
+    
+    
+  </section>
   <section class="related-guide">
     <h2>Related guide</h2>
     <p><a href="/en/guides/korea-unemployment-benefits/">Unemployment benefits in Korea for foreign workers</a></p>
@@ -187,9 +208,9 @@
   </section>
   <section class="sources">
     <h2>Sources</h2>
-    <ul><li><a href="https://www.moel.go.kr/faq/faqView.do?seqRepeat=204" target="_blank" rel="noopener noreferrer">Ministry of Employment and Labor: unemployment benefit days and amount (in Korean)</a></li><li><a href="https://www.law.go.kr/법령/고용보험법" target="_blank" rel="noopener noreferrer">National Law Information Center: Employment Insurance Act, Articles 40 and 46 and Table 1 (in Korean)</a></li><li><a href="https://www.law.go.kr/법령/고용보험법시행령" target="_blank" rel="noopener noreferrer">National Law Information Center: Enforcement Decree, Article 68 wage cap (in Korean)</a></li><li><a href="https://www.moel.go.kr/news/enews/report/enewsView.do?news_seq=19744" target="_blank" rel="noopener noreferrer">Ministry of Employment and Labor: 2027 minimum wage (in Korean)</a></li><li><a href="https://www.etoday.co.kr/news/view/2620387" target="_blank" rel="noopener noreferrer">eToday: report on the proposed 2027 benefit reform, September 2026 (in Korean)</a></li></ul>
+    <ul><li><a href="https://www.moel.go.kr/faq/faqView.do?seqRepeat=204" target="_blank" rel="noopener noreferrer">Ministry of Employment and Labor: unemployment benefit days and amount (in Korean)</a></li><li><a href="https://www.law.go.kr/법령/고용보험법" target="_blank" rel="noopener noreferrer">National Law Information Center: Employment Insurance Act, Articles 40 and 46 and Table 1 (in Korean)</a></li><li><a href="https://www.law.go.kr/법령/고용보험법시행령" target="_blank" rel="noopener noreferrer">National Law Information Center: Enforcement Decree, Article 68 wage cap (in Korean)</a></li><li><a href="https://www.moel.go.kr/news/enews/report/enewsView.do?news_seq=19744" target="_blank" rel="noopener noreferrer">Ministry of Employment and Labor: 2027 minimum wage (in Korean)</a></li><li><a href="https://www.etoday.co.kr/news/view/2620387" target="_blank" rel="noopener noreferrer">eToday: report on the proposed 2027 benefit reform, September 2026 (in Korean)</a></li><li><a href="https://m.work24.go.kr/cm/c/f/1100/selecSimulate.do?systId=SI00000411" target="_blank" rel="noopener noreferrer">Work24: unemployment benefit estimate (in Korean)</a></li></ul>
   </section>
-  <p class="updated">Last updated: 2026-11-25</p>
+  <p class="updated">Last updated: 2026-12-14</p>
 </main>
 <footer class="site-footer">
   <p>Values you enter are never stored or sent to a server. Advertising partners may use cookies.</p>

@@ -81,5 +81,47 @@
       "url": "https://www.law.go.kr/법령/근로자퇴직급여보장법"
     }
   ],
-  "updated": "2026-11-25"
+  "updated": "2026-12-14",
+  "sections": [
+    {
+      "heading": "Checked against the Ministry of Employment and Labor calculator",
+      "paragraphs": [
+        "To check this calculator, the same values were entered in the official severance calculator of the Ministry of Employment and Labor (moel.go.kr, in Korean) on 14 December 2026. In both, the leaving date is the day after the last working day."
+      ],
+      "table": {
+        "headers": [
+          "Example",
+          "Ministry calculator",
+          "moatool",
+          "Difference"
+        ],
+        "rows": [
+          [
+            "Ministry's own example: hired 2014-10-02, left 2017-09-16, 3-month wages 7,080,000, yearly bonus 4,000,000, leave pay 300,000",
+            "7,868,434 won",
+            "7,868,434 won",
+            "None"
+          ],
+          [
+            "moatool default: hired 2023-03-02, left 2026-03-01, 3-month wages 9,000,000",
+            "9,000,000 won",
+            "9,000,000 won",
+            "None"
+          ],
+          [
+            "Hired 2021-07-01, left 2026-07-01, 4,000,000 a month, yearly bonus 6,000,000, leave pay 500,000",
+            "22,471,098 won",
+            "22,471,097 won",
+            "1 won"
+          ]
+        ]
+      }
+    },
+    {
+      "heading": "Why one example differs by 1 won",
+      "paragraphs": [
+        "In the third example the average daily wage is 13,625,000 ÷ 91 days = 149,725.274… won. The ministry's calculator rounds this up to 149,725.28 won before multiplying, while moatool keeps the full value and rounds only the final amount. Real payouts can differ by a few won depending on how the employer rounds."
+      ]
+    }
+  ]
 }

@@ -92,7 +92,72 @@
     {
       "title": "eToday: report on the proposed 2027 benefit reform, September 2026 (in Korean)",
       "url": "https://www.etoday.co.kr/news/view/2620387"
+    },
+    {
+      "title": "Work24: unemployment benefit estimate (in Korean)",
+      "url": "https://m.work24.go.kr/cm/c/f/1100/selecSimulate.do?systId=SI00000411"
     }
   ],
-  "updated": "2026-11-25"
+  "updated": "2026-12-14",
+  "sections": [
+    {
+      "heading": "Checked against the official Work24 estimate",
+      "paragraphs": [
+        "To check this calculator, the same cases were entered in Work24's official quick estimate for regular employees (in Korean) on 14 December 2026, using the 2026 minimum wage of 10,320 won. In moatool the last working day was 31 March 2026 (a 90-day three-month period) and the three-month wages were three times the monthly pay."
+      ],
+      "table": {
+        "headers": [
+          "Case",
+          "Work24 estimate",
+          "moatool",
+          "Difference"
+        ],
+        "rows": [
+          [
+            "Age 35, 3 years insured, 8 hours a day, 3,000,000 a month",
+            "180 days, 11,888,640 won",
+            "180 days, 11,888,640 won",
+            "None (floor)"
+          ],
+          [
+            "Age 52, 7 years, 8 hours, 5,000,000 a month",
+            "240 days, 16,344,000 won",
+            "240 days, 16,344,000 won",
+            "None (cap)"
+          ],
+          [
+            "Age 28, 1.5 years, 8 hours, 2,000,000 a month",
+            "150 days, 9,907,200 won",
+            "150 days, 9,907,200 won",
+            "None (floor)"
+          ],
+          [
+            "Age 40, 2.5 years, 4 hours, 1,500,000 a month",
+            "150 days, 4,953,600 won",
+            "150 days, 4,953,600 won",
+            "None (4-hour floor)"
+          ],
+          [
+            "Age 33, 5 years, 8 hours, 3,400,000 a month",
+            "210 days, 14,279,958 won",
+            "210 days, 14,280,000 won",
+            "42 won"
+          ],
+          [
+            "Age 45 with a disability, 10 years 10 months, 8 hours, 3,400,000 a month",
+            "270 days, 18,359,946 won",
+            "270 days, 18,360,000 won",
+            "54 won"
+          ]
+        ]
+      }
+    },
+    {
+      "heading": "Why some results differ by a few dozen won",
+      "paragraphs": [
+        "When the cap (68,100 won a day) or the floor (66,048 won for 8 hours) applies, both give the same result. In between, rounding differs: the Work24 quick estimate divides monthly pay by 30, drops the fraction (113,333 won) and pays 60% of that, 67,999.8 won a day. moatool takes 60% of 113,333.33… won and drops the fraction, giving 68,000 won.",
+        "moatool also divides by the real number of days in the last three months (89 to 92), as the Labor Standards Act defines the average wage, so a 91-day period gives a slightly lower amount such as 67,252 won. The job center sets the actual amount from your separation certificate, so treat both as estimates."
+      ]
+    }
+  ]
 }
