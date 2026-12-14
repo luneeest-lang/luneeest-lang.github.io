@@ -1,0 +1,51 @@
+{
+  "slug": "terms",
+  "title": "Terms of Use | moatool",
+  "description": "The terms for using the moatool (moatool.com) calculators and guides: what the results are, how you may use the content, ads, and how these terms change.",
+  "h1": "Terms of Use",
+  "updated": "2026-12-14",
+  "intro": "These terms cover the calculators, tools and guides on moatool (moatool.com). By using the site you agree to them. Effective 14 December 2026.",
+  "sections": [
+    {
+      "heading": "The service",
+      "paragraphs": [
+        "moatool offers free calculators, text and everyday tools, and guides based on Korean law and official sources. There is no sign-up or login, and the values you enter are calculated in your own browser and never sent to a server.",
+        "The operator may add, change or remove tools and articles to improve the site."
+      ]
+    },
+    {
+      "heading": "What the results are, and responsibility",
+      "paragraphs": [
+        "Results and explanations are reference information built from Korean law, government sources and published standards. Actual severance pay, unemployment benefits, taxes or loan terms are set by employers, agencies and lenders after checking your situation, so they may differ.",
+        "Check with the agency concerned or a professional before an important decision. The operator works to keep the information accurate but, except for intent or gross negligence, is not liable for losses from relying on a result as it is."
+      ]
+    },
+    {
+      "heading": "Using the content",
+      "paragraphs": [
+        "The articles, tables, design and code belong to the operator. Quoting part of a page with credit (moatool and the page address) is fine; copying whole articles or tables onto another site is not.",
+        "You may use the numbers you calculate freely. Files you make with tools such as the image compressor or QR code maker belong to you as the owner of the original material."
+      ]
+    },
+    {
+      "heading": "What we ask of users",
+      "items": [
+        "Do not send excessive automated requests that disrupt the site.",
+        "Do not attack the site or stop others from using it.",
+        "Do not use the tools to infringe the rights of others or break the law."
+      ]
+    },
+    {
+      "heading": "Ads",
+      "paragraphs": [
+        "The site may show Google AdSense ads to cover running costs. Ads are kept apart from tool inputs and results. See the privacy policy for ads and cookies."
+      ]
+    },
+    {
+      "heading": "Changes and questions",
+      "paragraphs": [
+        "When these terms change, the date on this page is updated and the change is noted in the update history on the About page. Send questions through the email on the Contact page."
+      ]
+    }
+  ]
+}

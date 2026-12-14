@@ -221,7 +221,7 @@ function footer(ui, lang) {
   const text = siteConfig.adsenseClient ? `${ui.footer} ${ui.footerAds}` : ui.footer;
   return `<footer class="site-footer">
   <p>${escapeHtml(text)}</p>
-  <p><a href="/${lang}/guides/">${escapeHtml(ui.guidesLink)}</a> · <a href="/${lang}/about/">${escapeHtml(ui.aboutLink)}</a> · <a href="/${lang}/contact/">${escapeHtml(ui.contactLink)}</a> · <a href="/${lang}/privacy/">${escapeHtml(ui.privacyLink)}</a></p>
+  <p><a href="/${lang}/guides/">${escapeHtml(ui.guidesLink)}</a> · <a href="/${lang}/about/">${escapeHtml(ui.aboutLink)}</a> · <a href="/${lang}/contact/">${escapeHtml(ui.contactLink)}</a> · <a href="/${lang}/privacy/">${escapeHtml(ui.privacyLink)}</a> · <a href="/${lang}/terms/">${escapeHtml(ui.termsLink)}</a></p>
 </footer>`;
 }
 
@@ -896,7 +896,7 @@ ${footer(ui, lang)}
 }
 
 function renderAboutPage({ lang, page, ui, alternates, origin, schemaType = 'AboutPage' }) {
-  const contact = siteConfig.contactEmail
+  const contact = siteConfig.contactEmail && page.contact
     ? `<section class="contact">
     <h2>${escapeHtml(page.contact.heading)}</h2>
     <p>${escapeHtml(page.contact.text)}</p>

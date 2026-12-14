@@ -457,27 +457,39 @@
   </url>
   <url>
     <loc>https://moatool.com/ko/about/</loc>
-    <lastmod>2026-12-06</lastmod>
+    <lastmod>2026-12-14</lastmod>
     <xhtml:link rel="alternate" hreflang="ko" href="https://moatool.com/ko/about/"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://moatool.com/en/about/"/>
   </url>
   <url>
     <loc>https://moatool.com/en/about/</loc>
-    <lastmod>2026-12-06</lastmod>
+    <lastmod>2026-12-14</lastmod>
     <xhtml:link rel="alternate" hreflang="ko" href="https://moatool.com/ko/about/"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://moatool.com/en/about/"/>
   </url>
   <url>
     <loc>https://moatool.com/ko/contact/</loc>
-    <lastmod>2026-11-15</lastmod>
+    <lastmod>2026-12-14</lastmod>
     <xhtml:link rel="alternate" hreflang="ko" href="https://moatool.com/ko/contact/"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://moatool.com/en/contact/"/>
   </url>
   <url>
     <loc>https://moatool.com/en/contact/</loc>
-    <lastmod>2026-11-15</lastmod>
+    <lastmod>2026-12-14</lastmod>
     <xhtml:link rel="alternate" hreflang="ko" href="https://moatool.com/ko/contact/"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://moatool.com/en/contact/"/>
+  </url>
+  <url>
+    <loc>https://moatool.com/ko/terms/</loc>
+    <lastmod>2026-12-14</lastmod>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://moatool.com/ko/terms/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://moatool.com/en/terms/"/>
+  </url>
+  <url>
+    <loc>https://moatool.com/en/terms/</loc>
+    <lastmod>2026-12-14</lastmod>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://moatool.com/ko/terms/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://moatool.com/en/terms/"/>
   </url>
   <url>
     <loc>https://moatool.com/ko/privacy/</loc>

@@ -58,9 +58,9 @@ test('계산기 페이지에 폼 입력 칸이 있다', () => {
   assert.match(page, /id="months"/);
 });
 
-test('페이지 수는 85 (루트 1, 404 1, 언어 홈 2, 도구 56, 개인정보 2, 소개 2, 연락처 2, 가이드 목록 2, 가이드 16)', () => {
+test('페이지 수는 87 (루트 1, 404 1, 언어 홈 2, 도구 56, 개인정보 2, 이용약관 2, 소개 2, 연락처 2, 가이드 목록 2, 가이드 16)', () => {
   const result = buildSite({ rootDir: ROOT, outDir: fs.mkdtempSync(path.join(os.tmpdir(), 'site-count-')) });
-  assert.equal(result.pages, 85);
+  assert.equal(result.pages, 87);
 });
 
 test('로직 파일이 site/assets/logic에 복사된다', () => {
@@ -241,6 +241,23 @@ test('모든 푸터에 개인정보처리방침 링크가 있다', () => {
 test('사이트맵에 개인정보처리방침 주소가 들어간다', () => {
   assert.match(read('sitemap.xml'), /\/ko\/privacy\//);
   assert.match(read('sitemap.xml'), /\/en\/privacy\//);
+});
+
+test('이용약관 페이지가 있고 푸터와 사이트맵에 연결된다', () => {
+  const ko = read('ko/terms/index.html');
+  assert.match(ko, /<h1>이용약관<\/h1>/);
+  assert.match(ko, /<h2>계산 결과의 성격과 책임<\/h2>/);
+  assert.doesNotMatch(ko, /<section class="contact">/);
+  assert.match(read('en/terms/index.html'), /<h1>Terms of Use<\/h1>/);
+  assert.match(read('ko/bmi/index.html'), /<a href="\/ko\/terms\/">이용약관<\/a>/);
+  assert.match(read('en/index.html'), /<a href="\/en\/terms\/">Terms of use<\/a>/);
+  assert.match(read('sitemap.xml'), /<loc>https:\/\/moatool\.com\/ko\/terms\/<\/loc>/);
+});
+
+test('소개 페이지 업데이트 기록과 문의 페이지가 최신이다', () => {
+  assert.match(read('ko/about/index.html'), /<li>2026-12-14: /);
+  assert.match(read('en/about/index.html'), /<li>2026-12-14: /);
+  assert.match(read('ko/contact/index.html'), /<p class="updated">최종 수정일: 2026-12-14<\/p>/);
 });
 
 test('설정이 비어 있으면 광고 코드와 ads.txt를 만들지 않는다', () => {

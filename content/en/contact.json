@@ -3,7 +3,7 @@
   "title": "Contact | moatool",
   "description": "Report errors, outdated rates, or ideas for new calculators and guides on moatool. We check reports against official sources before fixing them.",
   "h1": "Contact",
-  "updated": "2026-11-15",
+  "updated": "2026-12-14",
   "intro": "moatool is a free calculator site built and maintained by its operator. If a result differs from official sources, or a rule has changed and is not reflected yet, please let us know.",
   "sections": [
     {
@@ -22,6 +22,7 @@
       "heading": "How we handle reports",
       "paragraphs": [
         "We verify each report against official sources, fix the page, and update its last-updated date and the update history on the About page.",
+        "Every fix is listed by date in the update history on the About page, and the rules for using the site are in the Terms of Use.",
         "We cannot give legal or tax advice for individual cases. For that, contact official services such as the Ministry of Employment and Labor call center (1350) or the National Tax Service (126)."
       ]
     }

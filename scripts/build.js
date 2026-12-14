@@ -336,6 +336,18 @@ function buildSite({ rootDir, outDir, origin = SITE_ORIGIN, config = loadConfig(
     sitemapEntries.push({ lang, paths: contactPaths.paths, lastmod: page.updated });
   }
 
+  const termsPaths = { paths: { ko: '/ko/terms/', en: '/en/terms/' } };
+  for (const lang of LANGS) {
+    const page = readJson(path.join(rootDir, 'content', lang, 'terms.json'));
+    writePage(
+      outDir,
+      `${lang}/terms/index.html`,
+      renderAboutPage({ lang, page, ui: ui[lang], alternates: termsPaths, origin, schemaType: 'WebPage' })
+    );
+    pages += 1;
+    sitemapEntries.push({ lang, paths: termsPaths.paths, lastmod: page.updated });
+  }
+
   const privacyPaths = { paths: { ko: '/ko/privacy/', en: '/en/privacy/' } };
   for (const lang of LANGS) {
     writePage(
