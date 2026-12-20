@@ -58,9 +58,9 @@ test('계산기 페이지에 폼 입력 칸이 있다', () => {
   assert.match(page, /id="months"/);
 });
 
-test('페이지 수는 88 (루트 1, 404 1, 언어 홈 2, 도구 56, 개인정보 2, 이용약관 2, 소개 2, 연락처 2, 가이드 목록 2, 가이드 17)', () => {
+test('페이지 수는 90 (루트 1, 404 1, 언어 홈 2, 도구 58, 개인정보 2, 이용약관 2, 소개 2, 연락처 2, 가이드 목록 2, 가이드 17)', () => {
   const result = buildSite({ rootDir: ROOT, outDir: fs.mkdtempSync(path.join(os.tmpdir(), 'site-count-')) });
-  assert.equal(result.pages, 88);
+  assert.equal(result.pages, 90);
 });
 
 test('로직 파일이 site/assets/logic에 복사된다', () => {
@@ -134,7 +134,7 @@ test('홈의 모든 계산기 카드는 분야, 검색어, 아이콘을 가진�
   const home = read('ko/index.html');
   const groups = home.match(/<section class="category" data-group[\s\S]*?<\/section>/g);
   const cards = groups.join('').match(/<a class="tool-card"[^>]*>[\s\S]*?<\/a>/g);
-  assert.equal(cards.length, 28);
+  assert.equal(cards.length, 29);
   for (const card of cards) {
     assert.match(card, /data-group="(money|date|life|handy|text)"/);
     assert.match(card, /data-search="[^"]+"/);
@@ -1185,7 +1185,7 @@ test('가이드 목록 페이지에 가이드 고르는 법 안내가 있다', (
 test('소개 페이지에 운영자 소개와 최신 도구 수가 있다', () => {
   const about = read('ko/about/index.html');
   assert.match(about, /<h2>운영자 소개<\/h2>/);
-  assert.match(about, /28개/);
+  assert.match(about, /29개/);
   assert.doesNotMatch(about, /계산기 13개/);
   const en = read('en/about/index.html');
   assert.match(en, /<h2>About the operator<\/h2>/);
@@ -1227,8 +1227,8 @@ test('가이드 작성자는 필명 툴지기(Toolkeeper)로 표시된다', () =
 test('홈 첫 문장에 브랜드와 도메인이 있고 소개 페이지가 홈으로 연결된다', () => {
   assert.match(read('ko/index.html'), /<p class="lead">모아툴\(moatool\.com\)은 /);
   assert.match(read('en/index.html'), /<p class="lead">moatool \(moatool\.com\) is /);
-  assert.match(read('ko/about/index.html'), /<p class="home-link"><a href="\/ko\/">모아툴 전체 도구 28가지 보기 →<\/a><\/p>/);
-  assert.match(read('en/about/index.html'), /<p class="home-link"><a href="\/en\/">See all 28 moatool tools →<\/a><\/p>/);
+  assert.match(read('ko/about/index.html'), /<p class="home-link"><a href="\/ko\/">모아툴 전체 도구 29가지 보기 →<\/a><\/p>/);
+  assert.match(read('en/about/index.html'), /<p class="home-link"><a href="\/en\/">See all 29 moatool tools →<\/a><\/p>/);
 });
 
 test('실수령액 계산기에 홈택스 간이세액표 대조표가 있다', () => {
@@ -1276,4 +1276,22 @@ test('넓은 참고 표는 휴대폰 폭에 맞게 두 개로 나뉘고 첫 열�
     const head = t.match(/<thead>[\s\S]*?<\/thead>/)[0];
     assert.ok((head.match(/<th[ >]/g) || []).length <= 4, 'loan table columns');
   }
+});
+
+test('시간 계산기 페이지에 세 가지 계산, 시간표, 근로기준법 기준이 있다', () => {
+  const ko = read('ko/time-calculator/index.html');
+  assert.match(ko, /<h1[^>]*>시간 계산기<\/h1>/);
+  assert.match(ko, /<option value="toDays"/);
+  assert.match(ko, /<option value="sum"/);
+  assert.match(ko, /<option value="work"/);
+  assert.match(ko, /<td>1,000시간<\/td><td>41일 16시간<\/td><td>41.67<\/td><td>5.95<\/td>/);
+  assert.match(ko, /<td>10,000시간<\/td><td>416일 16시간<\/td>/);
+  assert.match(ko, /근로기준법 제54조 제1항/);
+  assert.match(ko, /src="\/assets\/logic\/units\.js\?v=[0-9a-f]{8}"/);
+  assert.match(ko, /src="\/assets\/tools\/time-calculator\.js\?v=[0-9a-f]{8}"/);
+  const en = read('en/time-calculator/index.html');
+  assert.match(en, /<td>1,000 hours<\/td><td>41 days 16 hours<\/td><td>41.67<\/td><td>5.95<\/td>/);
+  assert.match(read('ko/index.html'), /href="\/ko\/time-calculator\/"/);
+  assert.match(read('ko/date-diff/index.html'), /href="\/ko\/time-calculator\/"/);
+  assert.match(read('sitemap.xml'), /<loc>https:\/\/moatool\.com\/en\/time-calculator\/<\/loc>/);
 });

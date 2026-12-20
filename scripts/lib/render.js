@@ -5,6 +5,7 @@ const { takeHomePay } = require('../../src/logic/salary');
 const { dischargeDate, koreanAge, milestones } = require('../../src/logic/date');
 const { severancePeriod, severancePay, unemploymentBenefit, weeklyHolidayPay, parentalLeavePay } = require('../../src/logic/finance');
 const { brokerageFee, carTax, militarySavings } = require('../../src/logic/living');
+const { hoursToDays } = require('../../src/logic/units');
 
 function categoryOf(slug) {
   return CALC_SLUGS.includes(slug) ? 'calc' : 'text';
@@ -23,6 +24,7 @@ const LOGIC_FILE = {
   'discharge-date': 'date',
   pyeong: 'units',
   percent: 'units',
+  'time-calculator': 'units',
   bmi: 'health',
   'char-count': 'text',
   'case-convert': 'text',
@@ -667,7 +669,32 @@ function dateWithWeekday(ymd, lang) {
   return `${ymd} (${weekday})`;
 }
 
+function timeParts(totalMinutes, labels, lang) {
+  const n = numberFormat(lang);
+  const pick = (value, one, many) => (value === 1 ? one : many).replace('{n}', n.format(value));
+  const days = Math.floor(totalMinutes / 1440);
+  const hours = Math.floor((totalMinutes % 1440) / 60);
+  const minutes = totalMinutes % 60;
+  const parts = [];
+  if (days) parts.push(pick(days, labels.dayOne, labels.dayMany));
+  if (hours) parts.push(pick(hours, labels.hourOne, labels.hourMany));
+  if (minutes) parts.push(pick(minutes, labels.minuteOne, labels.minuteMany));
+  return parts.join(' ');
+}
+
 const REF_TABLES = {
+  'time-table': (labels, lang) => {
+    const n = numberFormat(lang);
+    const d2 = new Intl.NumberFormat(lang, { maximumFractionDigits: 2 });
+    return {
+      prefix: 'timeTable',
+      headers: [labels.colHours, labels.colDaysHours, labels.colDecimalDays, labels.colWeeks],
+      rows: [24, 48, 72, 100, 168, 200, 300, 500, 720, 1000, 2000, 5000, 8760, 10000].map((h) => {
+        const r = hoursToDays({ hours: h });
+        return [labels.hoursFormat.replace('{n}', n.format(h)), timeParts(r.totalMinutes, labels, lang), d2.format(r.decimalDays), d2.format(r.weeks)];
+      }),
+    };
+  },
   'discharge-table': (labels, lang) => ({
     prefix: 'dischargeTable',
     headers: [labels.colEnlist, labels.colArmyMarine, labels.colNavy, labels.colAirSocial],

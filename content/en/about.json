@@ -9,7 +9,7 @@
     {
       "heading": "What we offer",
       "paragraphs": [
-        "There are 28 tools in all. Eighteen calculators cover Korean take-home pay, loan interest, Korean severance pay, Korean unemployment benefits, annual leave, hourly-to-monthly wages, weekly holiday pay, parental leave pay, real estate brokerage fees, car tax, soldier savings, date differences, date math, Korean age, military discharge dates, BMI, pyeong, and percentages. Six text tools count characters, convert case, clean up lines, remove duplicate lines, collect special characters, and fix text typed on the wrong Korean or English keyboard layout. Four handy tools run a ladder game, spin a roulette wheel, make QR codes, and shrink image files.",
+        "There are 29 tools in all. Nineteen calculators cover Korean take-home pay, loan interest, Korean severance pay, Korean unemployment benefits, annual leave, hourly-to-monthly wages, weekly holiday pay, parental leave pay, real estate brokerage fees, car tax, soldier savings, date differences, date math, Korean age, military discharge dates, BMI, pyeong, percentages, and hours. Six text tools count characters, convert case, clean up lines, remove duplicate lines, collect special characters, and fix text typed on the wrong Korean or English keyboard layout. Four handy tools run a ladder game, spin a roulette wheel, make QR codes, and shrink image files.",
         "Each tool explains how it calculates, with examples and notes on reading the result. We also publish seven English guides for foreign workers in Korea and ten Korean guides."
       ]
     },
@@ -54,6 +54,7 @@
         "Major changes to the site."
       ],
       "items": [
+        "2026-12-20: Added a time calculator (hours to days and weeks, adding up work hours, hours between a start and end time).",
         "2026-12-20: Checked the take-home pay calculator against the official Hometax withholding lookup in 12 cases and added the results. Corrected the credit for children aged 8 to 20 to the amounts in force from 1 March 2026.",
         "2026-12-14: Added tables comparing the severance and unemployment calculators with the official Ministry of Employment and Labor and Work24 calculators. Added Terms of Use. Improved the soldier savings and keyboard converter descriptions.",
         "2026-12-07: The home page now opens with the site name and address, and About and Contact link straight to all tools.",

@@ -32,6 +32,7 @@ const SLUGS = [
   'discharge-date',
   'pyeong',
   'percent',
+  'time-calculator',
   'unemployment-benefit',
   'take-home-pay',
   'annual-leave',

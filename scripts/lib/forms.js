@@ -421,6 +421,32 @@ const TOOL_FORMS = {
     outputs: [{ id: 'result', labelKey: 'resultLabel', primary: true }],
     errorKeys: ['errorInvalid', 'errorDivideByZero'],
   },
+  'time-calculator': {
+    inputs: [
+      {
+        id: 'mode',
+        labelKey: 'modeLabel',
+        type: 'select',
+        options: [
+          { value: 'toDays', labelKey: 'modeToDays' },
+          { value: 'sum', labelKey: 'modeSum' },
+          { value: 'work', labelKey: 'modeWork' },
+        ],
+      },
+      { id: 'hours', labelKey: 'hoursLabel', type: 'text', inputmode: 'decimal', unitKey: 'unitHours', value: '1000', example: true },
+      { id: 'durations', labelKey: 'durationsLabel', type: 'textarea', rows: 6, valueKey: 'durationsExample', example: true },
+      { id: 'start', labelKey: 'startLabel', type: 'text', value: '09:00', example: true },
+      { id: 'end', labelKey: 'endLabel', type: 'text', value: '18:30', example: true },
+      { id: 'breakMinutes', labelKey: 'breakLabel', type: 'text', inputmode: 'numeric', unitKey: 'unitMinutes', value: '60', example: true },
+    ],
+    outputs: [
+      { id: 'result', labelKey: 'resultLabel', primary: true },
+      { id: 'decimal', labelKey: 'decimalLabel' },
+      { id: 'extra', labelKey: 'extraLabel' },
+    ],
+    errorKeys: ['errorInvalidHours', 'errorInvalidLine', 'errorEmpty', 'errorInvalidTime', 'errorInvalidBreak', 'errorBreakTooLong', 'errorSameTime'],
+    refTables: ['time-table'],
+  },
   'weekly-holiday-pay': {
     inputs: [
       { id: 'hourly', labelKey: 'hourlyLabel', type: 'text', inputmode: 'decimal', unitKey: 'unitWon', value: '10,320', example: true },
@@ -563,6 +589,7 @@ const CALC_SLUGS = [
   'bmi',
   'pyeong',
   'percent',
+  'time-calculator',
 ];
 const TEXT_SLUGS = ['char-count', 'case-convert', 'line-cleanup', 'dedupe-lines', 'special-characters', 'keyboard-convert'];
 const HANDY_SLUGS = ['ladder-game', 'roulette', 'qr-code', 'image-compress'];
@@ -570,7 +597,7 @@ const HANDY_SLUGS = ['ladder-game', 'roulette', 'qr-code', 'image-compress'];
 // Home page groups (filter buttons) and the "popular" row, from search data.
 const HOME_GROUPS = [
   ['money', 'groupMoney', 'briefcase', ['take-home-pay', 'hourly-wage', 'weekly-holiday-pay', 'severance', 'unemployment-benefit', 'annual-leave', 'parental-leave-pay']],
-  ['date', 'groupDate', 'calendar', ['date-add', 'date-diff', 'korean-age', 'discharge-date', 'military-savings']],
+  ['date', 'groupDate', 'calendar', ['date-add', 'date-diff', 'time-calculator', 'korean-age', 'discharge-date', 'military-savings']],
   ['life', 'groupLife', 'building-community', ['loan-calculator', 'brokerage-fee', 'car-tax', 'pyeong', 'percent', 'bmi']],
   ['handy', 'groupHandy', 'tool', ['ladder-game', 'roulette', 'qr-code', 'image-compress']],
   ['text', 'groupText', 'typography', ['char-count', 'special-characters', 'keyboard-convert', 'case-convert', 'dedupe-lines', 'line-cleanup']],
@@ -587,7 +614,8 @@ const RELATED_TOOLS = {
   'unemployment-benefit': ['severance', 'take-home-pay', 'hourly-wage'],
   'hourly-wage': ['weekly-holiday-pay', 'take-home-pay', 'severance'],
   'take-home-pay': ['hourly-wage', 'annual-leave', 'severance'],
-  'date-diff': ['date-add', 'korean-age', 'discharge-date'],
+  'date-diff': ['date-add', 'time-calculator', 'korean-age'],
+  'time-calculator': ['date-add', 'weekly-holiday-pay', 'hourly-wage'],
   'date-add': ['date-diff', 'discharge-date', 'korean-age'],
   'korean-age': ['date-diff', 'date-add', 'bmi'],
   'discharge-date': ['military-savings', 'date-add', 'date-diff'],

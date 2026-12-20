@@ -1,0 +1,236 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="naver-site-verification" content="039452e4a2ed6ef92166e9a02eaa07735279ac95" />
+  <link rel="preconnect" href="https://cdn.jsdelivr.net" crossorigin>
+  <link rel="preload" as="style" href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/variable/pretendardvariable-dynamic-subset.min.css">
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/variable/pretendardvariable-dynamic-subset.min.css" media="print" onload="this.media='all'">
+  <noscript><link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/variable/pretendardvariable-dynamic-subset.min.css"></noscript>
+  <title>Time Calculator: How Many Days Is 1000 Hours? Add Hours</title>
+  <meta name="description" content="1000 hours is 41 days and 16 hours. Convert hours to days and weeks, add up work hours, or find the hours between a start and end time minus breaks.">
+  <link rel="canonical" href="https://moatool.com/en/time-calculator/">
+    <link rel="alternate" hreflang="ko" href="https://moatool.com/ko/time-calculator/">
+    <link rel="alternate" hreflang="en" href="https://moatool.com/en/time-calculator/">
+    <link rel="alternate" hreflang="x-default" href="https://moatool.com/ko/time-calculator/">
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="moatool">
+  <meta property="og:title" content="Time Calculator: How Many Days Is 1000 Hours? Add Hours">
+  <meta property="og:description" content="1000 hours is 41 days and 16 hours. Convert hours to days and weeks, add up work hours, or find the hours between a start and end time minus breaks.">
+  <meta property="og:url" content="https://moatool.com/en/time-calculator/">
+  <meta property="og:image" content="https://moatool.com/assets/og-en.png">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta property="og:locale" content="en_US">
+  <meta name="twitter:card" content="summary_large_image">
+  <script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"WebApplication","@id":"https://moatool.com/en/time-calculator/#app","name":"Time calculator","description":"1000 hours is 41 days and 16 hours. Convert hours to days and weeks, add up work hours, or find the hours between a start and end time minus breaks.","url":"https://moatool.com/en/time-calculator/","inLanguage":"en","applicationCategory":"UtilitiesApplication","operatingSystem":"Any","browserRequirements":"Requires JavaScript","isAccessibleForFree":true,"offers":{"@type":"Offer","price":"0","priceCurrency":"USD"},"dateModified":"2026-12-20","publisher":{"@id":"https://moatool.com/#organization"}},{"@type":"Organization","@id":"https://moatool.com/#organization","name":"모아툴","alternateName":["moatool","moatool.com"],"description":"모아툴(moatool.com)은 연봉 실수령액, 날짜, 만 나이 같은 생활 계산기와 공식 자료를 바탕으로 쓴 가이드를 무료로 제공하는 사이트입니다.","url":"https://moatool.com/","logo":"https://moatool.com/assets/apple-touch-icon.png","sameAs":["https://blog.naver.com/dcvok"]},{"@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Home","item":"https://moatool.com/en/"},{"@type":"ListItem","position":2,"name":"Time calculator","item":"https://moatool.com/en/time-calculator/"}]}]}</script>
+  <link rel="stylesheet" href="/assets/style.css?v=cd8995a9">
+  <link rel="icon" href="/assets/favicon.svg?v=cd8995a9" type="image/svg+xml">
+  <link rel="icon" href="/favicon.ico" sizes="48x48">
+  <link rel="apple-touch-icon" href="/assets/apple-touch-icon.png?v=cd8995a9">
+  <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-4375672351563367" crossorigin="anonymous"></script>
+</head>
+<body>
+<header class="site-header">
+  <a class="site-name" href="/en/">moatool</a>
+  <nav class="site-nav" aria-label="Main menu"><a href="/en/">Tools</a><a href="/en/guides/">Guides</a><a href="/en/about/">About</a></nav>
+  <a class="lang-switch" href="/ko/time-calculator/" hreflang="ko" lang="ko">한국어</a>
+</header>
+<main class="tool" data-category="calc">
+  <h1>Time calculator</h1>
+  <form class="tool-form" id="tool-form">
+    <div class="input-card">
+    <p class="example-hint">Example values are filled in. Replace them with your own and the result updates right away.</p>
+    <div class="field">
+  <label for="mode">Mode</label>
+  <select id="mode" name="mode"><option value="toDays">Hours to days and weeks</option><option value="sum">Add hours (total work hours)</option><option value="work">Hours between start and end time</option></select>
+</div>
+<div class="field">
+  <label for="hours">Hours</label>
+  <div class="field-row">
+    <input id="hours" name="hours" type="text" inputmode="decimal" value="1000" data-example>
+    <span class="unit">hours</span>
+  </div>
+</div>
+<div class="field">
+  <label for="durations">Hours, one per line (e.g. 8:30 or 8.5)</label>
+  <textarea id="durations" name="durations" rows="6" data-example>8:30
+7:45
+9:00
+8
+6:15</textarea>
+</div>
+<div class="field">
+  <label for="start">Start time (e.g. 09:00)</label>
+  <div class="field-row">
+    <input id="start" name="start" type="text" value="09:00" data-example>
+    
+  </div>
+</div>
+<div class="field">
+  <label for="end">End time (e.g. 18:30)</label>
+  <div class="field-row">
+    <input id="end" name="end" type="text" value="18:30" data-example>
+    
+  </div>
+</div>
+<div class="field">
+  <label for="breakMinutes">Break</label>
+  <div class="field-row">
+    <input id="breakMinutes" name="breakMinutes" type="text" inputmode="numeric" value="60" data-example>
+    <span class="unit">min</span>
+  </div>
+</div>
+    
+    
+    
+    </div>
+    <div class="results" aria-live="polite">
+      <div class="output output-primary">
+  <span class="output-label">Result</span>
+  <output id="result"></output>
+</div>
+<div class="output">
+  <span class="output-label">In decimals</span>
+  <output id="decimal"></output>
+</div>
+<div class="output">
+  <span class="output-label">Also</span>
+  <output id="extra"></output>
+</div>
+      
+      
+    </div>
+    <p class="error" data-error="errorInvalidHours" role="alert" hidden>Enter hours greater than 0, such as 1000 or 8:30.</p>
+<p class="error" data-error="errorInvalidLine" role="alert" hidden>Line {n} could not be read. Use a format like 8:30 or 8.5.</p>
+<p class="error" data-error="errorEmpty" role="alert" hidden>Enter at least one line of hours.</p>
+<p class="error" data-error="errorInvalidTime" role="alert" hidden>Enter times like 09:00 or 0900 (00:00 to 24:00).</p>
+<p class="error" data-error="errorInvalidBreak" role="alert" hidden>Enter the break as 0 or more minutes.</p>
+<p class="error" data-error="errorBreakTooLong" role="alert" hidden>The break is longer than the time between start and end.</p>
+<p class="error" data-error="errorSameTime" role="alert" hidden>The start and end times are the same.</p>
+  </form>
+  <div class="share">
+    <button type="button" class="copy-btn" data-share data-label="Copy result link" data-copied="Link copied">Copy result link</button>
+    <p class="share-hint">The link contains the values you entered, so anyone you send it to sees the same result.</p>
+  </div>
+  
+  
+  
+  <section class="ref-table" id="time-table">
+    <h2>Hours to days and weeks</h2>
+    <p>Based on 24 hours a day and 168 hours a week. Decimals are rounded to two places.</p>
+    <div class="table-wrap"><table class="data-table">
+      <thead><tr><th scope="col">Hours</th><th scope="col">Days + hours</th><th scope="col">Days</th><th scope="col">Weeks</th></tr></thead>
+      <tbody><tr><td>24 hours</td><td>1 day</td><td>1</td><td>0.14</td></tr>
+<tr><td>48 hours</td><td>2 days</td><td>2</td><td>0.29</td></tr>
+<tr><td>72 hours</td><td>3 days</td><td>3</td><td>0.43</td></tr>
+<tr><td>100 hours</td><td>4 days 4 hours</td><td>4.17</td><td>0.6</td></tr>
+<tr><td>168 hours</td><td>7 days</td><td>7</td><td>1</td></tr>
+<tr><td>200 hours</td><td>8 days 8 hours</td><td>8.33</td><td>1.19</td></tr>
+<tr><td>300 hours</td><td>12 days 12 hours</td><td>12.5</td><td>1.79</td></tr>
+<tr><td>500 hours</td><td>20 days 20 hours</td><td>20.83</td><td>2.98</td></tr>
+<tr><td>720 hours</td><td>30 days</td><td>30</td><td>4.29</td></tr>
+<tr><td>1,000 hours</td><td>41 days 16 hours</td><td>41.67</td><td>5.95</td></tr>
+<tr><td>2,000 hours</td><td>83 days 8 hours</td><td>83.33</td><td>11.9</td></tr>
+<tr><td>5,000 hours</td><td>208 days 8 hours</td><td>208.33</td><td>29.76</td></tr>
+<tr><td>8,760 hours</td><td>365 days</td><td>365</td><td>52.14</td></tr>
+<tr><td>10,000 hours</td><td>416 days 16 hours</td><td>416.67</td><td>59.52</td></tr></tbody>
+    </table></div>
+  </section>
+  <div class="intro"><p>This time calculator does three things. It converts hours into days and weeks (&quot;how many days is 1000 hours?&quot;), adds up a list of hours such as a week of shifts, and works out the hours between a start and an end time after a break.</p>
+<p>You can type times as hours:minutes (8:30) or as decimal hours (8.5). Everything is calculated on your device and nothing you type is sent anywhere.</p></div>
+  <section class="howto">
+    <h2>How to use</h2>
+    <ol><li>Pick a mode: hours to days, add hours, or hours between two times.</li><li>Enter your values. To add hours, put one per line (for example 8:30). Start and end times can be 09:00 or 0900.</li><li>Read the result and the decimal hours (for example 8.5 hours), which is the number to multiply by an hourly wage.</li></ol>
+  </section>
+  <section class="formula">
+    <h2>How it works</h2>
+    <p>To turn hours into days, divide by 24: the quotient is days and the remainder is hours. 1000 ÷ 24 = 41 remainder 16, so 1000 hours is 41 days and 16 hours. For weeks, divide by 168 (24 × 7).</p>
+<p>To add times, each one is turned into minutes, added, and split back into hours and minutes. 8:30 is 510 minutes and 7:45 is 465 minutes. Decimal hours are minutes ÷ 60, so 8 hours 30 minutes is 8.5 hours.</p>
+<p>Hours worked = (end time − start time) − break. If the end is earlier than the start, 24 hours are added and the end is read as the next day.</p>
+  </section>
+  <section class="example">
+    <h2>Example</h2>
+    <p>1000 hours is 41 days 16 hours (about 5.95 weeks), 100 hours is 4 days 4 hours, and 10,000 hours is 416 days 16 hours (about 1.14 years).</p>
+<p>A week of shifts of 8:30, 7:45, 9:00, 8 and 6:15 adds up to 39 hours 30 minutes (39.5 hours). Starting at 09:00, finishing at 18:30 and taking a one-hour lunch break gives 8 hours 30 minutes (8.5 hours) of work.</p>
+  </section>
+  <section class="notes">
+    <h2>Good to know</h2>
+    <ul><li>Converting hours to days uses 24-hour days. To know how many working days something takes, divide by the hours you work each day instead: 1000 hours ÷ 8 hours = 125 days.</li><li>This tool only does the arithmetic. It does not work out overtime or night-work pay, or whether a schedule is legal under the Korean Labor Standards Act.</li></ul>
+  </section>
+  <section class="extra">
+    <h2>&quot;How many days is 1000 hours?&quot; has two answers</h2>
+    <p>Calendar time divides by 24 hours. Time spent working or studying a few hours a day divides by those hours instead, so the same 1000 hours can mean 42 days or 125 days.</p>
+    
+    <div class="table-wrap"><table class="data-table">
+      <thead><tr><th scope="col">Hours</th><th scope="col">24-hour days</th><th scope="col">8 hours a day</th><th scope="col">3 hours a day</th></tr></thead>
+      <tbody><tr><td>100</td><td>4 days 4 hours</td><td>12.5 days</td><td>33.3 days</td></tr>
+<tr><td>300</td><td>12 days 12 hours</td><td>37.5 days</td><td>100 days</td></tr>
+<tr><td>500</td><td>20 days 20 hours</td><td>62.5 days</td><td>166.7 days</td></tr>
+<tr><td>1,000</td><td>41 days 16 hours</td><td>125 days</td><td>333.3 days</td></tr>
+<tr><td>2,000</td><td>83 days 8 hours</td><td>250 days</td><td>666.7 days</td></tr>
+<tr><td>10,000</td><td>416 days 16 hours</td><td>1,250 days</td><td>3,333.3 days</td></tr></tbody>
+    </table></div>
+  </section>
+  <section class="extra">
+    <h2>Converting minutes to decimal hours</h2>
+    <p>When you multiply an hourly wage by time worked, use decimal hours: minutes divided by 60. Writing 8 hours 30 minutes as 8.3 hours underpays the time.</p>
+    
+    <div class="table-wrap"><table class="data-table">
+      <thead><tr><th scope="col">Minutes</th><th scope="col">Decimal hours</th><th scope="col">Minutes</th><th scope="col">Decimal hours</th></tr></thead>
+      <tbody><tr><td>5</td><td>0.08</td><td>35</td><td>0.58</td></tr>
+<tr><td>10</td><td>0.17</td><td>40</td><td>0.67</td></tr>
+<tr><td>15</td><td>0.25</td><td>45</td><td>0.75</td></tr>
+<tr><td>20</td><td>0.33</td><td>50</td><td>0.83</td></tr>
+<tr><td>25</td><td>0.42</td><td>55</td><td>0.92</td></tr>
+<tr><td>30</td><td>0.5</td><td>60</td><td>1</td></tr></tbody>
+    </table></div>
+  </section>
+  <section class="extra">
+    <h2>Korean working-hour rules to keep in mind</h2>
+    <p>Under the Labor Standards Act, breaks do not count as working time, so subtract them when you total your hours. The legal week is 40 hours (Article 50), a 4-hour shift needs at least a 30-minute break and an 8-hour shift at least an hour (Article 54), and work between 10 p.m. and 6 a.m. is night work paid at least 50% extra (Article 56).</p>
+    
+    
+  </section>
+  
+  <section class="related-tools">
+    <h2>Related tools</h2>
+    <div class="grid"><a class="tool-card" data-category="calc" href="/en/date-add/">
+  <span class="tool-card-icon"><svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M12.5 21h-6.5a2 2 0 0 1 -2 -2v-12a2 2 0 0 1 2 -2h12a2 2 0 0 1 2 2v5"/><path d="M16 3v4"/><path d="M8 3v4"/><path d="M4 11h16"/><path d="M16 19h6"/><path d="M19 16v6"/></svg></span>
+  <span class="tool-card-title">Add days to a date</span>
+  <span class="tool-card-desc">Find the date and weekday N days from today or any date, or N days ago. See 100 to 1,000 days before and after at a glance, with anniversary counting.</span>
+</a>
+<a class="tool-card" data-category="calc" href="/en/weekly-holiday-pay/">
+  <span class="tool-card-icon"><svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M13 21h-7a2 2 0 0 1 -2 -2v-12a2 2 0 0 1 2 -2h12a2 2 0 0 1 2 2v3"/><path d="M16 3v4"/><path d="M8 3v4"/><path d="M4 11h12.5"/><path d="M21 15h-2.5a1.5 1.5 0 0 0 0 3h1a1.5 1.5 0 0 1 0 3h-2.5"/><path d="M19 21v1m0 -8v1"/></svg></span>
+  <span class="tool-card-title">Weekly Holiday Pay Calculator (Korea)</span>
+  <span class="tool-card-desc">Korean weekly holiday pay (juhyu sudang) from your hourly wage, days and hours: weekly and monthly amounts and your monthly wage. Zero under 15 hours a week.</span>
+</a>
+<a class="tool-card" data-category="calc" href="/en/hourly-wage/">
+  <span class="tool-card-icon"><svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M20.866 10.45a9 9 0 1 0 -7.815 10.488"/><path d="M12 7v5l1.5 1.5"/><path d="M21 15h-2.5a1.5 1.5 0 0 0 0 3h1a1.5 1.5 0 0 1 0 3h-2.5"/><path d="M19 21v1m0 -8v1"/></svg></span>
+  <span class="tool-card-title">Korean hourly and monthly wage calculator</span>
+  <span class="tool-card-desc">Convert an hourly wage to a monthly wage in Korea and back, including weekly holiday pay (juhyu sudang) and the 209-hour monthly standard.</span>
+</a></div>
+  </section>
+  <section class="faq">
+    <h2>Frequently asked questions</h2>
+    <details><summary>How many days is 1000 hours?</summary><p>1000 hours divided by 24 is 41 days and 16 hours (about 41.67 days), or about 5.95 weeks. The table below also covers 100, 500 and 10,000 hours.</p></details>
+<details><summary>Does it handle overnight shifts?</summary><p>Yes. If the end time is earlier than the start time (start 22:00, end 06:00), the end is read as the next day, which gives 8 hours. For shifts longer than a day, add the hours in the &quot;add hours&quot; mode.</p></details>
+<details><summary>Is 8 hours 30 minutes the same as 8.3 hours?</summary><p>No. 30 minutes is half an hour, so it is 8.5 hours. Divide minutes by 60: 15 minutes is 0.25 hours and 45 minutes is 0.75 hours. This is a common mistake when multiplying by an hourly wage.</p></details>
+  </section>
+  <section class="sources">
+    <h2>Sources</h2>
+    <ul><li><a href="https://www.law.go.kr/법령/근로기준법" target="_blank" rel="noopener noreferrer">Korean Law Information Center: Labor Standards Act (Articles 50, 54, 56, in Korean)</a></li></ul>
+  </section>
+  <p class="updated">Last updated: 2026-12-20</p>
+</main>
+<footer class="site-footer">
+  <p>Values you enter are never stored or sent to a server. Advertising partners may use cookies.</p>
+  <p><a href="/en/guides/">Guides</a> · <a href="/en/about/">About this site</a> · <a href="/en/contact/">Contact</a> · <a href="/en/privacy/">Privacy policy</a> · <a href="/en/terms/">Terms of use</a></p>
+</footer>
+<script type="application/json" id="tool-labels">{"modeLabel":"Mode","modeToDays":"Hours to days and weeks","modeSum":"Add hours (total work hours)","modeWork":"Hours between start and end time","hoursLabel":"Hours","unitHours":"hours","durationsLabel":"Hours, one per line (e.g. 8:30 or 8.5)","durationsExample":"8:30\n7:45\n9:00\n8\n6:15","startLabel":"Start time (e.g. 09:00)","endLabel":"End time (e.g. 18:30)","breakLabel":"Break","unitMinutes":"min","resultLabel":"Result","decimalLabel":"In decimals","extraLabel":"Also","errorInvalidHours":"Enter hours greater than 0, such as 1000 or 8:30.","errorInvalidLine":"Line {n} could not be read. Use a format like 8:30 or 8.5.","errorEmpty":"Enter at least one line of hours.","errorInvalidTime":"Enter times like 09:00 or 0900 (00:00 to 24:00).","errorInvalidBreak":"Enter the break as 0 or more minutes.","errorBreakTooLong":"The break is longer than the time between start and end.","errorSameTime":"The start and end times are the same.","dayOne":"{n} day","dayMany":"{n} days","hourOne":"{n} hour","hourMany":"{n} hours","minuteOne":"{n} minute","minuteMany":"{n} minutes","decimalDaysFormat":"{n} days","weeksFormat":"{n} weeks","totalMinutesFormat":"{n} minutes in all","decimalHoursFormat":"{n} hours","countFormat":"{n} entries added","spanFormat":"Start to end: {n}","overnightNote":"ends the next day","timeTableHeading":"Hours to days and weeks","timeTableNote":"Based on 24 hours a day and 168 hours a week. Decimals are rounded to two places.","colHours":"Hours","colDaysHours":"Days + hours","colDecimalDays":"Days","colWeeks":"Weeks","hoursFormat":"{n} hours"}</script>
+<script src="/assets/logic/units.js?v=cd8995a9" defer></script>
+<script src="/assets/common.js?v=cd8995a9" defer></script>
+<script src="/assets/tools/time-calculator.js?v=cd8995a9" defer></script>
+</body>
+</html>

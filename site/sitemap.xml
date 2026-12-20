@@ -97,6 +97,12 @@
     <xhtml:link rel="alternate" hreflang="en" href="https://moatool.com/en/percent/"/>
   </url>
   <url>
+    <loc>https://moatool.com/ko/time-calculator/</loc>
+    <lastmod>2026-12-20</lastmod>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://moatool.com/ko/time-calculator/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://moatool.com/en/time-calculator/"/>
+  </url>
+  <url>
     <loc>https://moatool.com/ko/unemployment-benefit/</loc>
     <lastmod>2026-12-14</lastmod>
     <xhtml:link rel="alternate" hreflang="ko" href="https://moatool.com/ko/unemployment-benefit/"/>
@@ -263,6 +269,12 @@
     <lastmod>2026-12-02</lastmod>
     <xhtml:link rel="alternate" hreflang="ko" href="https://moatool.com/ko/percent/"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://moatool.com/en/percent/"/>
+  </url>
+  <url>
+    <loc>https://moatool.com/en/time-calculator/</loc>
+    <lastmod>2026-12-20</lastmod>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://moatool.com/ko/time-calculator/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://moatool.com/en/time-calculator/"/>
   </url>
   <url>
     <loc>https://moatool.com/en/unemployment-benefit/</loc>

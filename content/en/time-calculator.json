@@ -1,0 +1,195 @@
+{
+  "slug": "time-calculator",
+  "title": "Time Calculator: How Many Days Is 1000 Hours? Add Hours",
+  "description": "1000 hours is 41 days and 16 hours. Convert hours to days and weeks, add up work hours, or find the hours between a start and end time minus breaks.",
+  "h1": "Time calculator",
+  "intro": "This time calculator does three things. It converts hours into days and weeks (\"how many days is 1000 hours?\"), adds up a list of hours such as a week of shifts, and works out the hours between a start and an end time after a break.\n\nYou can type times as hours:minutes (8:30) or as decimal hours (8.5). Everything is calculated on your device and nothing you type is sent anywhere.",
+  "howTo": [
+    "Pick a mode: hours to days, add hours, or hours between two times.",
+    "Enter your values. To add hours, put one per line (for example 8:30). Start and end times can be 09:00 or 0900.",
+    "Read the result and the decimal hours (for example 8.5 hours), which is the number to multiply by an hourly wage."
+  ],
+  "faq": [
+    {
+      "q": "How many days is 1000 hours?",
+      "a": "1000 hours divided by 24 is 41 days and 16 hours (about 41.67 days), or about 5.95 weeks. The table below also covers 100, 500 and 10,000 hours."
+    },
+    {
+      "q": "Does it handle overnight shifts?",
+      "a": "Yes. If the end time is earlier than the start time (start 22:00, end 06:00), the end is read as the next day, which gives 8 hours. For shifts longer than a day, add the hours in the \"add hours\" mode."
+    },
+    {
+      "q": "Is 8 hours 30 minutes the same as 8.3 hours?",
+      "a": "No. 30 minutes is half an hour, so it is 8.5 hours. Divide minutes by 60: 15 minutes is 0.25 hours and 45 minutes is 0.75 hours. This is a common mistake when multiplying by an hourly wage."
+    }
+  ],
+  "labels": {
+    "modeLabel": "Mode",
+    "modeToDays": "Hours to days and weeks",
+    "modeSum": "Add hours (total work hours)",
+    "modeWork": "Hours between start and end time",
+    "hoursLabel": "Hours",
+    "unitHours": "hours",
+    "durationsLabel": "Hours, one per line (e.g. 8:30 or 8.5)",
+    "durationsExample": "8:30\n7:45\n9:00\n8\n6:15",
+    "startLabel": "Start time (e.g. 09:00)",
+    "endLabel": "End time (e.g. 18:30)",
+    "breakLabel": "Break",
+    "unitMinutes": "min",
+    "resultLabel": "Result",
+    "decimalLabel": "In decimals",
+    "extraLabel": "Also",
+    "errorInvalidHours": "Enter hours greater than 0, such as 1000 or 8:30.",
+    "errorInvalidLine": "Line {n} could not be read. Use a format like 8:30 or 8.5.",
+    "errorEmpty": "Enter at least one line of hours.",
+    "errorInvalidTime": "Enter times like 09:00 or 0900 (00:00 to 24:00).",
+    "errorInvalidBreak": "Enter the break as 0 or more minutes.",
+    "errorBreakTooLong": "The break is longer than the time between start and end.",
+    "errorSameTime": "The start and end times are the same.",
+    "dayOne": "{n} day",
+    "dayMany": "{n} days",
+    "hourOne": "{n} hour",
+    "hourMany": "{n} hours",
+    "minuteOne": "{n} minute",
+    "minuteMany": "{n} minutes",
+    "decimalDaysFormat": "{n} days",
+    "weeksFormat": "{n} weeks",
+    "totalMinutesFormat": "{n} minutes in all",
+    "decimalHoursFormat": "{n} hours",
+    "countFormat": "{n} entries added",
+    "spanFormat": "Start to end: {n}",
+    "overnightNote": "ends the next day",
+    "timeTableHeading": "Hours to days and weeks",
+    "timeTableNote": "Based on 24 hours a day and 168 hours a week. Decimals are rounded to two places.",
+    "colHours": "Hours",
+    "colDaysHours": "Days + hours",
+    "colDecimalDays": "Days",
+    "colWeeks": "Weeks",
+    "hoursFormat": "{n} hours"
+  },
+  "formula": "To turn hours into days, divide by 24: the quotient is days and the remainder is hours. 1000 ÷ 24 = 41 remainder 16, so 1000 hours is 41 days and 16 hours. For weeks, divide by 168 (24 × 7).\n\nTo add times, each one is turned into minutes, added, and split back into hours and minutes. 8:30 is 510 minutes and 7:45 is 465 minutes. Decimal hours are minutes ÷ 60, so 8 hours 30 minutes is 8.5 hours.\n\nHours worked = (end time − start time) − break. If the end is earlier than the start, 24 hours are added and the end is read as the next day.",
+  "example": "1000 hours is 41 days 16 hours (about 5.95 weeks), 100 hours is 4 days 4 hours, and 10,000 hours is 416 days 16 hours (about 1.14 years).\n\nA week of shifts of 8:30, 7:45, 9:00, 8 and 6:15 adds up to 39 hours 30 minutes (39.5 hours). Starting at 09:00, finishing at 18:30 and taking a one-hour lunch break gives 8 hours 30 minutes (8.5 hours) of work.",
+  "notes": [
+    "Converting hours to days uses 24-hour days. To know how many working days something takes, divide by the hours you work each day instead: 1000 hours ÷ 8 hours = 125 days.",
+    "This tool only does the arithmetic. It does not work out overtime or night-work pay, or whether a schedule is legal under the Korean Labor Standards Act."
+  ],
+  "sources": [
+    {
+      "title": "Korean Law Information Center: Labor Standards Act (Articles 50, 54, 56, in Korean)",
+      "url": "https://www.law.go.kr/법령/근로기준법"
+    }
+  ],
+  "updated": "2026-12-20",
+  "sections": [
+    {
+      "heading": "\"How many days is 1000 hours?\" has two answers",
+      "paragraphs": [
+        "Calendar time divides by 24 hours. Time spent working or studying a few hours a day divides by those hours instead, so the same 1000 hours can mean 42 days or 125 days."
+      ],
+      "table": {
+        "headers": [
+          "Hours",
+          "24-hour days",
+          "8 hours a day",
+          "3 hours a day"
+        ],
+        "rows": [
+          [
+            "100",
+            "4 days 4 hours",
+            "12.5 days",
+            "33.3 days"
+          ],
+          [
+            "300",
+            "12 days 12 hours",
+            "37.5 days",
+            "100 days"
+          ],
+          [
+            "500",
+            "20 days 20 hours",
+            "62.5 days",
+            "166.7 days"
+          ],
+          [
+            "1,000",
+            "41 days 16 hours",
+            "125 days",
+            "333.3 days"
+          ],
+          [
+            "2,000",
+            "83 days 8 hours",
+            "250 days",
+            "666.7 days"
+          ],
+          [
+            "10,000",
+            "416 days 16 hours",
+            "1,250 days",
+            "3,333.3 days"
+          ]
+        ]
+      }
+    },
+    {
+      "heading": "Converting minutes to decimal hours",
+      "paragraphs": [
+        "When you multiply an hourly wage by time worked, use decimal hours: minutes divided by 60. Writing 8 hours 30 minutes as 8.3 hours underpays the time."
+      ],
+      "table": {
+        "headers": [
+          "Minutes",
+          "Decimal hours",
+          "Minutes",
+          "Decimal hours"
+        ],
+        "rows": [
+          [
+            "5",
+            "0.08",
+            "35",
+            "0.58"
+          ],
+          [
+            "10",
+            "0.17",
+            "40",
+            "0.67"
+          ],
+          [
+            "15",
+            "0.25",
+            "45",
+            "0.75"
+          ],
+          [
+            "20",
+            "0.33",
+            "50",
+            "0.83"
+          ],
+          [
+            "25",
+            "0.42",
+            "55",
+            "0.92"
+          ],
+          [
+            "30",
+            "0.5",
+            "60",
+            "1"
+          ]
+        ]
+      }
+    },
+    {
+      "heading": "Korean working-hour rules to keep in mind",
+      "paragraphs": [
+        "Under the Labor Standards Act, breaks do not count as working time, so subtract them when you total your hours. The legal week is 40 hours (Article 50), a 4-hour shift needs at least a 30-minute break and an 8-hour shift at least an hour (Article 54), and work between 10 p.m. and 6 a.m. is night work paid at least 50% extra (Article 56)."
+      ]
+    }
+  ]
+}

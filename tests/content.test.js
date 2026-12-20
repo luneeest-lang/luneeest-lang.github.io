@@ -19,6 +19,7 @@ const SLUGS = [
   'discharge-date',
   'pyeong',
   'percent',
+  'time-calculator',
   'unemployment-benefit',
   'take-home-pay',
   'annual-leave',
@@ -67,7 +68,7 @@ function load(lang, slug) {
   return JSON.parse(fs.readFileSync(path.join(ROOT, lang, `${slug}.json`), 'utf8'));
 }
 
-test('28개 도구마다 한국어와 영어 파일이 있다', () => {
+test('29개 도구마다 한국어와 영어 파일이 있다', () => {
   for (const lang of LANGS) {
     for (const slug of SLUGS) {
       assert.ok(fs.existsSync(path.join(ROOT, lang, `${slug}.json`)), `${lang}/${slug}.json`);
