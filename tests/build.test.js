@@ -866,6 +866,14 @@ test('연말정산 가이드가 실수령액 계산기와 연결되고 비교표
   assert.ok((page.match(/<table class="data-table">/g) || []).length >= 3);
 });
 
+test('연말정산 가이드에 국세청 2026년 귀속 개정 내용이 반영됐다', () => {
+  const page = read('ko/guides/year-end-tax-settlement/index.html');
+  assert.match(page, /<h2>2026년 귀속 연말정산에서 달라진 점<\/h2>/);
+  assert.match(page, /<td>2026년 소득분<\/td><td>9세 이상<\/td>/);
+  assert.match(page, /<td>자녀 2명 이상<\/td><td>400만 원<\/td><td>300만 원<\/td>/);
+  assert.doesNotMatch(page, /공식 안내를 기다리는 항목/);
+});
+
 test('웹폰트는 화면 표시를 막지 않게 불러온다', () => {
   for (const page of ['ko/index.html', 'en/take-home-pay/index.html', 'ko/guides/annual-leave/index.html', '404.html']) {
     const html = read(page);
