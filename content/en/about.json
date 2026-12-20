@@ -3,7 +3,7 @@
   "title": "About moatool and How We Check Our Tools",
   "description": "Why these free calculators and text tools exist, how your input is handled, how results and explanations are checked, and what to keep in mind.",
   "h1": "About this site",
-  "updated": "2026-12-14",
+  "updated": "2026-12-20",
   "intro": "moatool is a free collection of calculators and text tools for everyday and workplace tasks. Everything works right away, with no install or sign-up.\n\nThis page explains how the site is run and how we check the results and explanations.",
   "sections": [
     {
@@ -54,6 +54,7 @@
         "Major changes to the site."
       ],
       "items": [
+        "2026-12-20: Checked the take-home pay calculator against the official Hometax withholding lookup in 12 cases and added the results. Corrected the credit for children aged 8 to 20 to the amounts in force from 1 March 2026.",
         "2026-12-14: Added tables comparing the severance and unemployment calculators with the official Ministry of Employment and Labor and Work24 calculators. Added Terms of Use. Improved the soldier savings and keyboard converter descriptions.",
         "2026-12-07: The home page now opens with the site name and address, and About and Contact link straight to all tools.",
         "2026-12-06: Guides now show the author (operator pen name Toolkeeper). Added calculation tables to three Korean guides, fitted every table on a phone screen, and added quick-answer tables to six English guides.",

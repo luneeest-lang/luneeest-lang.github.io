@@ -54,8 +54,8 @@
     "colDeduction": "Monthly deductions",
     "colAnnualNet": "Annual take-home"
   },
-  "formula": "Monthly pay = annual salary ÷ 12, and taxable pay = monthly pay − non-taxable pay. Insurance and tax are based on taxable pay, with amounts under 10 won dropped.\n\nNational pension = pension income × 4.75%, where pension income is rounded down to the thousand won and kept between 410,000 and 6,590,000 won (July 2026 to June 2027). Health insurance = taxable pay × 3.595%. Long-term care = health premium × (0.9448 ÷ 7.19). Employment insurance = taxable pay × 0.9%.\n\nIncome tax is the amount in the National Tax Service simplified withholding table for your taxable pay and family size, minus 12,500 won for one child aged 8 to 20, 29,160 won for two, and 25,000 won more for each additional child. Local income tax is 10% of income tax.",
-  "example": "A salary of 42,000,000 won with 200,000 won non-taxable and one family member gives monthly pay of 3,500,000 won and taxable pay of 3,300,000 won. After national pension 156,750, health insurance 118,630, long-term care 15,580, employment insurance 29,700, income tax 102,770, and local income tax 10,270 won, take-home pay is 3,066,300 won a month.\n\nWith a spouse and two children aged 8 to 20 (four family members), income tax drops to 7,420 won and take-home pay is 3,171,180 won. A salary of 60,000,000 won for one person gives 4,195,410 won a month.",
+  "formula": "Monthly pay = annual salary ÷ 12, and taxable pay = monthly pay − non-taxable pay. Insurance and tax are based on taxable pay, with amounts under 10 won dropped.\n\nNational pension = pension income × 4.75%, where pension income is rounded down to the thousand won and kept between 410,000 and 6,590,000 won (July 2026 to June 2027). Health insurance = taxable pay × 3.595%. Long-term care = health premium × (0.9448 ÷ 7.19). Employment insurance = taxable pay × 0.9%.\n\nIncome tax is the amount in the National Tax Service simplified withholding table for your taxable pay and family size, minus 20,830 won for one child aged 8 to 20, 45,830 won for two, and 33,330 won more for each additional child (table in force from 1 March 2026), but never below zero. Local income tax is 10% of income tax.",
+  "example": "A salary of 42,000,000 won with 200,000 won non-taxable and one family member gives monthly pay of 3,500,000 won and taxable pay of 3,300,000 won. After national pension 156,750, health insurance 118,630, long-term care 15,580, employment insurance 29,700, income tax 102,770, and local income tax 10,270 won, take-home pay is 3,066,300 won a month.\n\nWith a spouse and two children aged 8 to 20 (four family members), the child credit exceeds the table amount, so income tax is 0 won and take-home pay is 3,179,340 won. A salary of 60,000,000 won for one person gives 4,195,410 won a month.",
   "notes": [
     "This calculator uses 2026 employee rates: national pension 9.5% (employee 4.75%), health insurance 7.19% (3.595%), long-term care 0.9448% of pay (about 13.14% of the health premium), and employment insurance 1.8% (0.9%).",
     "Health and long-term care premiums are based on the previous year's pay and settled the next year, so the amount deducted can differ in your first year or after a raise.",
@@ -67,6 +67,10 @@
     {
       "title": "National Tax Service: monthly withholding with the simplified tax table (in Korean)",
       "url": "https://www.nts.go.kr/nts/cm/cntnts/cntntsView.do?mi=6583&cntntsId=7862"
+    },
+    {
+      "title": "Hometax: earned income withholding table lookup, from 1 March 2026 (in Korean)",
+      "url": "https://hometax.go.kr/websquare/websquare.html?w2xPath=/ui/pp/index_pp.xml&tmIdx=41&tm2lIdx=4106000000&tm3lIdx=4106030000"
     },
     {
       "title": "National Law Information Center: Income Tax Act Enforcement Decree, Table 2 (in Korean)",
@@ -85,5 +89,71 @@
       "url": "https://www.law.go.kr/법령/고용보험및산업재해보상보험의보험료징수등에관한법률시행령"
     }
   ],
-  "updated": "2026-11-15"
+  "updated": "2026-12-20",
+  "sections": [
+    {
+      "heading": "Checked against the official Hometax withholding lookup",
+      "paragraphs": [
+        "To check the income tax figure, the same values were entered in the National Tax Service's official withholding table lookup on Hometax (in Korean) for 12 cases on 20 December 2026, using the table in force from 1 March 2026. Seven are shown below; all 12 match to the won. Pay excludes non-taxable items, and family size includes yourself."
+      ],
+      "table": {
+        "headers": [
+          "Case",
+          "Hometax",
+          "moatool",
+          "Difference"
+        ],
+        "rows": [
+          [
+            "2,000,000 won a month, 1 person",
+            "19,520 won",
+            "19,520 won",
+            "None"
+          ],
+          [
+            "3,133,333 won (about 37.6M a year), 1 person",
+            "84,620 won",
+            "84,620 won",
+            "None"
+          ],
+          [
+            "3,500,000 won, family of 4, 2 children (NTS example)",
+            "3,510 won",
+            "3,510 won",
+            "None"
+          ],
+          [
+            "3,500,000 won, family of 3, 1 child",
+            "41,630 won",
+            "41,630 won",
+            "None"
+          ],
+          [
+            "5,000,000 won, family of 4, 2 children",
+            "173,270 won",
+            "173,270 won",
+            "None"
+          ],
+          [
+            "6,666,667 won, family of 3, 1 child",
+            "464,710 won",
+            "464,710 won",
+            "None"
+          ],
+          [
+            "10,000,000 won, 1 person",
+            "1,507,400 won",
+            "1,507,400 won",
+            "None"
+          ]
+        ]
+      }
+    },
+    {
+      "heading": "What this check corrected",
+      "paragraphs": [
+        "The check showed that the credit for children aged 8 to 20 still used the old amounts (12,500 won for one child, 29,160 won for two). It was updated on 20 December 2026 to the amounts in force from 1 March 2026: 20,830 won for one, 45,830 won for two and 33,330 won for each further child. Results without children were already the same."
+      ]
+    }
+  ]
 }

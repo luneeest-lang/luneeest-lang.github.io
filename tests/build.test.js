@@ -1214,6 +1214,13 @@ test('홈 첫 문장에 브랜드와 도메인이 있고 소개 페이지가 홈
   assert.match(read('en/about/index.html'), /<p class="home-link"><a href="\/en\/">See all 28 moatool tools →<\/a><\/p>/);
 });
 
+test('실수령액 계산기에 홈택스 간이세액표 대조표가 있다', () => {
+  const ko = read('ko/take-home-pay/index.html');
+  assert.match(ko, /<h2>국세청 홈택스 간이세액표 조회와 비교한 결과<\/h2>/);
+  assert.match(ko, /<td>3,510원<\/td><td>3,510원<\/td>/);
+  assert.match(read('en/take-home-pay/index.html'), /<h2>Checked against the official Hometax withholding lookup<\/h2>/);
+});
+
 test('퇴직금·실업급여 계산기에 공식 계산기 대조표가 있다', () => {
   const sev = read('ko/severance/index.html');
   assert.match(sev, /<h2>고용노동부 퇴직금 계산기와 비교한 결과<\/h2>/);

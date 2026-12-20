@@ -24,11 +24,11 @@
   <meta property="og:image:height" content="630">
   <meta property="og:locale" content="ko_KR">
   <meta name="twitter:card" content="summary_large_image">
-  <script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"WebApplication","@id":"https://moatool.com/ko/take-home-pay/#app","name":"연봉 실수령액 계산기","description":"연봉을 넣으면 국민연금, 건강보험, 장기요양, 고용보험과 국세청 간이세액표 소득세를 뺀 월 실수령액을 계산합니다. 부양가족과 자녀 공제도 반영합니다.","url":"https://moatool.com/ko/take-home-pay/","inLanguage":"ko","applicationCategory":"UtilitiesApplication","operatingSystem":"Any","browserRequirements":"Requires JavaScript","isAccessibleForFree":true,"offers":{"@type":"Offer","price":"0","priceCurrency":"KRW"},"dateModified":"2026-11-15","publisher":{"@id":"https://moatool.com/#organization"}},{"@type":"Organization","@id":"https://moatool.com/#organization","name":"모아툴","alternateName":["moatool","moatool.com"],"description":"모아툴(moatool.com)은 연봉 실수령액, 날짜, 만 나이 같은 생활 계산기와 공식 자료를 바탕으로 쓴 가이드를 무료로 제공하는 사이트입니다.","url":"https://moatool.com/","logo":"https://moatool.com/assets/apple-touch-icon.png","sameAs":["https://blog.naver.com/dcvok"]},{"@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"홈","item":"https://moatool.com/ko/"},{"@type":"ListItem","position":2,"name":"연봉 실수령액 계산기","item":"https://moatool.com/ko/take-home-pay/"}]}]}</script>
-  <link rel="stylesheet" href="/assets/style.css?v=3621af47">
-  <link rel="icon" href="/assets/favicon.svg?v=3621af47" type="image/svg+xml">
+  <script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"WebApplication","@id":"https://moatool.com/ko/take-home-pay/#app","name":"연봉 실수령액 계산기","description":"연봉을 넣으면 국민연금, 건강보험, 장기요양, 고용보험과 국세청 간이세액표 소득세를 뺀 월 실수령액을 계산합니다. 부양가족과 자녀 공제도 반영합니다.","url":"https://moatool.com/ko/take-home-pay/","inLanguage":"ko","applicationCategory":"UtilitiesApplication","operatingSystem":"Any","browserRequirements":"Requires JavaScript","isAccessibleForFree":true,"offers":{"@type":"Offer","price":"0","priceCurrency":"KRW"},"dateModified":"2026-12-20","publisher":{"@id":"https://moatool.com/#organization"}},{"@type":"Organization","@id":"https://moatool.com/#organization","name":"모아툴","alternateName":["moatool","moatool.com"],"description":"모아툴(moatool.com)은 연봉 실수령액, 날짜, 만 나이 같은 생활 계산기와 공식 자료를 바탕으로 쓴 가이드를 무료로 제공하는 사이트입니다.","url":"https://moatool.com/","logo":"https://moatool.com/assets/apple-touch-icon.png","sameAs":["https://blog.naver.com/dcvok"]},{"@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"홈","item":"https://moatool.com/ko/"},{"@type":"ListItem","position":2,"name":"연봉 실수령액 계산기","item":"https://moatool.com/ko/take-home-pay/"}]}]}</script>
+  <link rel="stylesheet" href="/assets/style.css?v=f4f7af18">
+  <link rel="icon" href="/assets/favicon.svg?v=f4f7af18" type="image/svg+xml">
   <link rel="icon" href="/favicon.ico" sizes="48x48">
-  <link rel="apple-touch-icon" href="/assets/apple-touch-icon.png?v=3621af47">
+  <link rel="apple-touch-icon" href="/assets/apple-touch-icon.png?v=f4f7af18">
   <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-4375672351563367" crossorigin="anonymous"></script>
 </head>
 <body>
@@ -155,16 +155,38 @@
     <h2>계산·처리 방식</h2>
     <p>월급 = 연봉 ÷ 12, 과세 대상 월급 = 월급 − 월 비과세액입니다. 4대보험과 소득세는 과세 대상 월급을 기준으로 계산하고, 10원 미만은 버립니다.</p>
 <p>국민연금 = 기준소득월액 × 4.75%. 기준소득월액은 천 원 미만을 버리고, 41만 원보다 적으면 41만 원, 659만 원보다 많으면 659만 원을 적용합니다(2026년 7월~2027년 6월). 건강보험 = 과세 월급 × 3.595%, 장기요양보험 = 건강보험료 × (0.9448 ÷ 7.19), 고용보험 = 과세 월급 × 0.9%입니다.</p>
-<p>소득세는 국세청 근로소득 간이세액표에서 과세 월급과 공제대상가족 수에 해당하는 금액을 찾고, 8~20세 자녀가 1명이면 12,500원, 2명이면 29,160원, 3명 이상이면 29,160원에 2명을 넘는 1명마다 25,000원을 더한 금액을 뺍니다. 지방소득세는 소득세의 10%입니다.</p>
+<p>소득세는 국세청 근로소득 간이세액표에서 과세 월급과 공제대상가족 수에 해당하는 금액을 찾고, 8~20세 자녀가 1명이면 20,830원, 2명이면 45,830원, 3명 이상이면 45,830원에 2명을 넘는 1명마다 33,330원을 더한 금액을 뺍니다(2026년 3월 1일 시행 기준). 뺀 결과가 0원보다 작으면 0원입니다. 지방소득세는 소득세의 10%입니다.</p>
   </section>
   <section class="example">
     <h2>예시</h2>
     <p>연봉 4,200만 원, 비과세 20만 원, 본인 1명이면 월급 350만 원 중 과세 월급은 330만 원입니다. 국민연금 156,750원, 건강보험 118,630원, 장기요양 15,580원, 고용보험 29,700원, 소득세 102,770원, 지방소득세 10,270원을 빼면 월 실수령액은 3,066,300원입니다.</p>
-<p>같은 연봉에 배우자와 8~20세 자녀 2명이 있어 공제대상가족이 4명이면 소득세가 7,420원으로 줄어 월 3,171,180원을 받습니다. 연봉 6,000만 원, 본인 1명이면 월 4,195,410원입니다.</p>
+<p>같은 연봉에 배우자와 8~20세 자녀 2명이 있어 공제대상가족이 4명이면 자녀 공제가 간이세액표 금액보다 커서 소득세가 0원이 되고 월 3,179,340원을 받습니다. 연봉 6,000만 원, 본인 1명이면 월 4,195,410원입니다.</p>
   </section>
   <section class="notes">
     <h2>알아 두세요</h2>
     <ul><li>이 계산기는 2026년 근로자 부담 요율을 씁니다. 국민연금 9.5%(근로자 4.75%), 건강보험 7.19%(3.595%), 장기요양 0.9448%(건강보험료의 약 13.14%), 고용보험 실업급여 1.8%(0.9%)입니다.</li><li>건강보험료와 장기요양보험료는 실제로는 전년도 보수를 기준으로 부과되고 다음 해 정산되므로, 입사 첫해나 연봉이 바뀐 해에는 매달 떼는 금액이 다를 수 있습니다.</li><li>근로자가 원천징수 비율을 80%나 120%로 선택하면 매달 떼는 소득세가 달라집니다. 이 계산기는 100% 기준입니다.</li><li>상여금이 따로 나오는 경우, 연봉에 퇴직금이 포함된 경우, 비과세 항목이 식대 외에 더 있는 경우에는 실제 월급과 차이가 납니다.</li><li>결과는 참고용이며 실제 급여는 회사 급여명세서와 연말정산으로 확정됩니다.</li></ul>
+  </section>
+  <section class="extra">
+    <h2>국세청 홈택스 간이세액표 조회와 비교한 결과</h2>
+    <p>모아툴 소득세 계산이 맞는지 국세청 홈택스의 공식 &quot;근로소득 간이세액표&quot; 조회(세금신고 → 원천세 신고 → 근로소득 간이세액표)에 같은 값을 넣어 12개 조건을 비교했습니다(2026년 12월 20일 확인, 2026년 3월 1일 시행 간이세액표). 아래는 그중 7개이며, 12개 모두 소득세가 1원까지 같습니다. 월급은 비과세를 뺀 금액, 가족 수는 본인을 포함한 공제대상가족 수입니다.</p>
+    
+    <div class="table-wrap"><table class="data-table">
+      <thead><tr><th scope="col">조건</th><th scope="col">홈택스 조회</th><th scope="col">모아툴</th><th scope="col">차이</th></tr></thead>
+      <tbody><tr><td>월 2,000,000원, 본인 1명</td><td>19,520원</td><td>19,520원</td><td>같음</td></tr>
+<tr><td>월 3,133,333원(연봉 약 3,760만 원), 본인 1명</td><td>84,620원</td><td>84,620원</td><td>같음</td></tr>
+<tr><td>월 3,500,000원, 가족 4명, 자녀 2명(국세청 예시)</td><td>3,510원</td><td>3,510원</td><td>같음</td></tr>
+<tr><td>월 3,500,000원, 가족 3명, 자녀 1명</td><td>41,630원</td><td>41,630원</td><td>같음</td></tr>
+<tr><td>월 5,000,000원, 가족 4명, 자녀 2명</td><td>173,270원</td><td>173,270원</td><td>같음</td></tr>
+<tr><td>월 6,666,667원, 가족 3명, 자녀 1명</td><td>464,710원</td><td>464,710원</td><td>같음</td></tr>
+<tr><td>월 10,000,000원, 본인 1명</td><td>1,507,400원</td><td>1,507,400원</td><td>같음</td></tr></tbody>
+    </table></div>
+  </section>
+  <section class="extra">
+    <h2>비교하다 바로잡은 점</h2>
+    <p>이번 비교에서 8~20세 자녀 공제액이 개정 전 금액(1명 12,500원, 2명 29,160원)으로 남아 있던 것을 발견해 2026년 3월 1일 시행 금액(1명 20,830원, 2명 45,830원, 3명부터 1명당 33,330원 추가)으로 고쳤습니다(2026년 12월 20일). 자녀가 없는 경우의 세액은 고치기 전에도 같았습니다.</p>
+    <p>계산 결과가 공식 자료와 다른 부분을 발견하면 문의하기 페이지의 이메일로 알려 주세요. 확인한 뒤 고치고 사이트 소개의 업데이트 기록에 남깁니다.</p>
+    
+    
   </section>
   <section class="related-guide">
     <h2>관련 가이드</h2>
@@ -196,17 +218,17 @@
   </section>
   <section class="sources">
     <h2>참고 자료</h2>
-    <ul><li><a href="https://www.nts.go.kr/nts/cm/cntnts/cntntsView.do?mi=6583&amp;cntntsId=7862" target="_blank" rel="noopener noreferrer">국세청: 근로소득 원천징수방법(간이세액표)</a></li><li><a href="https://www.law.go.kr/법령/소득세법시행령" target="_blank" rel="noopener noreferrer">국가법령정보센터: 소득세법 시행령 (별표 2 근로소득 간이세액표, 제17조의2 식대 비과세)</a></li><li><a href="https://www.law.go.kr/법령/국민연금법" target="_blank" rel="noopener noreferrer">국가법령정보센터: 국민연금법 (제88조와 부칙, 2026년 9.5%에서 매년 0.5%p씩 13%까지 인상)</a></li><li><a href="https://medicaltimes.com/Users/News/NewsView.html?ID=1164975" target="_blank" rel="noopener noreferrer">메디칼타임즈: 2026년 건강보험료율 7.19% 결정 (건강보험정책심의위원회)</a></li><li><a href="https://www.law.go.kr/법령/고용보험및산업재해보상보험의보험료징수등에관한법률시행령" target="_blank" rel="noopener noreferrer">국가법령정보센터: 고용보험 및 산업재해보상보험의 보험료징수 등에 관한 법률 시행령 (제12조 보험료율)</a></li></ul>
+    <ul><li><a href="https://www.nts.go.kr/nts/cm/cntnts/cntntsView.do?mi=6583&amp;cntntsId=7862" target="_blank" rel="noopener noreferrer">국세청: 근로소득 원천징수방법(간이세액표)</a></li><li><a href="https://hometax.go.kr/websquare/websquare.html?w2xPath=/ui/pp/index_pp.xml&amp;tmIdx=41&amp;tm2lIdx=4106000000&amp;tm3lIdx=4106030000" target="_blank" rel="noopener noreferrer">국세청 홈택스: 근로소득 간이세액표 조회 (2026.3.1 시행)</a></li><li><a href="https://www.law.go.kr/법령/소득세법시행령" target="_blank" rel="noopener noreferrer">국가법령정보센터: 소득세법 시행령 (별표 2 근로소득 간이세액표, 제17조의2 식대 비과세)</a></li><li><a href="https://www.law.go.kr/법령/국민연금법" target="_blank" rel="noopener noreferrer">국가법령정보센터: 국민연금법 (제88조와 부칙, 2026년 9.5%에서 매년 0.5%p씩 13%까지 인상)</a></li><li><a href="https://medicaltimes.com/Users/News/NewsView.html?ID=1164975" target="_blank" rel="noopener noreferrer">메디칼타임즈: 2026년 건강보험료율 7.19% 결정 (건강보험정책심의위원회)</a></li><li><a href="https://www.law.go.kr/법령/고용보험및산업재해보상보험의보험료징수등에관한법률시행령" target="_blank" rel="noopener noreferrer">국가법령정보센터: 고용보험 및 산업재해보상보험의 보험료징수 등에 관한 법률 시행령 (제12조 보험료율)</a></li></ul>
   </section>
-  <p class="updated">최종 수정일: 2026-11-15</p>
+  <p class="updated">최종 수정일: 2026-12-20</p>
 </main>
 <footer class="site-footer">
   <p>입력하신 값은 저장되거나 서버로 전송되지 않습니다. 광고 서비스는 쿠키를 사용할 수 있습니다.</p>
   <p><a href="/ko/guides/">가이드</a> · <a href="/ko/about/">사이트 소개</a> · <a href="/ko/contact/">문의</a> · <a href="/ko/privacy/">개인정보처리방침</a> · <a href="/ko/terms/">이용약관</a></p>
 </footer>
 <script type="application/json" id="tool-labels">{"barNetFormat":"실수령 {p}%","barDeductionFormat":"세금·4대 보험 {p}%","annualSalaryLabel":"세전 연봉","nonTaxableLabel":"월 비과세액 (식대 등)","familyLabel":"공제대상가족 수 (본인 포함)","childrenLabel":"그중 8세 이상 20세 이하 자녀 수","unitWon":"원","unitPeople":"명","wonFormat":"{n}원","monthlyNetLabel":"월 실수령액","annualNetLabel":"연 실수령액 (월 × 12)","totalDeductionLabel":"월 공제액 합계","pensionLabel":"국민연금 (4.75%)","healthLabel":"건강보험 (3.595%)","longTermCareLabel":"장기요양보험","employmentLabel":"고용보험 (0.9%)","incomeTaxLabel":"소득세 (간이세액표)","localTaxLabel":"지방소득세 (소득세의 10%)","errorInvalidSalary":"연봉을 0보다 큰 숫자로 입력해 주세요.","errorInvalidNonTaxable":"비과세액은 0 이상이고 월급보다 적어야 합니다.","errorInvalidFamily":"공제대상가족 수는 본인을 포함해 1명에서 11명 사이로 입력해 주세요.","errorInvalidChildren":"자녀 수는 0 이상이고 공제대상가족 수보다 적어야 합니다.","salaryTableHeading":"연봉별 실수령액 표 (2026년 기준)","salaryTableNote":"비과세 식대 월 20만 원, 본인 1명(부양가족 없음)으로 계산했습니다. 2026년 4대보험 요율과 국세청 간이세액표 기준이며, 부양가족이나 8~20세 자녀가 있으면 소득세가 줄어 실수령액이 늘어납니다.","colSalary":"연봉 (원)","colMonthlyNet":"월 실수령액","colDeduction":"월 공제액","colAnnualNet":"연 실수령액"}</script>
-<script src="/assets/logic/salary.js?v=3621af47" defer></script>
-<script src="/assets/common.js?v=3621af47" defer></script>
-<script src="/assets/tools/take-home-pay.js?v=3621af47" defer></script>
+<script src="/assets/logic/salary.js?v=f4f7af18" defer></script>
+<script src="/assets/common.js?v=f4f7af18" defer></script>
+<script src="/assets/tools/take-home-pay.js?v=f4f7af18" defer></script>
 </body>
 </html>

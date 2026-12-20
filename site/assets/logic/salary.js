@@ -687,11 +687,12 @@ function tableTax(monthlyTaxable, family) {
   return TAX_TABLE[lo][2 + col];
 }
 
-// Credit for children aged 8 to 20 among the family members, from the table's notes.
+// Credit for children aged 8 to 20 among the family members, from the table's notes
+// (Income Tax Act Enforcement Decree Table 2, applied from 2026-03-01 per Hometax).
 function childCredit(children) {
   if (children <= 0) return 0;
-  if (children === 1) return 12500;
-  return 29160 + (children - 2) * 25000;
+  if (children === 1) return 20830;
+  return 45830 + (children - 2) * 33330;
 }
 
 function incomeTax({ monthlyTaxable, family, children }) {
