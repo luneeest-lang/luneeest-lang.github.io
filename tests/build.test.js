@@ -58,9 +58,9 @@ test('계산기 페이지에 폼 입력 칸이 있다', () => {
   assert.match(page, /id="months"/);
 });
 
-test('페이지 수는 87 (루트 1, 404 1, 언어 홈 2, 도구 56, 개인정보 2, 이용약관 2, 소개 2, 연락처 2, 가이드 목록 2, 가이드 16)', () => {
+test('페이지 수는 88 (루트 1, 404 1, 언어 홈 2, 도구 56, 개인정보 2, 이용약관 2, 소개 2, 연락처 2, 가이드 목록 2, 가이드 17)', () => {
   const result = buildSite({ rootDir: ROOT, outDir: fs.mkdtempSync(path.join(os.tmpdir(), 'site-count-')) });
-  assert.equal(result.pages, 87);
+  assert.equal(result.pages, 88);
 });
 
 test('로직 파일이 site/assets/logic에 복사된다', () => {
@@ -648,7 +648,7 @@ test('가이드 RSS가 언어별로 생성되고 페이지에서 연결된다', 
   assert.match(ko, /<link>https:\/\/moatool\.com\/ko\/guides\/<\/link>/);
   assert.match(ko, /<item>[\s\S]*<link>https:\/\/moatool\.com\/ko\/guides\/weekly-holiday-pay\/<\/link>[\s\S]*<\/item>/);
   assert.match(ko, /<pubDate>[A-Z][a-z]{2}, \d{2} [A-Z][a-z]{2} \d{4} 00:00:00 \+0900<\/pubDate>/);
-  assert.equal((ko.match(/<item>/g) || []).length, 10);
+  assert.equal((ko.match(/<item>/g) || []).length, 11);
   assert.equal((read('en/guides/rss.xml').match(/<item>/g) || []).length, 7);
   assert.match(read('ko/guides/index.html'), /<link rel="alternate" type="application\/rss\+xml" title="[^"]+" href="https:\/\/moatool\.com\/ko\/guides\/rss\.xml">/);
   assert.match(read('ko/guides/severance/index.html'), /type="application\/rss\+xml"/);
@@ -864,6 +864,15 @@ test('연말정산 가이드가 실수령액 계산기와 연결되고 비교표
   const page = read('ko/guides/year-end-tax-settlement/index.html');
   assert.match(page, /class="cta" href="\/ko\/take-home-pay\/"/);
   assert.ok((page.match(/<table class="data-table">/g) || []).length >= 3);
+});
+
+test('육아휴직 가이드가 계산기와 서로 연결되고 비교표를 가진다', () => {
+  const page = read('ko/guides/parental-leave/index.html');
+  assert.match(page, /class="cta" href="\/ko\/parental-leave-pay\/"/);
+  assert.match(read('ko/parental-leave-pay/index.html'), /href="\/ko\/guides\/parental-leave\/"/);
+  assert.match(page, /<td>월 400만 원<\/td><td>1,350만 원<\/td><td>1,950만 원<\/td><td>3,900만 원<\/td>/);
+  assert.ok((page.match(/<table class="data-table">/g) || []).length >= 4);
+  assert.match(read('sitemap.xml'), /https:\/\/moatool\.com\/ko\/guides\/parental-leave\//);
 });
 
 test('연말정산 가이드에 국세청 2026년 귀속 개정 내용이 반영됐다', () => {

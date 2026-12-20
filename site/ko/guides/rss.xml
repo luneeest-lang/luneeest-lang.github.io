@@ -3,7 +3,7 @@
   <channel>
     <title>퇴직금·실업급여·연차 계산 가이드 | 모아툴</title>
     <link>https://moatool.com/ko/guides/</link>
-    <description>연말정산, 퇴직금, 실업급여, 연차, 주휴수당, 군 복무기간, 대출 상환방식, 만 나이, BMI를 공식 자료 기준으로 쉽게 설명한 가이드 모음입니다.</description>
+    <description>연말정산, 퇴직금, 실업급여, 연차, 주휴수당, 육아휴직, 군 복무기간, 대출 상환방식, 만 나이, BMI를 공식 자료 기준으로 쉽게 설명한 가이드 모음입니다.</description>
     <language>ko</language>
     <lastBuildDate>Sun, 20 Dec 2026 00:00:00 +0900</lastBuildDate>
     <item>
@@ -75,6 +75,13 @@
       <guid isPermaLink="true">https://moatool.com/ko/guides/char-count/</guid>
       <description>자기소개서 글자수를 공백 포함과 공백 제외로 세는 방법과 차이, 글자수 기준을 확인하는 요령을 정리했습니다.</description>
       <pubDate>Sun, 06 Dec 2026 00:00:00 +0900</pubDate>
+    </item>
+    <item>
+      <title>육아휴직 급여 총정리</title>
+      <link>https://moatool.com/ko/guides/parental-leave/</link>
+      <guid isPermaLink="true">https://moatool.com/ko/guides/parental-leave/</guid>
+      <description>육아휴직 급여를 받는 조건, 2026년 월별 상한액, 6+6 부모육아휴직제로 더 받는 금액, 최대 기간과 3회 분할, 근로시간 단축과의 차이를 법령 기준으로 정리했습니다.</description>
+      <pubDate>Sun, 20 Dec 2026 00:00:00 +0900</pubDate>
     </item>
   </channel>
 </rss>
